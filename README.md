@@ -60,3 +60,5 @@ M01–M10 共 30 节逐课设计与完整讲稿已完成，配有 [A01 需求层
 参考IIBA、IREB、ISO官方公开介绍及教学设计资料，具体核验范围见来源登记。没有复制付费标准全文，也不宣称获得官方授权或认证。
 
 扩展内容请遵循[内容规范与路线图](08_项目维护/01_内容规范与路线图.md)。检查记录见[验证记录](08_项目维护/03_验证记录.md)，版本变化见[CHANGELOG](CHANGELOG.md)。
+
+项目协作从 [AGENTS.md](AGENTS.md) 进入；需求和实施任务记录在本仓库的 [GitHub Issues](https://github.com/Murphy456/requirement_better/issues)。任务跟踪、标签与领域文档约定见 [协作配置](docs/agents/issue-tracker.md)。
