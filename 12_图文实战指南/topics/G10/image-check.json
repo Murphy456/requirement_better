@@ -1,0 +1,34 @@
+{
+  "id": "G10",
+  "engine": "MuPDF 1.26.6",
+  "route": "independent image typesetting; not a browser screenshot",
+  "cards": [
+    {
+      "file": "cards/summary-01.png",
+      "width": 1080,
+      "height": 1071,
+      "html_sha256": "ea8af644340e013ea00c2c3d68c1b8a8b3efe4822a3db94dddb7faed3868ad03",
+      "png_sha256": "f36438371b8f6c5d80a9492397de6eca824d6ee289a736d9d949d1775b55a19a",
+      "text_characters": 186
+    },
+    {
+      "file": "cards/summary-02.png",
+      "width": 1080,
+      "height": 1071,
+      "html_sha256": "40aac4788408e9941e8524f6e0e5a9b76dc5f8b06c3b0b5030e330490c998545",
+      "png_sha256": "6525ceba93758253a4b31daa8b60bd3ba475a961794ee54d982197d6cbd18335",
+      "text_characters": 193
+    },
+    {
+      "file": "cards/summary-03.png",
+      "width": 1080,
+      "height": 1126,
+      "html_sha256": "d737d1ec5bc9a4d2a523daf1067909e0892f0060c9cf63added90cc99e420f5b",
+      "png_sha256": "3227bdbd25888281bcf41f5a9efbd860b89ebf3076c684d3365bf741768c8857",
+      "text_characters": 192
+    }
+  ],
+  "browser_checked": false,
+  "exporter": "tools/export_images.py",
+  "exporter_sha256": "24df87dc77e87ac616318f067b5fcb5036f0406f85f6273e471d76c78526660b"
+}
