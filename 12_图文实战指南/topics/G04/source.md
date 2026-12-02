@@ -137,4 +137,4 @@ R-E06 里，JD v2 把“核验业务数据”改成“定位并解释报表口�
 
 以上人物、简历、记录与处理方式均为教学模拟或明确标注的候选推演。R-E02、R-E03、R-E05、R-E06 来自[招聘助手模拟材料](https://github.com/Murphy456/requirement_better/blob/1371a0713796d332c6034f2d788145dcc6b70f17/11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/01_模拟材料.md)。工单对照来自[A04 参考样件](https://github.com/Murphy456/requirement_better/blob/1371a0713796d332c6034f2d788145dcc6b70f17/04_练习与评价/A04_业务模型_参考样件.md)。D-G04-01 至 03 为本篇新增教学条件或候选处理，未作为真实客户规则获得批准。
 
-方法背景可对照 [IREB Foundation 3.3.0 的模型与工作产物部分](https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf)。规划中的 [G06：把需求写到别人能独立使用](../../index.html#G06)将承接这里的对象、条件和结果。目前先用本篇自查自己的模型。
+方法背景可对照 [IREB Foundation 3.3.0 的模型与工作产物部分](https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf)。可以继续阅读 [G06：把需求写到别人能独立使用](../G06/article.html)，把这里的对象、条件和结果写成别人能独立走读的要求。

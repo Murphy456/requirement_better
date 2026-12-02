@@ -1,0 +1,23 @@
+{
+  "surface": "course-map.html",
+  "route": "cloud browser responsive iframe",
+  "viewports": [
+    {
+      "module_count": 10,
+      "overflow": false,
+      "title": "需求工程课程",
+      "width": 390,
+      "module_expand": true,
+      "module_collapse": true
+    },
+    {
+      "module_count": 10,
+      "overflow": false,
+      "title": "需求工程课程",
+      "width": 1280,
+      "module_expand": true,
+      "module_collapse": true
+    }
+  ],
+  "source_sha256": "a046b372bd5310dec4df40a503ca198dc45efaa003b57bfa9c47e4d755391f4b"
+}

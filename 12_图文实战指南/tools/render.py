@@ -44,6 +44,7 @@ def main():
           page.locator('.card').screenshot(path=str(folder/card['png']))
           record['cards'].append({'file':card['png'],'html':card['html'],'purpose':card['purpose'],'width':1080,'height':round(box['height']),'png_sha256':hashlib.sha256((folder/card['png']).read_bytes()).hexdigest(),'html_sha256':hashlib.sha256((folder/card['html']).read_bytes()).hexdigest()})
           page.close()
+        record['screenshots']={v['screenshot']:hashlib.sha256((folder/v['screenshot']).read_bytes()).hexdigest() for v in record['viewports']}
         (folder/'browser-check.json').write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n');records.append(record['id'])
         image_record={'id':folder.name,'engine':'Playwright + Chromium','route':'browser screenshot','cards':record['cards'],'browser_checked':True,'exporter':'tools/render.py','exporter_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
         (folder/'image-check.json').write_text(json.dumps(image_record,ensure_ascii=False,indent=2)+'\n')

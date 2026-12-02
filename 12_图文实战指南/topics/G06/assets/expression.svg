@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 890" role="img" aria-label="诉求、规则、义务与场景的对应关系"><title>诉求、规则、义务与场景的对应关系</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
+<polyline points="280,140 280,185 180,185 180,230" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="180,230 186.0,216.0 174.0,216.0" fill="#53716a"/>
+<polyline points="440,140 440,185 540,185 540,230" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="540,230 546.0,216.0 534.0,216.0" fill="#53716a"/>
+<polyline points="180.0,340 180.0,460" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="180.0,460 186.0,446.0 174.0,446.0" fill="#53716a"/>
+<polyline points="540,340 540,400 230,400 230,460" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="230,460 236.0,446.0 224.0,446.0" fill="#53716a"/>
+<polyline points="330,515.0 390,515.0" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="390,515.0 376.0,509.0 376.0,521.0" fill="#53716a"/>
+<text class="label" x="360" y="495" text-anchor="middle">预测</text>
+<polyline points="540,570 540,650 360,650 360,720" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360,720 366.0,706.0 354.0,706.0" fill="#53716a"/>
+<polyline points="210,775 15,775 15,515 30,515" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="30,515 16.0,509.0 16.0,521.0" fill="#53716a"/>
+<text class="label" x="58" y="665" text-anchor="middle">修订</text>
+<rect x="190" y="35" width="340" height="105" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="76.86000000000001" text-anchor="middle" font-size="28">宽泛诉求 R-REQ01</text>
+<text x="360.0" y="116.06" text-anchor="middle" font-size="28">先找到要完成的工作</text>
+<rect x="30" y="230" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="180.0" y="274.35999999999996" text-anchor="middle" font-size="28">角色任务</text>
+<text x="180.0" y="313.55999999999995" text-anchor="middle" font-size="28">HR 查证据、定跟进</text>
+<rect x="390" y="230" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="540.0" y="274.35999999999996" text-anchor="middle" font-size="28">共享规则</text>
+<text x="540.0" y="313.55999999999995" text-anchor="middle" font-size="28">授权、缺证、版本</text>
+<rect x="30" y="460" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="180.0" y="504.35999999999996" text-anchor="middle" font-size="28">可观察的义务</text>
+<text x="180.0" y="543.56" text-anchor="middle" font-size="28">例如 F02 条目结果</text>
+<rect x="390" y="460" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="540.0" y="504.35999999999996" text-anchor="middle" font-size="28">给定输入 S01–04</text>
+<text x="540.0" y="543.56" text-anchor="middle" font-size="28">预测输出与拒绝项</text>
+<rect x="210" y="720" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="764.36" text-anchor="middle" font-size="28">发现具体分歧</text>
+<text x="360.0" y="803.5600000000001" text-anchor="middle" font-size="28">回到相应条款修订</text>
+<text class="label" x="360" y="870" text-anchor="middle">关系与回改路径，不是必须制作六份文档</text>
+</svg>

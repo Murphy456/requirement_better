@@ -55,11 +55,15 @@ def main():
     if browser_record.exists():
       record=json.loads(browser_record.read_text())
       assert {v['width'] for v in record['viewports']}=={390,1280}
+      assert all(v.get('answer_toggle') and v.get('toc') and not v.get('overflow') for v in record['viewports'])
       assert hashlib.sha256((folder/'article.html').read_bytes()).hexdigest()==record['article_sha256']
       assert {(c['file'],c['html']) for c in record['cards']}=={(c['png'],c['html']) for c in delivery['card_pages']},'browser card set differs from delivery'
       for card in record['cards']:
         assert hashlib.sha256((folder/card['file']).read_bytes()).hexdigest()==card['png_sha256']
         assert hashlib.sha256((folder/card['html']).read_bytes()).hexdigest()==card['html_sha256'],'stale browser card HTML'
+      assert record.get('screenshots'),'missing actual screenshot records'
+      for name,digest in record['screenshots'].items():
+        assert hashlib.sha256((folder/name).read_bytes()).hexdigest()==digest,'stale or missing browser screenshot'
     else:
       pending.append(plan['id'])
     image_record=folder/'image-check.json'
@@ -75,7 +79,7 @@ def main():
     built.append(plan['id'])
   for path in [ROOT/'index.html',*ROOT.glob('*.md'),ROOT.parent/'README.md',ROOT.parent/'course-map.html',ROOT.parent/'08_项目维护/课程改版/图文实战指南/任务索引.md']:
     check_document(path)
-  print(json.dumps({'topics':built,'planned':len(plans),'mapping_rows':30,'rendered_cards':cards,'checks':'sources, links, SVG, image hashes','pending_browser':pending,'accepted':not pending},ensure_ascii=False))
+  print(json.dumps({'topics':built,'planned':len(plans),'mapping_rows':30,'rendered_cards':cards,'checks':'sources, links, SVG, image hashes, browser evidence','pending_browser':pending,'accepted':not pending,'scope':'generated-topics-only','scope_complete':len(built)==len(plans)},ensure_ascii=False))
   if pending and not opts.allow_pending_browser:raise SystemExit(2)
 
 if __name__=='__main__':main()

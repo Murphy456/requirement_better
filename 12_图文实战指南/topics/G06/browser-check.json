@@ -1,0 +1,160 @@
+{
+  "id": "G06",
+  "engine": "CUA cloud Chromium",
+  "route": "managed preview; responsive iframe",
+  "real_device": false,
+  "published": false,
+  "reader_validated": false,
+  "viewports": [
+    {
+      "body_font": "17px",
+      "document_width": 375,
+      "figures": [
+        {
+          "svg_width": 337,
+          "width": 339
+        }
+      ],
+      "height": 720,
+      "overflow": false,
+      "tables": [
+        {
+          "total": 480,
+          "visible": 337
+        },
+        {
+          "total": 360,
+          "visible": 337
+        },
+        {
+          "total": 360,
+          "visible": 337
+        },
+        {
+          "total": 480,
+          "visible": 337
+        },
+        {
+          "total": 360,
+          "visible": 337
+        },
+        {
+          "total": 360,
+          "visible": 337
+        }
+      ],
+      "width": 390,
+      "answer_toggle": true,
+      "toc": true,
+      "screenshots": [
+        "checks/cloud-390-top.jpg"
+      ],
+      "horizontal_table": {
+        "scroll_left": 78,
+        "total": 480,
+        "visible": 337
+      }
+    },
+    {
+      "body_font": "18px",
+      "document_width": 1265,
+      "figures": [
+        {
+          "svg_width": 822,
+          "width": 840
+        }
+      ],
+      "height": 720,
+      "overflow": false,
+      "tables": [
+        {
+          "total": 838,
+          "visible": 838
+        },
+        {
+          "total": 838,
+          "visible": 838
+        },
+        {
+          "total": 838,
+          "visible": 838
+        },
+        {
+          "total": 838,
+          "visible": 838
+        },
+        {
+          "total": 838,
+          "visible": 838
+        },
+        {
+          "total": 838,
+          "visible": 838
+        }
+      ],
+      "width": 1280,
+      "answer_toggle": true,
+      "toc": true,
+      "screenshots": [
+        "checks/cloud-1280-top.jpg"
+      ]
+    }
+  ],
+  "article_sha256": "32b7c50f793c39e3492a9a39f4783a972253667958e89d41f779f964cce4aba5",
+  "cards": [
+    {
+      "file": "cards/summary-01.png",
+      "html": "cards/summary-01.html",
+      "html_sha256": "fe8e45b411df7868fe1adfd18c893e0fc640cbb49c6fd761642a5051a20b47b7",
+      "png_sha256": "a277316ed7c52ec75adbdeee70b27ecdcba18be2dbda9c19c20e86aafb61ef7a"
+    },
+    {
+      "file": "cards/summary-02.png",
+      "html": "cards/summary-02.html",
+      "html_sha256": "e5dc0ae24aaf3a5b90d096382b39a1ae05b29ba848e31a13ac7f434b48b3936d",
+      "png_sha256": "01b3f7c922913d9684a4d0ca347b18276fe79c455f2269f81e0c8f296bcca53a"
+    },
+    {
+      "file": "cards/summary-03.png",
+      "html": "cards/summary-03.html",
+      "html_sha256": "24ee7d91998abc12f031b2ca15354b1c10d88375d183df4c076f1f1c449c4301",
+      "png_sha256": "dda2812986ee088654039e0f188dc608fd266a37e59fd84a285496cc48b34df8"
+    }
+  ],
+  "module_navigation": true,
+  "work_problem_navigation": true,
+  "gallery": {
+    "images": [
+      {
+        "loaded": true,
+        "natural_height": 1044,
+        "natural_width": 1080,
+        "src": "cards/summary-01.png"
+      },
+      {
+        "loaded": true,
+        "natural_height": 990,
+        "natural_width": 1080,
+        "src": "cards/summary-02.png"
+      },
+      {
+        "loaded": true,
+        "natural_height": 1126,
+        "natural_width": 1080,
+        "src": "cards/summary-03.png"
+      }
+    ],
+    "overflow": false,
+    "width": 390
+  },
+  "notes": [
+    "实际云端 Chromium 内 390/1280 CSS 内容视口；不是手机硬件或触屏仿真。",
+    "三个摘要 PNG 为独立排版，本次浏览器检查加载、顺序和窄屏呈现；未替换图片。",
+    "未实际发布，未声称真实读者已理解，也未进行断网测试。"
+  ],
+  "screenshots": {
+    "checks/cloud-1280-top.jpg": "7b831eb559bc5f6b63c7919ac6c9b61348d295f0cd602b6cb1df8bd7c891ced4",
+    "checks/cloud-390-diagram.jpg": "a35d0d9fbd4f10d3c56ddb2fee2934e7c97328efd7420e9cf20cdd272de05abd",
+    "checks/cloud-390-top.jpg": "ff1a323a7ef96f94bd674d3e9540c9f24785e804fe01c944cbc6f8d59e68dd12"
+  }
+}

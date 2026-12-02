@@ -74,9 +74,12 @@ def channel_copy(meta, body, cards, folder):
   short=['# '+meta['title'],'\n'+meta['summary'],'\n'+ '\n\n'.join('## '+c['title']+'\n\n'+'\n\n'.join(c['body']) for c in cards)]
   short.append('\n完整专题：同名 HTML。在线链接由发布者配置；尚未发布。案例为教学模拟。')
   (target/'xiaohongshu.md').write_text(identity+'\n'.join(short)+'\n')
-  x=['# X 串文草稿\n', '1/ '+meta['title']+'。'+meta['summary']]
-  x.extend(f'{i+2}/ '+c['title']+'：'+c['body'][0] for i,c in enumerate(cards))
-  x.append(f'{len(cards)+2}/ 以上是教学模拟中的判断方法。完整推导、边界和自查见同名专题；发布时补入实际完整内容链接。')
+  posts=[meta['title']+'。'+meta['summary']]
+  for card in cards:
+    for i,paragraph in enumerate(card['body']):
+      posts.append((card['title']+'：' if i==0 else '')+paragraph+('（'+card['note']+'）' if i==len(card['body'])-1 else ''))
+  posts.append('以上是教学模拟中的判断方法。完整推导、边界和自查见同名专题；发布时补入实际完整内容链接，并按账号实际编辑限制核对分段。')
+  x=['# X 串文草稿\n']+[f'{i+1}/{len(posts)} '+paragraph for i,paragraph in enumerate(posts)]
   (target/'x.md').write_text(identity+'\n\n'.join(x)+'\n')
 
 def build_topic(plan):
@@ -140,6 +143,12 @@ def main():
   for p in plans:
     if (ROOT/'topics'/p['id']/'source.md').exists():ready[p['id']]=build_topic(p)
   build_index(plans,ready)
+  versions={}
+  for topic in ready:
+    folder=ROOT/'topics'/topic;manifest=json.loads((folder/'delivery.json').read_text())
+    versions[topic]={'article_sha256':hashlib.sha256((folder/'article.html').read_bytes()).hexdigest(),
+                     'cards':[{'file':c['png'],'html':c['html'],'html_sha256':hashlib.sha256((folder/c['html']).read_bytes()).hexdigest(),'png_sha256':hashlib.sha256((folder/c['png']).read_bytes()).hexdigest() if (folder/c['png']).exists() else None} for c in manifest['card_pages']]}
+  (ROOT/'tools/preview-versions.json').write_text(json.dumps(versions,ensure_ascii=False,indent=2)+'\n')
   print(json.dumps({'built':list(ready),'planned':len(plans)},ensure_ascii=False))
 
 if __name__=='__main__':main()
