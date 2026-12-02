@@ -3,12 +3,12 @@
   "version": "1.0",
   "edition": "2026-12-02",
   "source_hashes": {
-    "source.md": "d96d6de116b6f982017d403378e3ad288ceb62dbc58ab511418149f52cc20805",
+    "source.md": "3e0b08cd6386d03766713eb6642d3f87b575544be8561a4115958b8686fb4f58",
     "diagrams.json": "dee9a9ee7340ffaad270b4d0143e9e9bead547fb77561a8f895afc95ce134904",
     "cards.json": "1fb8983dee2e71b8b8781d5ebc66f09b7a3ac96c850191c68196b95eac0c118e"
   },
   "build_hashes": {
-    "tools/build.py": "a936823072b523926967466c6383d48a279344c4df18dc93d7c9e7fd8fe7bffd",
+    "tools/build.py": "112fe199130c69c9566fa2a0e29c3bcdb7b5c91a836dd283900d81a0996bb898",
     "tools/markdown.mjs": "fc0f87bf9ab78e7640804b5a295bbb2bde9f195cb01f00b7a99b768721aba824",
     "tools/style.css": "a2e7d4616cc384be94efdd411ce333858b0b25e120790e00dbf73a398f503873",
     "topics.json": "9e0a54b8492066192e358249c83ae6361e8a0fb171d8bb8ad669f048833722da",

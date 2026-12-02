@@ -3,7 +3,7 @@ id: G04
 title: 让流程、状态与数据讲同一件事
 subtitle: 图画完仍走不通，先别急着重画。
 version: 1.0
-status: materials-generated-browser-pending
+status: editorially-reviewed-browser-checked
 competencies: [C04]
 lessons: [L04.01, L04.02, L04.03]
 question: 流程已经画完，为什么开发和业务还是各有理解？
