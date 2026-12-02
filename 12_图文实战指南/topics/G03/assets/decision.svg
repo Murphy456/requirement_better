@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-label="有条件决定要同时具备证据、权责与资源"><title>有条件决定要同时具备证据、权责与资源</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
+<polyline points="180,140 180,430 280,430 280,490" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="280,490 286.0,476.0 274.0,476.0" fill="#53716a"/>
+<polyline points="540,140 540,430 440,430 440,490" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="440,490 446.0,476.0 434.0,476.0" fill="#53716a"/>
+<polyline points="360.0,360 360.0,490" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360.0,490 366.0,476.0 354.0,476.0" fill="#53716a"/>
+<polyline points="360.0,600 360.0,720" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360.0,720 366.0,706.0 354.0,706.0" fill="#53716a"/>
+<text class="label" x="470" y="665" text-anchor="middle">落实后检查</text>
+<polyline points="210,775 70,775 70,545 210,545" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="210,545 196.0,539.0 196.0,551.0" fill="#53716a"/>
+<text class="label" x="95" y="660" text-anchor="middle">复议</text>
+<rect x="30" y="40" width="300" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="180.0" y="79.36000000000001" text-anchor="middle" font-size="28">证据与目标</text>
+<text x="180.0" y="118.56" text-anchor="middle" font-size="28">要改变哪段工作</text>
+<rect x="390" y="40" width="300" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="540.0" y="79.36000000000001" text-anchor="middle" font-size="28">权责与剩余工作</text>
+<text x="540.0" y="118.56" text-anchor="middle" font-size="28">谁能决定、谁接手</text>
+<rect x="210" y="260" width="300" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="299.35999999999996" text-anchor="middle" font-size="28">资源与必要条件</text>
+<text x="360.0" y="338.55999999999995" text-anchor="middle" font-size="28">这轮能否兑现</text>
+<rect x="210" y="490" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="534.36" text-anchor="middle" font-size="28">有条件提议</text>
+<text x="360.0" y="573.5600000000001" text-anchor="middle" font-size="28">范围、异议、待确认</text>
+<rect x="210" y="720" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="764.36" text-anchor="middle" font-size="28">取得新证据</text>
+<text x="360.0" y="803.5600000000001" text-anchor="middle" font-size="28">继续、调整或暂停</text>
+<text class="label" x="360" y="880" text-anchor="middle">业务同意与访问许可分别确认；没有凭据就保留待办</text>
+</svg>

@@ -45,6 +45,29 @@
       }
     ]
   },
+  "G03": {
+    "article_sha256": "b4eb3e404e456473188ce663397a2b3f62d02adab32d9215e69e685e4660105b",
+    "cards": [
+      {
+        "file": "cards/summary-01.png",
+        "html": "cards/summary-01.html",
+        "html_sha256": "6a882a9928ca117ae3fa5773393757a66b7253c6c629994382d0e8243817ba2b",
+        "png_sha256": "602d5c5eb25918ed416294e194bc0e16cc27cdeb66627bbf918782e6799e56e0"
+      },
+      {
+        "file": "cards/summary-02.png",
+        "html": "cards/summary-02.html",
+        "html_sha256": "f55a0022e3d8dae67f5c7133dade631380e38cf13fae0ad5aab108fcdbf79859",
+        "png_sha256": "4ed1cd27b4cf92891ebb7d24f07e75e812a80c24b4ba255a4ff3c922260be7f6"
+      },
+      {
+        "file": "cards/summary-03.png",
+        "html": "cards/summary-03.html",
+        "html_sha256": "50196d068b783ad9a13a8dc48fef476ad12abe27789bc8ec5f5d9bf09bee3e5f",
+        "png_sha256": "ddb10c90137ba4a090f6e60cfb556a9e1de0d7a5eedd63ce201d101e8cca76c0"
+      }
+    ]
+  },
   "G04": {
     "article_sha256": "14507fd6355debc5a155e3140023771aa25dbef42d8118efecb9a22b17e9fd05",
     "cards": [
@@ -119,6 +142,29 @@
         "html": "cards/full-09.html",
         "html_sha256": "1fb1066d7dafd6b911b993c89561c7b3b48efb03eb19d5c8a4b12c1c647e18b1",
         "png_sha256": "6700b573ccbf22dcaff0880eb1357bf49aa99ead0531ad1664ca9f3ef5d80a3c"
+      }
+    ]
+  },
+  "G05": {
+    "article_sha256": "77bcb943aa90bd5621e64a9dcf7a1d1217983a599674a5b248389c698ef6a946",
+    "cards": [
+      {
+        "file": "cards/summary-01.png",
+        "html": "cards/summary-01.html",
+        "html_sha256": "957d3dc54ba96934fb0344c611855061b06deb5fbd82a357512a8f143e56bcee",
+        "png_sha256": "8557559baded02a59fece345e0bc2ac5498aa1c391b5ae0bd9b73e6f203cd385"
+      },
+      {
+        "file": "cards/summary-02.png",
+        "html": "cards/summary-02.html",
+        "html_sha256": "b45222ed2f53a3aaa31f755a0d9ce2184c9bc9d9d540336a3dbfbeb3da6a9a0a",
+        "png_sha256": "dd156d4814e95f3746efd4ee5d4bcd3b340a050fe7a5c36ec73c29c745c1fe5a"
+      },
+      {
+        "file": "cards/summary-03.png",
+        "html": "cards/summary-03.html",
+        "html_sha256": "af7946b4ddb22fc64205439deae4b66eac56a722a9e498ed11a1019eda6367c1",
+        "png_sha256": "99c5671aa20abd01f6842683d49d139c8ce94aff287f362d7311aaded8c84cc9"
       }
     ]
   },

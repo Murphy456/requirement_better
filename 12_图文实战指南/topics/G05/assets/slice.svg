@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1060" role="img" aria-label="最小首版同时保留正常、失败与保护路径"><title>最小首版同时保留正常、失败与保护路径</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
+<polyline points="360.0,135 360.0,245" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360.0,245 366.0,231.0 354.0,231.0" fill="#53716a"/>
+<text class="label" x="460" y="195" text-anchor="middle">允许读取</text>
+<polyline points="530,85 710,85 710,835 695,835" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="695,835 709.0,841.0 709.0,829.0" fill="#53716a"/>
+<text class="label" x="660" y="410" text-anchor="middle">不允许</text>
+<polyline points="270,345 270,415 180,415 180,490" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="180,490 186.0,476.0 174.0,476.0" fill="#53716a"/>
+<polyline points="450,345 450,415 540,415 540,490" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="540,490 546.0,476.0 534.0,476.0" fill="#53716a"/>
+<polyline points="180.0,600 180.0,780" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="180.0,780 186.0,766.0 174.0,766.0" fill="#53716a"/>
+<polyline points="540,600 540,690 365,690 365,345" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="365,345 359.0,359.0 371.0,359.0" fill="#53716a"/>
+<text class="label" x="510" y="735" text-anchor="middle">重核授权后重试</text>
+<rect x="190" y="35" width="340" height="100" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="74.36000000000001" text-anchor="middle" font-size="28">HR 手选材料与 JD</text>
+<text x="360.0" y="113.56" text-anchor="middle" font-size="28">核对当前授权</text>
+<rect x="190" y="245" width="340" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="284.35999999999996" text-anchor="middle" font-size="28">读取与条目比对</text>
+<text x="360.0" y="323.55999999999995" text-anchor="middle" font-size="28">标明材料和 JD 版本</text>
+<rect x="25" y="490" width="310" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="180.0" y="534.36" text-anchor="middle" font-size="28">已读取：支持或待核</text>
+<text x="180.0" y="573.5600000000001" text-anchor="middle" font-size="28">片段、出处、问题</text>
+<rect x="390" y="490" width="305" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="542.5" y="534.36" text-anchor="middle" font-size="28">读取失败：另列原因</text>
+<text x="542.5" y="573.5600000000001" text-anchor="middle" font-size="28">不伪造评分、留去向</text>
+<rect x="25" y="780" width="310" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="180.0" y="824.36" text-anchor="middle" font-size="28">HR 核查与业务判断</text>
+<text x="180.0" y="863.5600000000001" text-anchor="middle" font-size="28">留依据，必要时补证</text>
+<rect x="390" y="780" width="305" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="542.5" y="824.36" text-anchor="middle" font-size="28">权限条件不成立</text>
+<text x="542.5" y="863.5600000000001" text-anchor="middle" font-size="28">拒绝相关访问</text>
+<text class="label" x="360" y="975" text-anchor="middle">待核不等于否定；再次打开历史仍核对当前权限</text>
+<text class="label" x="360" y="1020" text-anchor="middle">在途撤权另待决定；本图不替代完整需求条目</text>
+</svg>

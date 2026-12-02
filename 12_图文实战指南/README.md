@@ -2,9 +2,10 @@
 
 面向有业务经验的产品与业务人员。先从[工作问题导航](index.html)挑一个正在遇到的问题，读完案例后，带自己的材料做小任务，再展开参考自查。不需要按课时打卡，完整项目选做。
 
-G01 问题、G02 证据、G04 建模、G06 需求表达四篇已完成制作与浏览器阅读检查。其余八篇保留规划入口。原十模块讲义和 v1.1 招聘候选版作为参考与编辑底稿保留。
+G01 问题、G02 证据、G03 范围、G04 建模、G05 方案、G06 需求表达六篇已完成制作与浏览器阅读检查。其余六篇保留规划入口。原十模块讲义和 v1.1 招聘候选版作为参考与编辑底稿保留。
 
 - [G01 问题专题](topics/G01/article.html) · [G02 证据专题](topics/G02/article.html)
+- [G03 范围责任](topics/G03/article.html) · [G05 方案比较](topics/G05/article.html)
 - [G06 完整阅读页](topics/G06/article.html) · [G06 复核与验收](topics/G06/验收记录.md)
 - [G04 完整阅读页](topics/G04/article.html) · [Markdown 母稿](topics/G04/source.md)
 - [G04 完整图片与摘要图卡](topics/G04/images.html) · [文件与版本清单](topics/G04/delivery.json)

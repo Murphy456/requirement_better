@@ -1,0 +1,219 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>范围、责任与成功口径怎样谈清</title><style>:root{color-scheme:light;--paper:#f7f5ef;--ink:#1e302f;--muted:#586b68;--line:#d8e1db;--accent:#195d51;--tint:#e8f1eb;--orange:#b65b32;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font-size:18px;line-height:1.95}a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid #b65b32;outline-offset:4px}
+.frame{width:min(840px,calc(100% - 48px));margin:auto}.top{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.06em}.top a{text-decoration:none}.eyebrow{font-size:12px;letter-spacing:.13em;font-weight:750;color:var(--accent)}header{padding:55px 0 35px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(32px,5.5vw,49px);line-height:1.37;letter-spacing:-.025em;margin:14px 0 18px}header .subtitle{color:var(--muted);font-size:20px;line-height:1.8}.meta{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--muted);font-size:12px;margin-top:24px}.deck{border-left:3px solid var(--accent);padding:12px 20px;background:var(--tint);font-size:17px;margin:12px 0 32px}
+article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-height:1.5;margin:54px 0 20px;padding-top:16px;border-top:1px solid var(--line);font-family:"Noto Serif CJK SC",serif}article h3{font-size:21px;line-height:1.6;margin:30px 0 10px}p{margin:16px 0}strong{font-weight:750}blockquote{margin:24px 0;padding:4px 23px;border-left:3px solid var(--orange);background:#f6ebe2}ul,ol{padding-left:1.5em}li{margin:9px 0}code{background:#e9eeea;padding:2px 5px;border-radius:3px;font-size:.9em;overflow-wrap:anywhere}pre{overflow:auto;padding:20px;background:#e9eeea}figure{margin:32px 0;padding:16px 8px;background:#fffdfa;border:1px solid var(--line);border-radius:10px}figure svg{display:block;width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);line-height:1.7;padding:10px 14px 0}.table-wrap{overflow:auto;margin:28px 0;border:1px solid var(--line);border-radius:8px;background:#fffefa}table{width:100%;border-collapse:collapse;line-height:1.7;font-size:15px}th,td{vertical-align:top;text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);min-width:115px}th{background:var(--tint);font-weight:750}tr:last-child td{border-bottom:0}details{border:1px solid #b8cfc1;background:#fffefa;padding:20px;border-radius:9px;margin:28px 0}summary{font-weight:750;color:var(--accent);cursor:pointer}details[open] summary{margin-bottom:20px}.toc{background:#eeeee7;border-radius:8px;padding:16px 22px;margin:0 0 38px;font-size:14px}.toc summary{color:var(--muted)}.toc ol{margin:10px 0}.footer{padding:26px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer a{margin-right:16px}.topic-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.topic{padding:24px;background:#fffefa;border:1px solid var(--line);border-radius:9px;scroll-margin-top:20px}.topic h2{font-size:21px;line-height:1.6;margin:7px 0}.topic p{font-size:15px;color:var(--muted)}.status{font-size:12px;color:var(--accent)}.planned{color:#746c5b}.module-index{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;font-size:15px}.module-index>div{border-bottom:1px solid var(--line);padding:14px 0}.card-page{width:1080px;margin:0;background:var(--paper);font-size:31px;line-height:1.8}.card{width:1080px;padding:65px 72px 48px;background:var(--paper)}.card article{font-size:44px}.card h1{font-size:64px}.card h2{font-size:56px;margin:28px 0 26px;border-top:0;padding-top:0}.card h3{font-size:48px}.card p{margin:24px 0}.card .eyebrow{font-size:19px}.card .meta,.card .footer,.card figcaption{font-size:20px}.card table{font-size:40px}.card td,.card th{min-width:0;padding:16px 12px}.card .table-wrap{overflow:visible}.card details{display:block}.card details>summary{list-style:none}.card .summary-body{font-size:48px}.card .note{font-size:28px;color:var(--muted);margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.card .number{font-size:19px;color:var(--muted);float:right}.card-page .deck{font-size:30px}.card-page li{margin:18px 0}.card-page figure{padding:15px}
+@media(max-width:600px){body{font-size:17px;line-height:1.95}.frame{width:calc(100% - 36px)}.top{font-size:12px;padding:16px 0}header{padding-top:34px}.meta{font-size:11px}.subtitle{font-size:18px!important}.deck{padding:12px 15px;font-size:16px}.topic-list,.module-index{grid-template-columns:1fr}figure{padding:8px 0;margin:26px 0}figcaption{font-size:12px}table{font-size:14px}th,td{padding:11px 12px;min-width:120px}.toc{padding:15px 18px}article h2{margin-top:40px}details{padding:16px}}
+@media print{.top,.toc,.footer{display:none}body{background:white}header{padding-top:0}details{break-inside:avoid}figure,table{break-inside:avoid}}
+</style></head><body><div class="frame"><nav class="top"><a href="../../index.html">← 工作问题导航</a><a href="../../index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G03</div><h1>范围、责任与成功口径怎样谈清</h1><div class="subtitle">把没做的事和留下的工作，也放上桌。</div><div class="meta"><span>G03 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">从一场利益并不相同的模拟协商出发，写清决定、范围、剩余工作和三种成功口径。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">同一张图里，有三种不同的边界</a></li><li><a href="#part-2">先列决定，再找角色</a></li><li><a href="#part-3">信息已经相同，分歧仍然可能存在</a></li><li><a href="#part-4">范围外的工作，也要有去向</a></li><li><a href="#part-5">功能、使用、效果，各自回答一个问题</a></li><li><a href="#part-6">给自己的项目写一条可以复议的决定</a></li><li><a href="#part-7">来源与交叉阅读</a></li></ol></details><article><p>会议上大家都同意“提高招聘效率”。散会以后，HR 期待少翻简历，用人经理期待理由更可靠，交付人员却拿到“自动筛完”的一句要求。目标没有错，只是每个人把自己的那一段装进了同一个词里。</p>
+<p>先读过 <a href="../G01/article.html">G01 的问题简报</a>会更容易接上：一次观察支持存在回查，尚未证明它是主要负担。本篇继续问，谁有资格决定改善哪一段，剩下的工作又由谁接住。</p>
+<h2 id="part-1">同一张图里，有三种不同的边界</h2>
+<p>招聘原料 R-E01 是一位 HR 的自动刷简历愿望；R-E04 中，用人经理想看到信息出在哪段经历。二者并未给出已经批准的完整范围。</p>
+<div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
+<thead>
+<tr>
+<th>边界</th>
+<th>本案需要说清什么</th>
+<th>容易发生的越界</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>业务工作</td>
+<td>HR 对照岗位做初筛、核查待核项，决定是否进入后续沟通</td>
+<td>把系统给分当作业务已经作出判断</td>
+</tr>
+<tr>
+<td>系统承担</td>
+<td>读取当前有权材料，按 JD 条目呈现支持、待核和出处</td>
+<td>一句“自动筛完”夹带获取、淘汰、邀约等尚未确认的工作</td>
+</tr>
+<tr>
+<td>决策权限</td>
+<td>谁确认岗位口径、谁准许访问、谁接受首版与残留工作</td>
+<td>用一个负责人签字代替所有种类的授权</td>
+</tr>
+</tbody></table></div>
+<p>R-E03 给的是教学访问规则：当前授权岗位内可访问材料，联系方式不用于匹配与理由，撤权后再看历史结果也应拒绝。业务负责人认为“很有价值”，不能因此扩大访问；有访问权，也不表示对方已经同意评分口径或新流程。</p>
+<h2 id="part-2">先列决定，再找角色</h2>
+<p>“相关干系人”列得再长，也可能没人接住“核验经历没写清时谁去问”。把需要决定的事写在左边，角色才会具体。下面是 <strong>D-G03-01 新增教学协作设定</strong>，角色分工均为讨论候选，不能冒充 R-E03 已批准的责任制度。</p>
+<div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
+<thead>
+<tr>
+<th>事项</th>
+<th>提供信息</th>
+<th>执行</th>
+<th>确认结果</th>
+<th>有权作何种决定</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>岗位条目与证据强度</td>
+<td>用人经理给岗位意图；HR 给实际困难</td>
+<td>分析者整理条目与例子</td>
+<td>经理与 HR 核对可用性</td>
+<td>指定岗位负责人确认业务口径，不能授予平台访问权</td>
+</tr>
+<tr>
+<td>材料可访问范围</td>
+<td>权限负责人给授权状态及范围</td>
+<td>交付人员落实读取与拒绝</td>
+<td>权限负责人核对边界用例</td>
+<td>权限负责人按现有授权制度处理；不能代替业务选方案</td>
+</tr>
+<tr>
+<td>待核经历怎样补证</td>
+<td>HR 说明现有渠道；经理说明要核什么</td>
+<td>HR 发起核查并留出处</td>
+<td>指定业务复核角色确认结论</td>
+<td>业务负责人接受这段剩余工作；人手不足要重议</td>
+</tr>
+<tr>
+<td>首版试用与投入</td>
+<td>各方提供负担、依赖和风险</td>
+<td>交付人员按确定范围准备</td>
+<td>HR、权限与交付分别确认自己的条件</td>
+<td>业务负责人决定投入；任一必要条件未满足，不能仅凭其支持放行真实数据试用</td>
+</tr>
+</tbody></table></div>
+<p>一个人可以兼任几种角色，但要注明这次是在确认业务口径，还是行使访问授权。单人项目也有这种区别：你能改脚本，不代表你有权取得另一个团队的数据。</p>
+<h2 id="part-3">信息已经相同，分歧仍然可能存在</h2>
+<p>继续增加 <strong>D-G03-02 模拟协商</strong>：本轮最多组织两次完整初筛演练，不增加 HR 编制，也不同时建设三个平台接入。交付投入能否承担辅助比对仍未知，须先核实；这些是本节给定的资源条件，不是真实排期或已有估算。</p>
+<div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
+<thead>
+<tr>
+<th>角色的提议</th>
+<th>他在保护什么</th>
+<th>给别人的代价</th>
+<th>可以怎样谈</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>HR：先自动收集，别再让我手选</td>
+<td>减少选入材料的操作</td>
+<td>接入范围未知，交付增加依赖；经理的证据问题仍在</td>
+<td>先看选入是否真是主要负担，保留改判条件</td>
+</tr>
+<tr>
+<td>经理：每项都人工追到确定</td>
+<td>不愿错过或误判经历</td>
+<td>HR 核查次数与等待可能上升</td>
+<td>分开有支持、待核、经复核不满足，不承诺每份本轮必有最终结论</td>
+</tr>
+<tr>
+<td>交付：先做按分数排序</td>
+<td>较容易展示可见成果</td>
+<td>HR 仍需回原文，排序可能掩盖待核项</td>
+<td>先保留条目、出处与待核问题；排序是否需要另作决定</td>
+</tr>
+</tbody></table></div>
+<p>这不是谁没听懂。HR 的时间、经理对证据的要求、交付可承担的工作量，本来就可能互相牵制。不能用“再沟通一下”抹掉代价。</p>
+<p>本次比较两种可演练办法：A 使用现有表格，按条目记出处与待核；B 手选材料后，用辅助比对给出同样信息，HR 继续核查。A 不新增软件，但人工摘录仍在；B 可能省摘录，也增加检查错误引用与等待的工作。两者都不自动替 HR 作名单决定。</p>
+<p><strong>候选记录 DEC-G03-01</strong>：先用 A 建立可比任务记录；B 只有在现有投入能承受、授权边界与失败去向可验证时，进入第二次演练。真实项目需指定负责人、日期与确认凭据，当前保持“有条件提议”，不写“各方已批准”。</p>
+<p>保留异议：模拟 HR 仍认为手选负担被低估。记录下一步观察选入材料的动作与耗时；若它比定位证据更值得处理，重新比较获取方式。经理担心待核项长期悬着，则要指定核查接手人；若无人承担，缩小演练材料量或暂停，不能把积压留给一个没有同意接手的人。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-label="有条件决定要同时具备证据、权责与资源"><title>有条件决定要同时具备证据、权责与资源</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
+<polyline points="180,140 180,430 280,430 280,490" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="280,490 286.0,476.0 274.0,476.0" fill="#53716a"/>
+<polyline points="540,140 540,430 440,430 440,490" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="440,490 446.0,476.0 434.0,476.0" fill="#53716a"/>
+<polyline points="360.0,360 360.0,490" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360.0,490 366.0,476.0 354.0,476.0" fill="#53716a"/>
+<polyline points="360.0,600 360.0,720" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360.0,720 366.0,706.0 354.0,706.0" fill="#53716a"/>
+<text class="label" x="470" y="665" text-anchor="middle">落实后检查</text>
+<polyline points="210,775 70,775 70,545 210,545" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="210,545 196.0,539.0 196.0,551.0" fill="#53716a"/>
+<text class="label" x="95" y="660" text-anchor="middle">复议</text>
+<rect x="30" y="40" width="300" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="180.0" y="79.36000000000001" text-anchor="middle" font-size="28">证据与目标</text>
+<text x="180.0" y="118.56" text-anchor="middle" font-size="28">要改变哪段工作</text>
+<rect x="390" y="40" width="300" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="540.0" y="79.36000000000001" text-anchor="middle" font-size="28">权责与剩余工作</text>
+<text x="540.0" y="118.56" text-anchor="middle" font-size="28">谁能决定、谁接手</text>
+<rect x="210" y="260" width="300" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="299.35999999999996" text-anchor="middle" font-size="28">资源与必要条件</text>
+<text x="360.0" y="338.55999999999995" text-anchor="middle" font-size="28">这轮能否兑现</text>
+<rect x="210" y="490" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="534.36" text-anchor="middle" font-size="28">有条件提议</text>
+<text x="360.0" y="573.5600000000001" text-anchor="middle" font-size="28">范围、异议、待确认</text>
+<rect x="210" y="720" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="764.36" text-anchor="middle" font-size="28">取得新证据</text>
+<text x="360.0" y="803.5600000000001" text-anchor="middle" font-size="28">继续、调整或暂停</text>
+<text class="label" x="360" y="880" text-anchor="middle">业务同意与访问许可分别确认；没有凭据就保留待办</text>
+</svg>
+<figcaption>有条件决定要同时接住边界、责任和复议 · <a href="assets/decision.svg">查看原图</a></figcaption></figure>
+<p>图中三项输入缺一不可。证据说明为什么做，权责说明谁能决定与接手，资源说明当前承诺是否做得到。核查新证据后退回提议，意味着允许改范围；不是要求每个项目再走一次完整审批流程。</p>
+<h2 id="part-4">范围外的工作，也要有去向</h2>
+<div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
+<thead>
+<tr>
+<th>本轮候选范围内</th>
+<th>本轮不承诺</th>
+<th>谁接住未做的部分</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>HR 手选当前授权材料、选有效 JD</td>
+<td>自动访问全部平台与岗位</td>
+<td>HR 暂按现有授权渠道选入；若负担过高重议</td>
+</tr>
+<tr>
+<td>按条目呈现支持、出处、待核；读取失败另列</td>
+<td>自动淘汰、邀约或保证录用质量</td>
+<td>HR 按业务流程判断名单，经理参与口径确认</td>
+</tr>
+<tr>
+<td>记录核查结论与依据</td>
+<td>自动补齐原材料没写的经历</td>
+<td>HR 发起补证；责任与容量未落实则不进入该项试用</td>
+</tr>
+<tr>
+<td>明确历史依据与当前访问边界</td>
+<td>打开历史即静默按最新 JD 改判</td>
+<td>重评由明确动作发起，具体要求见 G06；在途撤权另待决定</td>
+</tr>
+</tbody></table></div>
+<p>“范围外”不等于没有成本。手选、复核、等待、维护模板仍属于完整工作，只是未交给新系统。写边界时把这些工作一并交接，才不会在项目完成时突然出现一批没人管的事情。</p>
+<h2 id="part-5">功能、使用、效果，各自回答一个问题</h2>
+<div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
+<thead>
+<tr>
+<th>口径</th>
+<th>单位与分母</th>
+<th>基线及怎样取证</th>
+<th>暂停或改判条件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>功能：应有的出处与待核是否正确呈现</td>
+<td>每个固定输入场景；通过场景数/全部约定场景数，列出失败，不能只挑正常例</td>
+<td>演练前确定材料、预期与版本；基线是约定行为，不是旧系统正确率</td>
+<td>越权、无依据当已确认等保护条件失败，暂停相关真实数据试用</td>
+</tr>
+<tr>
+<td>使用：能否走完初筛任务</td>
+<td>每次符合试用条件且已开始的任务；完成数/全部开始数，失败与中途放弃保留</td>
+<td>记录开始、完成、退出与原因；本案尚无真实完成率</td>
+<td>放弃集中在某一步，先查入口、责任或材料，不用登录数替代</td>
+</tr>
+<tr>
+<td>效果：总工作是否改善</td>
+<td>每批可比任务分别记选入、操作、等待、回查、复核；未完成不伪造总时长</td>
+<td>先记现有流程，再记候选；岗位、材料量、难度、熟练度尽量可比，未测为未知</td>
+<td>若只是把负担转给经理、核查质量下降，或未见足够改善，调整范围再测</td>
+</tr>
+</tbody></table></div>
+<p>这三行不能互相替代。功能正确是必要基础；有人使用也不能单独证明省时。本案没有时间基线，不能先填一个节省百分比。效果如何比较、怎样保留失败任务，后续由效果专题继续展开。</p>
+<h2 id="part-6">给自己的项目写一条可以复议的决定</h2>
+<p>挑一个最近的范围争议。先写一项具体决定，分别问谁提供信息、执行、确认、有权决定。然后写范围内、范围外、剩余工作接手人，以及一个会使你改判的新发现。</p>
+<p>一个人也能完成：轮流站在使用者、交付者和承担剩余工作者的位置，各写一句“我还要付出什么”。不要假装他们已同意；缺少确认的人和凭据就是下一步待办。少提示变式：换到没有外部软件的流程改进，仍找出业务同意、资源承诺与访问许可是否存在不同责任。</p>
+<details><summary>完成后再看：怎样检查这份决定</summary>
+
+<p>一份可用记录可以很短：先试条目化模板；业务负责人待确认投入，权限负责人待确认材料边界，HR 待确认核查容量；自动收集暂不做，选入负担由 HR 记录，若成为主要负担则重议。它说明提议、缺口与下一步，没有假造批准。</p>
+<p>另一份合理记录也可能先试辅助比对，但须拿出能承担投入、合法可访问材料、失败去向与复核分工的依据。方法不要求所有人选 A，只要求代价与条件站得住。</p>
+<p>自查：每个范围外事项是否仍有人接？访问许可有没有被业务支持替代？功能检查、使用与效果是否各有单位和分母？暂停条件触发时谁行动？若只有“大家一致同意提高效率”，还不能指导执行。</p>
+</details>
+
+<h2 id="part-7">来源与交叉阅读</h2>
+<p>R-E01–04 为<a href="https://github.com/Murphy456/requirement_better/blob/d204b35cec35cc388f3c30d7e92a58d81a1a00dc/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">招聘助手原有教学模拟</a>。D-G03-01、02 和 DEC-G03-01 为本篇新增教学设定或有条件提议，无真实协商或批准的声称。</p>
+<p>知识位置为 <a href="../../../01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K01_%E9%9C%80%E6%B1%82%E6%9C%AC%E8%B4%A8%E4%B8%8E%E5%B1%82%E6%AC%A1.md">K01 需求层次</a>、<a href="../../../01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K02_%E7%9B%AE%E6%A0%87%E8%8C%83%E5%9B%B4%E4%B8%8E%E5%B9%B2%E7%B3%BB%E4%BA%BA.md">K02 目标范围与干系人</a>，对应 C01、C02 及三课。回到 <a href="../G01/article.html">G01</a>检查最初问题；已确定的系统义务可参考 <a href="../G06/article.html">G06</a>写到可观察。</p>
+</article><footer class="footer"><a href="source.md">源文档</a><a href="../../index.html">全部专题</a><span>G03 · 2026-12-02</span></footer></div></body></html>
