@@ -1,4 +1,50 @@
 {
+  "G01": {
+    "article_sha256": "6e539f029f4fe522f50025e09d53c0c85c6d91065d451a37de2aac0e3623b9f0",
+    "cards": [
+      {
+        "file": "cards/summary-01.png",
+        "html": "cards/summary-01.html",
+        "html_sha256": "93109d2cbe07cc852cb2ae80e4553d3268133f44322eb393d8baf2d7bf390ab4",
+        "png_sha256": "a589ee5d14adf119d2deb3a659e0e77e9c23e46905709c094e0debbe21d35404"
+      },
+      {
+        "file": "cards/summary-02.png",
+        "html": "cards/summary-02.html",
+        "html_sha256": "bbbcf048c41c575addb1cc7095af7c5d9f056370871a0c14994e549932d74b6a",
+        "png_sha256": "bc74416de39f6968a2719976ef4bcd060331fb3597a25b07568662f9b6104000"
+      },
+      {
+        "file": "cards/summary-03.png",
+        "html": "cards/summary-03.html",
+        "html_sha256": "f38691a03f01af816fa455df276d0747f4281de0b6bcf16925a5c2f8340cb5f9",
+        "png_sha256": "e69068cc6608613eee6367c1feb0e4036504640409ed84a452a9562c28283422"
+      }
+    ]
+  },
+  "G02": {
+    "article_sha256": "6dc72ea5a51240abd794ed87925f2fa20b93eb7fdb8bc41de20c94e75fee286b",
+    "cards": [
+      {
+        "file": "cards/summary-01.png",
+        "html": "cards/summary-01.html",
+        "html_sha256": "d5292e964a9053135dd01d026d3a3edb7b77181398ac4e5482bfd54e319a00d0",
+        "png_sha256": "0aced6a2a6860fabc88022f1751ade07927e4447bde4f4187f9d21dce7835e78"
+      },
+      {
+        "file": "cards/summary-02.png",
+        "html": "cards/summary-02.html",
+        "html_sha256": "a9d9e1f6f0ed75d129fde8fba1810caa85ae0e0d4ed18448bca1ee7eb8de309c",
+        "png_sha256": "6c11eeb22beaa216604320b871fcfeab0c4f05b1087d7ada7ba85db798257f80"
+      },
+      {
+        "file": "cards/summary-03.png",
+        "html": "cards/summary-03.html",
+        "html_sha256": "faa2d6ebf5ef63737fa5fa912cf1ec5d27d1473f26f7bf37a92b543499cbab33",
+        "png_sha256": "846ebf6f9fe1c12ea8293904f19e13b14f04c9c9799c7e03bc6ac2ee03ded1aa"
+      }
+    ]
+  },
   "G04": {
     "article_sha256": "14507fd6355debc5a155e3140023771aa25dbef42d8118efecb9a22b17e9fd05",
     "cards": [

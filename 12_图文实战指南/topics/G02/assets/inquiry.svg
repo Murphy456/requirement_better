@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1100" role="img" aria-label="能定位就回查，记不清就换取证方式"><title>能定位就回查，记不清就换取证方式</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
+<polyline points="280,140 280,185 180,185 180,230" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="180,230 186.0,216.0 174.0,216.0" fill="#53716a"/>
+<polyline points="440,140 440,185 540,185 540,230" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="540,230 546.0,216.0 534.0,216.0" fill="#53716a"/>
+<polyline points="180.0,335 180.0,465" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="180.0,465 186.0,451.0 174.0,451.0" fill="#53716a"/>
+<polyline points="540.0,335 540.0,465" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="540.0,465 546.0,451.0 534.0,451.0" fill="#53716a"/>
+<polyline points="180,575 180,655 290,655 290,735" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="290,735 296.0,721.0 284.0,721.0" fill="#53716a"/>
+<polyline points="540,575 540,655 430,655 430,735" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="430,735 436.0,721.0 424.0,721.0" fill="#53716a"/>
+<polyline points="360.0,845 360.0,950" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360.0,950 366.0,936.0 354.0,936.0" fill="#53716a"/>
+<polyline points="510,1005 705,1005 705,87 530,87" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="530,87 544.0,93.0 544.0,81.0" fill="#53716a"/>
+<text class="label" x="625" y="720" text-anchor="middle">补证或改问</text>
+<rect x="190" y="35" width="340" height="105" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="76.86000000000001" text-anchor="middle" font-size="28">回到一次具体经历</text>
+<text x="360.0" y="116.06" text-anchor="middle" font-size="28">哪个任务、哪份材料</text>
+<rect x="30" y="230" width="300" height="105" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="180.0" y="271.85999999999996" text-anchor="middle" font-size="28">能定位</text>
+<text x="180.0" y="311.05999999999995" text-anchor="middle" font-size="28">核对对象与时点</text>
+<rect x="390" y="230" width="300" height="105" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="540.0" y="271.85999999999996" text-anchor="middle" font-size="28">记不清或只有观点</text>
+<text x="540.0" y="311.05999999999995" text-anchor="middle" font-size="28">保留不确定</text>
+<rect x="30" y="465" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="180.0" y="509.35999999999996" text-anchor="middle" font-size="28">回查原文与记录</text>
+<text x="180.0" y="548.56" text-anchor="middle" font-size="28">查来源是否同一条</text>
+<rect x="390" y="465" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="540.0" y="509.35999999999996" text-anchor="middle" font-size="28">请演示一次任务</text>
+<text x="540.0" y="548.56" text-anchor="middle" font-size="28">分开估计与观察</text>
+<rect x="210" y="735" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="779.36" text-anchor="middle" font-size="28">记支持范围与冲突</text>
+<text x="360.0" y="818.5600000000001" text-anchor="middle" font-size="28">不把空白当否定</text>
+<rect x="210" y="950" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="994.36" text-anchor="middle" font-size="28">选择下一取证动作</text>
+<text x="360.0" y="1033.56" text-anchor="middle" font-size="28">它会改变哪个决定</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 850" role="img" aria-label="把问题、依据和检查连成可修订的小闭环"><title>把问题、依据和检查连成可修订的小闭环</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
+<polyline points="310,125.0 400,125.0" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="400,125.0 386.0,119.0 386.0,131.0" fill="#53716a"/>
+<text class="label" x="355" y="100" text-anchor="middle">查什么</text>
+<polyline points="170,185 170,280 290,280 290,340" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="290,340 296.0,326.0 284.0,326.0" fill="#53716a"/>
+<text class="label" x="340" y="255" text-anchor="middle">限定比较范围</text>
+<polyline points="540,185 540,280 430,280 430,340" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="430,340 436.0,326.0 424.0,326.0" fill="#53716a"/>
+<text class="label" x="580" y="245" text-anchor="middle">支持判断</text>
+<polyline points="290,450 290,535 170,535 170,610" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="170,610 176.0,596.0 164.0,596.0" fill="#53716a"/>
+<polyline points="310,667.5 400,667.5" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="400,667.5 386.0,661.5 386.0,673.5" fill="#53716a"/>
+<text class="label" x="355" y="650" text-anchor="middle">预测</text>
+<polyline points="680,665 705,665 705,125 680,125" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="680,125 694.0,131.0 694.0,119.0" fill="#53716a"/>
+<text class="label" x="667" y="405" text-anchor="middle">补证</text>
+<polyline points="540,725 540,800 12,800 12,125 30,125" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="30,125 16.0,119.0 16.0,131.0" fill="#53716a"/>
+<text class="label" x="60" y="490" text-anchor="middle">改判</text>
+<rect x="30" y="65" width="280" height="120" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="170.0" y="114.74" text-anchor="middle" font-size="27">问题与需要</text>
+<text x="170.0" y="152.54" text-anchor="middle" font-size="27">谁在何时受什么影响</text>
+<rect x="400" y="65" width="280" height="120" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="540.0" y="114.36000000000001" text-anchor="middle" font-size="28">可回查依据</text>
+<text x="540.0" y="153.56" text-anchor="middle" font-size="28">陈述、过程、原文</text>
+<rect x="220" y="340" width="280" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="384.35999999999996" text-anchor="middle" font-size="28">暂时的选择</text>
+<text x="360.0" y="423.55999999999995" text-anchor="middle" font-size="28">边界与改判条件</text>
+<rect x="30" y="610" width="280" height="115" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="170.0" y="656.86" text-anchor="middle" font-size="28">可观察的要求</text>
+<text x="170.0" y="696.0600000000001" text-anchor="middle" font-size="28">条目、出处、待核</text>
+<rect x="400" y="610" width="280" height="115" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="540.0" y="656.86" text-anchor="middle" font-size="28">检查输出与工作</text>
+<text x="540.0" y="696.0600000000001" text-anchor="middle" font-size="28">保留反例与未知</text>
+<text class="label" x="360" y="835" text-anchor="middle">每条关系都要有理由、限制或下一取证动作</text>
+</svg>
