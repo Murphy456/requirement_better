@@ -1,0 +1,49 @@
+{
+  "id": "G08",
+  "version": "1.0",
+  "edition": "2026-12-02",
+  "source_hashes": {
+    "source.md": "16ba5847f81ae33ef8045e6435843e86701fc7b019d47815a7405dc3581aaed7",
+    "diagrams.json": "f09d83e2f05e6369d4e5a7e3b10bb71499e51cb4542e1eb7a2ad191836244eab",
+    "cards.json": "277d0753c250749a02786b9efa9af47e25993bc7f94bc465605fcda17506ccb8"
+  },
+  "build_hashes": {
+    "tools/build.py": "8fc20780a2be065a9662b4c4042c7f829743b111995b7602081331f443d74594",
+    "tools/markdown.mjs": "fc0f87bf9ab78e7640804b5a295bbb2bde9f195cb01f00b7a99b768721aba824",
+    "tools/style.css": "a2e7d4616cc384be94efdd411ce333858b0b25e120790e00dbf73a398f503873",
+    "topics.json": "9e0a54b8492066192e358249c83ae6361e8a0fb171d8bb8ad669f048833722da",
+    "modules.json": "93703ea71336608c4679432ca4e2465b0a08d66b4d6037bd3ef0c2c93246cd63"
+  },
+  "artifact_hashes": {
+    "article.html": "67a4ec3517519e50eb102d7e5738ad703e4ad7e8b1e8c37241d4e0fc215af1a0",
+    "images.html": "ee0d83d55fb7bd431579624a01e901ed9bbdd5b4b0d325d3279df2e58f1559cd",
+    "assets/readiness.svg": "0778ddaf007ebe67ec7c3f6cd2217690dac67a1be89edc26a88912ff8e73d188",
+    "channels/wechat.md": "8c7c0c49e243179e360c4d0e9d84290f9266bcad62efcb3d4f86ceb649927ca1",
+    "channels/xiaohongshu.md": "2a8a5108b7ea5831981381ce71d2ead356c06fbe3152e84973f212f987c51ec7",
+    "channels/x.md": "9dabac44da3df15a51df988c62e5e280d2e024b4d4f1490bc5174ac60795d1b7",
+    "cards/summary-03.html": "5a589eecd54781c02716278f52187f1d8ad107e0303116c82d462bb057b0fefd",
+    "cards/summary-01.html": "25a92401ced190557d27e2c2e61c2ceabc57a93502932dbaa72b65bfeaea0d84",
+    "cards/summary-02.html": "bf0272d635b372ce5015d1b48f446e26b7b7b8cc11df71ca7ce95ed13369c297"
+  },
+  "reading": "article.html",
+  "images": "images.html",
+  "card_pages": [
+    {
+      "html": "cards/summary-01.html",
+      "png": "cards/summary-01.png",
+      "purpose": "summary"
+    },
+    {
+      "html": "cards/summary-02.html",
+      "png": "cards/summary-02.png",
+      "purpose": "summary"
+    },
+    {
+      "html": "cards/summary-03.html",
+      "png": "cards/summary-03.png",
+      "purpose": "summary"
+    }
+  ],
+  "published": false,
+  "reader_validated": false
+}
