@@ -133,9 +133,11 @@ def build_index(plans,ready):
         record=json.loads(record_path.read_text())
         if record.get('article_sha256')==hashlib.sha256((folder/'article.html').read_bytes()).hexdigest() and {v['width'] for v in record.get('viewports',[])}=={390,1280} and all(v.get('answer_toggle') and v.get('toc') and not v.get('overflow') for v in record['viewports']):
           status='阅读检查通过 · 待实际发布与读者反馈'
-    items.append(f'<section class="topic" id="{p["id"]}"><div class="eyebrow">{p["id"]}</div><h2>{heading}</h2><p>{html.escape(m.get("question",m.get("summary","")))}</p><span class="status '+('' if p['id'] in ready else 'planned')+'">'+status+'</span></section>')
+    link_topics=lambda ids:' · '.join(f'<a href="topics/{topic}/article.html">{topic}</a>' for topic in ids)
+    reading='<p>可独立阅读。'+('需要背景时先看：'+link_topics(p.get('background',[]))+'。' if p.get('background') else '无需预读其他专题。')+'继续处理：'+link_topics(p.get('continue',[]))+'。</p>'
+    items.append(f'<section class="topic" id="{p["id"]}"><div class="eyebrow">{p["id"]}</div><h2>{heading}</h2><p>{html.escape(m.get("question",m.get("summary","")))}</p>{reading}<span class="status '+('' if p['id'] in ready else 'planned')+'">'+status+'</span></section>')
   mod_html=''.join('<div><strong>'+html.escape(m['id']+' '+m['title'])+'</strong><br/>'+ ' · '.join(f'<a href="#{t}">{t}</a>' for t in m['topics'])+'</div>' for m in modules)
-  main='<div class="frame"><nav class="top"><a href="../README.md">需求工程</a><a href="#modules">十模块索引</a></nav><header><div class="eyebrow">REQUIREMENTS / FIELD GUIDE</div><h1>把需求工作<br/>做得有依据。</h1><p class="subtitle">面向有经验的产品与业务人员。带着工作问题来，沿完整案例找方法、看取舍，再改一份自己的材料。</p></header><p class="deck">先看眼前的问题，或从体系索引补充。案例为教学模拟，完整项目选做；没有视频与固定课时要求。</p><div class="topic-list">'+''.join(items)+'</div><section id="modules"><h2>按知识位置查找</h2><div class="module-index">'+mod_html+'</div></section><footer class="footer">源稿与图表统一维护。实际平台发布、真实读者反馈单独记录。<br/><a href="README.md">使用与维护</a><a href="../course-map.html">课程概览</a></footer></div>'
+  main='<div class="frame"><nav class="top"><a href="../README.md">需求工程</a><a href="#modules">十模块索引</a></nav><header><div class="eyebrow">REQUIREMENTS / FIELD GUIDE</div><h1>把需求工作<br/>做得有依据。</h1><p class="subtitle">面向有经验的产品与业务人员。带着工作问题来，沿完整案例找方法、看取舍，再改一份自己的材料。</p></header><p class="deck">先看眼前的问题，或从体系索引补充。案例为教学模拟，完整项目选做；没有视频与固定课时要求。</p><div class="topic-list">'+''.join(items)+'</div><section id="modules"><h2>按知识位置查找</h2><div class="module-index">'+mod_html+'</div></section><footer class="footer">源稿与图表统一维护。实际平台发布、真实读者反馈单独记录。<br/><a href="README.md">使用与维护</a><a href="全量验收记录.md">交付与未决事项</a><a href="../course-map.html">课程概览</a></footer></div>'
   (ROOT/'index.html').write_text(document('需求工程图文实战指南',main))
 
 def main():
@@ -148,6 +150,7 @@ def main():
     folder=ROOT/'topics'/topic;manifest=json.loads((folder/'delivery.json').read_text())
     versions[topic]={'article_sha256':hashlib.sha256((folder/'article.html').read_bytes()).hexdigest(),
                      'cards':[{'file':c['png'],'html':c['html'],'html_sha256':hashlib.sha256((folder/c['html']).read_bytes()).hexdigest(),'png_sha256':hashlib.sha256((folder/c['png']).read_bytes()).hexdigest() if (folder/c['png']).exists() else None} for c in manifest['card_pages']]}
+  versions['_entrypoints']={'index_sha256':hashlib.sha256((ROOT/'index.html').read_bytes()).hexdigest(),'course_map_sha256':hashlib.sha256((ROOT.parent/'course-map.html').read_bytes()).hexdigest()}
   (ROOT/'tools/preview-versions.json').write_text(json.dumps(versions,ensure_ascii=False,indent=2)+'\n')
   print(json.dumps({'built':list(ready),'planned':len(plans)},ensure_ascii=False))
 

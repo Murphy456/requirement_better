@@ -8,10 +8,10 @@
     "cards.json": "28f8ce1b440971594694c16287415b681641cbfa1eb3f8ed0169485fbe66ff99"
   },
   "build_hashes": {
-    "tools/build.py": "8fc20780a2be065a9662b4c4042c7f829743b111995b7602081331f443d74594",
+    "tools/build.py": "3f52cad394802c4b46c41946400e2c746bb5fd8bda6eaaf7de95b65bfb4ddf08",
     "tools/markdown.mjs": "fc0f87bf9ab78e7640804b5a295bbb2bde9f195cb01f00b7a99b768721aba824",
     "tools/style.css": "a2e7d4616cc384be94efdd411ce333858b0b25e120790e00dbf73a398f503873",
-    "topics.json": "9e0a54b8492066192e358249c83ae6361e8a0fb171d8bb8ad669f048833722da",
+    "topics.json": "75ac1905a6af1e958ba29a38be40c9d30331547dd173e0621abf00334532d3dc",
     "modules.json": "93703ea71336608c4679432ca4e2465b0a08d66b4d6037bd3ef0c2c93246cd63"
   },
   "artifact_hashes": {

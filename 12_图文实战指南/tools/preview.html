@@ -41,7 +41,7 @@
       frame.src=paths[surface.value];
     }
     frame.addEventListener('load',()=>{measure.textContent=`实际内容视口 ${frame.contentWindow.innerWidth} × ${frame.contentWindow.innerHeight} CSS px；浏览器内框架测试，不是手机实机。`;});
-    frame.addEventListener('load',()=>{proof.textContent=JSON.stringify(versions[topic.value]||{error:'该专题尚无构建版本'},null,2);});
+    frame.addEventListener('load',()=>{proof.textContent=JSON.stringify((['index','map'].includes(surface.value)?versions._entrypoints:versions[topic.value])||{error:'该页面尚无构建版本'},null,2);});
     size.addEventListener('change',openPage);
     surface.addEventListener('change',openPage);
     document.querySelector('#open').addEventListener('click',openPage);

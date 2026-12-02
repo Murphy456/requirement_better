@@ -5,7 +5,7 @@
   "real_device": false,
   "published": false,
   "reader_validated": false,
-  "article_sha256": "b4eb3e404e456473188ce663397a2b3f62d02adab32d9215e69e685e4660105b",
+  "article_sha256": "c77b3e0f626301a01f02eb6a928fb3cc9b7b057acb36290a1e4250a019c61b58",
   "cards": [
     {
       "file": "cards/summary-01.png",
@@ -35,6 +35,10 @@
       "overflow": false,
       "scroll_width": 375,
       "tables": [
+        {
+          "client": 337,
+          "scroll": 360
+        },
         {
           "client": 337,
           "scroll": 360
@@ -87,6 +91,10 @@
         {
           "client": 838,
           "scroll": 838
+        },
+        {
+          "client": 838,
+          "scroll": 838
         }
       ],
       "width": 1280,
@@ -96,7 +104,7 @@
   ],
   "table_scroll": {
     "client": 337,
-    "left": 18,
+    "left": 0,
     "scroll": 360
   },
   "module_navigation": true,
@@ -124,14 +132,13 @@
     ]
   },
   "notes": [
-    "390/1280 CSS px 的实际 Chromium 内容视口检查，不是手机实机。",
-    "局部宽表可横向阅读；正文无横向溢出，SVG随正文纵向阅读。",
-    "目录、自查展开收起、两种入口与摘要图库均已实际操作。",
-    "未在社交平台发布，没有真实读者或真实产品效果数据。"
+    "#14补陈述/约束/推断/决定分类后的版本复查。",
+    "390/1280 CSS px实际Chromium框架，不是手机实机；完整窗口截图。",
+    "目录、自查、局部宽表、图示、双入口及图库均操作；未发布或验证真实读者。"
   ],
   "screenshots": {
-    "checks/cloud-390-diagram.jpg": "c933a450096c3e459431a3d1adbc7e2f5b0843a5e5fc74c2a8ee4c06b1893632",
-    "checks/cloud-390-top.jpg": "cba0ecb6b74a7a0abfdd0fb2852fc172c98f7f2336526933f2325530b70d2e9e",
-    "checks/cloud-1280-top.jpg": "88201d3d16eb041354a8db947536045db2e39cba079a3c038dd7143b67e1dc42"
+    "checks/cloud-390-diagram.jpg": "79436b53107376f6414b4aa67a03191b4f6f0be1160a8f17efaaae4b9a63ef04",
+    "checks/cloud-390-top.jpg": "7224a92262898d905727c9be23bd7aa45a8daa682d42939e958cb037bc53b1f0",
+    "checks/cloud-1280-top.jpg": "b9e7c51ae588279cf6ada9a496a6d2d0c88b9e674cdd97a193d15ee0cd85d861"
   }
 }

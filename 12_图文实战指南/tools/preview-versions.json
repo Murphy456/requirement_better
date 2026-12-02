@@ -46,7 +46,7 @@
     ]
   },
   "G03": {
-    "article_sha256": "b4eb3e404e456473188ce663397a2b3f62d02adab32d9215e69e685e4660105b",
+    "article_sha256": "c77b3e0f626301a01f02eb6a928fb3cc9b7b057acb36290a1e4250a019c61b58",
     "cards": [
       {
         "file": "cards/summary-01.png",
@@ -328,5 +328,9 @@
         "png_sha256": "62164a47c9c6e9fff21a39390f6354fc80e9b8e824524f887f2c5c725d1b5775"
       }
     ]
+  },
+  "_entrypoints": {
+    "index_sha256": "f624cee031d0d21eed871bd4bd85d78c9acaeafc16780d74b83f9812643ea2be",
+    "course_map_sha256": "35edf901fd418e5645455a38e9506231735a9e187bf1087b66ee838ad88f0747"
   }
 }
