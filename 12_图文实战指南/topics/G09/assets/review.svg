@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 930" role="img" aria-label="观察、要求、验收与复审的可追溯链"><title>观察、要求、验收与复审的可追溯链</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
+<polyline points="360.0,140 360.0,280" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360.0,280 366.0,266.0 354.0,266.0" fill="#53716a"/>
+<polyline points="360.0,380 360.0,520" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360.0,520 366.0,506.0 354.0,506.0" fill="#53716a"/>
+<polyline points="360.0,620 360.0,760" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360.0,760 366.0,746.0 354.0,746.0" fill="#53716a"/>
+<rect x="190" y="40" width="340" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="79.36000000000001" text-anchor="middle" font-size="28">OBS：具体行为</text>
+<text x="360.0" y="118.56" text-anchor="middle" font-size="28">误解发生在哪里</text>
+<rect x="190" y="280" width="340" height="100" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="319.35999999999996" text-anchor="middle" font-size="28">REQ：修订义务</text>
+<text x="360.0" y="358.55999999999995" text-anchor="middle" font-size="28">正常与边界怎样改变</text>
+<rect x="190" y="520" width="340" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="559.36" text-anchor="middle" font-size="28">AC：固定输入预期</text>
+<text x="360.0" y="598.5600000000001" text-anchor="middle" font-size="28">能复现也能判不符合</text>
+<rect x="190" y="760" width="340" height="100" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="799.36" text-anchor="middle" font-size="28">REV：复审与决定</text>
+<text x="360.0" y="838.5600000000001" text-anchor="middle" font-size="28">解决了哪层，哪层待验</text>
+</svg>

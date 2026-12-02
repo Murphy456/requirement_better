@@ -236,5 +236,51 @@
         "png_sha256": "56f81f5815583380b91b44d0e6f32ffdf60417264f7ae59f38fb5cf7e654c980"
       }
     ]
+  },
+  "G09": {
+    "article_sha256": "7eaa4a71963646f37c7fbb69ba87697e0f2554a7ea235feedb58948f0c5a1abd",
+    "cards": [
+      {
+        "file": "cards/summary-01.png",
+        "html": "cards/summary-01.html",
+        "html_sha256": "88f47ad66600e1ddd5c6d95100453c2fc88fb0c529dc922592f27495a5425679",
+        "png_sha256": "51e2854d893717348d6b2b6e6646e67c64275d5f9f1d1f9eaf9c00f7033cb81e"
+      },
+      {
+        "file": "cards/summary-02.png",
+        "html": "cards/summary-02.html",
+        "html_sha256": "8a97a06f80f9dd757945bbc96933a530b0e472d2c57b86d3184b5c528ebbb100",
+        "png_sha256": "41dfb730f7a86995c7443255f3e220babdb949c50eed474135ccc51fc235dcae"
+      },
+      {
+        "file": "cards/summary-03.png",
+        "html": "cards/summary-03.html",
+        "html_sha256": "8300018c37fb22cac008eb46fa905214f238d6d56cd9ba158c52fda46a91bb3d",
+        "png_sha256": "ba7b7f22736804a3956edc52a91a0d3e37c9ac2e895529a033d809ec48d33270"
+      }
+    ]
+  },
+  "G11": {
+    "article_sha256": "5ac64aab650307efc866b7d31aafa2393a57ffc1776e9371e68997a444bce0eb",
+    "cards": [
+      {
+        "file": "cards/summary-01.png",
+        "html": "cards/summary-01.html",
+        "html_sha256": "cfa95df4bfc2944fbd9758d099d18012e802cb8fe4aef4f9994f878480938e29",
+        "png_sha256": "d6d4b63694ec1050cb7f49f1dafb30b6263a638b38cd764eb91ce46162102e23"
+      },
+      {
+        "file": "cards/summary-02.png",
+        "html": "cards/summary-02.html",
+        "html_sha256": "09d52499fa803e71a7d4a402ef4d1f83fe2c0bf0f88dd03f9e6bd90fbdb283c4",
+        "png_sha256": "37e5fcdf56e9d1880c63d7f58aeeefc9b322dc581ba4cf6e4c0c7cb7ceab7f6a"
+      },
+      {
+        "file": "cards/summary-03.png",
+        "html": "cards/summary-03.html",
+        "html_sha256": "7d32159353230323d19c8afca264a31bd80ab0047c4c80912f23a1a5bd962390",
+        "png_sha256": "7e8a8a15204b17a49d24d1063e165a3e4620923de551afe5c5b6f0bff415162a"
+      }
+    ]
   }
 }

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 780" role="img" aria-label="CV201结果草图V0缺口与V1修订，均为教学候选"><title>CV201结果草图V0缺口与V1修订，均为教学候选</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
+<rect x="20" y="60" width="310" height="600" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="175.0" y="204.52" text-anchor="middle" font-size="26">V0：故意留缺口</text>
+<text x="175.0" y="240.92000000000002" text-anchor="middle" font-size="26"></text>
+<text x="175.0" y="277.32" text-anchor="middle" font-size="26">CV-201</text>
+<text x="175.0" y="313.72" text-anchor="middle" font-size="26">总分 60 / 100</text>
+<text x="175.0" y="350.12" text-anchor="middle" font-size="26"></text>
+<text x="175.0" y="386.52" text-anchor="middle" font-size="26">自动保持最新</text>
+<text x="175.0" y="422.91999999999996" text-anchor="middle" font-size="26"></text>
+<text x="175.0" y="459.32" text-anchor="middle" font-size="26">确认</text>
+<text x="175.0" y="495.72" text-anchor="middle" font-size="26"></text>
+<text x="175.0" y="532.12" text-anchor="middle" font-size="26">出处与待核被省略</text>
+<rect x="390" y="60" width="310" height="600" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="545.0" y="204.52" text-anchor="middle" font-size="26">V1：修订候选</text>
+<text x="545.0" y="240.92000000000002" text-anchor="middle" font-size="26"></text>
+<text x="545.0" y="277.32" text-anchor="middle" font-size="26">CV-201@r1 · JD v1</text>
+<text x="545.0" y="313.72" text-anchor="middle" font-size="26">支持60 / 待核40</text>
+<text x="545.0" y="350.12" text-anchor="middle" font-size="26">SQL：原文与位置</text>
+<text x="545.0" y="386.52" text-anchor="middle" font-size="26">核验描述不足，待核</text>
+<text x="545.0" y="422.91999999999996" text-anchor="middle" font-size="26">核查问题与出处</text>
+<text x="545.0" y="459.32" text-anchor="middle" font-size="26">看当时依据</text>
+<text x="545.0" y="495.72" text-anchor="middle" font-size="26">重评另选新JD</text>
+<text x="545.0" y="532.12" text-anchor="middle" font-size="26">HR复核，不自动定名单</text>
+<text class="label" x="360" y="735" text-anchor="middle">任务：找核验依据、写下一核查动作、说清依据版本</text>
+</svg>

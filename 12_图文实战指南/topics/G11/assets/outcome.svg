@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 840" role="img" aria-label="三层证据不互相替代，共同支持有条件决定"><title>三层证据不互相替代，共同支持有条件决定</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
+<polyline points="180,150 180,240 280,240 280,315" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="280,315 286.0,301.0 274.0,301.0" fill="#53716a"/>
+<polyline points="540,150 540,240 440,240 440,315" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="440,315 446.0,301.0 434.0,301.0" fill="#53716a"/>
+<polyline points="360.0,435 360.0,640" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="360.0,640 366.0,626.0 354.0,626.0" fill="#53716a"/>
+<rect x="25" y="40" width="310" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="180.0" y="84.36000000000001" text-anchor="middle" font-size="28">交付证据</text>
+<text x="180.0" y="123.56" text-anchor="middle" font-size="28">条款与实现分开</text>
+<rect x="390" y="40" width="305" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="542.5" y="84.36000000000001" text-anchor="middle" font-size="28">使用证据</text>
+<text x="542.5" y="123.56" text-anchor="middle" font-size="28">开始、完成、失败</text>
+<rect x="200" y="315" width="320" height="120" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="344.76" text-anchor="middle" font-size="28">效果与内容证据</text>
+<text x="360.0" y="383.96" text-anchor="middle" font-size="28">主动工作、等待、质量</text>
+<text x="360.0" y="423.15999999999997" text-anchor="middle" font-size="28">可比性与替代解释</text>
+<rect x="200" y="640" width="320" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="360.0" y="684.36" text-anchor="middle" font-size="28">继续、调整或暂停</text>
+<text x="360.0" y="723.5600000000001" text-anchor="middle" font-size="28">保留限制与再查条件</text>
+<text class="label" x="360" y="810" text-anchor="middle">失败与不可评价仍报告；教学差异不等于真实因果收益</text>
+</svg>
