@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-label="现状与候选流程"><title>现状与候选流程</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
+<polyline points="185.0,180 185.0,285" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="185.0,285 191.0,271.0 179.0,271.0" fill="#53716a"/>
+<polyline points="185.0,395 185.0,500" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="185.0,500 191.0,486.0 179.0,486.0" fill="#53716a"/>
+<polyline points="535.0,180 535.0,285" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="535.0,285 541.0,271.0 529.0,271.0" fill="#53716a"/>
+<polyline points="535.0,395 535.0,500" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="535.0,500 541.0,486.0 529.0,486.0" fill="#53716a"/>
+<polyline points="535.0,635 535.0,745" fill="none" stroke="#53716a" stroke-width="3"/>
+<polygon points="535.0,745 541.0,731.0 529.0,731.0" fill="#53716a"/>
+<rect x="45" y="70" width="280" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="185.0" y="113.6" text-anchor="middle" font-size="30">HR 看 JD</text>
+<text x="185.0" y="155.6" text-anchor="middle" font-size="30">查看简历</text>
+<rect x="45" y="285" width="280" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="185.0" y="328.6" text-anchor="middle" font-size="30">返回详情</text>
+<text x="185.0" y="370.6" text-anchor="middle" font-size="30">找项目描述</text>
+<rect x="45" y="500" width="280" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="185.0" y="543.6" text-anchor="middle" font-size="30">摘录文字</text>
+<text x="185.0" y="585.6" text-anchor="middle" font-size="30">个人表格</text>
+<rect x="395" y="70" width="280" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="535.0" y="113.6" text-anchor="middle" font-size="30">手选授权资料</text>
+<text x="535.0" y="155.6" text-anchor="middle" font-size="30">指定 JD 版本</text>
+<rect x="395" y="285" width="280" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="535.0" y="328.6" text-anchor="middle" font-size="30">助手处理</text>
+<text x="535.0" y="370.6" text-anchor="middle" font-size="30">按条目找依据</text>
+<rect x="395" y="500" width="280" height="135" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="535.0" y="557.24" text-anchor="middle" font-size="27">有原文：交证据</text>
+<text x="535.0" y="595.04" text-anchor="middle" font-size="27">无原文：报失败</text>
+<rect x="395" y="745" width="280" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<text x="535.0" y="788.6" text-anchor="middle" font-size="30">HR 核查</text>
+<text x="535.0" y="830.6" text-anchor="middle" font-size="30">决定下一步</text>
+<text class="label" x="185" y="36" text-anchor="middle">R-E02 单次观察</text>
+<text class="label" x="535" y="36" text-anchor="middle">新增候选流程</text>
+<text class="label" x="185" y="690" text-anchor="middle">后续步骤待调查</text>
+<text class="label" x="535" y="690" text-anchor="middle">区分两类交接</text>
+</svg>
