@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "result": "通过",
+  "scope": "隔离分支受控失败；正式发布使用相同 build 前置检查，publish 声明 needs: build。本记录不宣称在 main 制造过失败，也不代表故障恢复演练。",
+  "branch": "verify/reading-site-failure",
+  "commit": "3a96ac4027f83d56ade501f8c1c8c7da446d83d6",
+  "workflow": "https://github.com/Murphy456/requirement_better/actions/runs/47082753888",
+  "change": "仅把 G01 的主分类改为不存在的 M404；没有合并到 main。",
+  "build": "failure",
+  "error": "Invalid primary category: G01",
+  "packaging": "skipped",
+  "publish": "skipped",
+  "pages_head_before": "f252ef24d1e4b56ba6686eea3a7396b929e7e982",
+  "pages_head_after": "f252ef24d1e4b56ba6686eea3a7396b929e7e982",
+  "browser_observation": "重新打开原公开首页，仍进入原图文实战指南；未出现失败测试内容。",
+  "recovery": "待验证：未制造线上故障或执行回滚。"
+}
+

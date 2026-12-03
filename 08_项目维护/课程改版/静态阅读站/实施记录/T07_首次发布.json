@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "url": "https://murphy456.github.io/requirement_better/",
+  "commit": "0c896832473bcaaccb3815948ed68bc1e774a86c",
+  "revision_observed": {
+    "sourceCommit": "0c896832473bcaaccb3815948ed68bc1e774a86c",
+    "topicIds": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+    ]
+  },
+  "checked_paths": 165,
+  "errors": [],
+  "workflow": "https://github.com/Murphy456/requirement_better/actions/runs/47084006076",
+  "publish_job": 144175503600,
+  "pages_commit": "fb1aa2a77eaeb8696d06348c76cd7ff06c73a76c",
+  "browser": "已在公开 URL 看到新门户、十领域入口和原 G01 简介；CDN 切换时使用源提交查询参数核验新版本。"
+}
+
