@@ -6,7 +6,7 @@
     "prepare:content": "node scripts/prepare.mjs",
     "build": "npm run prepare:content && docusaurus build",
     "test:site": "python3 -m unittest discover -s tests -v",
-    "check": "npm run build && npm run test:site"
+    "check": "npm run build && npm run test:site && python3 scripts/verify_site.py"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",

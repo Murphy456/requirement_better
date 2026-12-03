@@ -27,6 +27,26 @@ class Page(HTMLParser):
 
 
 class ReadingSite(unittest.TestCase):
+    def test_final_artifact_links_and_selected_contents_are_valid(self):
+        result = subprocess.run(['python3','scripts/verify_site.py'], cwd=BUILD.parent, capture_output=True, text=True)
+        self.assertEqual(0, result.returncode, result.stdout + result.stderr)
+
+    def test_bad_final_links_and_unselected_drafts_are_rejected(self):
+        for case in ['link','draft','anchor']:
+            with self.subTest(case=case), tempfile.TemporaryDirectory() as tmp:
+                output = Path(tmp) / 'build'
+                shutil.copytree(BUILD, output)
+                if case == 'draft':
+                    (output / 'unpublished-draft.md').write_text('Unselected draft')
+                else:
+                    page = output / 'index.html'
+                    target = BASE + ('topics/G404/' if case == 'link' else 'topics/G01/#missing-test-anchor')
+                    page.write_text(page.read_text() + '<a href="' + target + '">bad fixture</a>')
+                result = subprocess.run(['python3','scripts/verify_site.py','--directory',str(output)],
+                                        cwd=BUILD.parent,capture_output=True,text=True)
+                self.assertNotEqual(0, result.returncode)
+                self.assertIn({'link':'missing link or asset','draft':'Outside publishing list','anchor':'missing anchor'}[case], result.stdout)
+
     def test_existing_templates_and_image_formats_can_be_found(self):
         page = Page(BUILD / 'resources/index.html')
         downloads = [url for url in page.links if '/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/' in url]

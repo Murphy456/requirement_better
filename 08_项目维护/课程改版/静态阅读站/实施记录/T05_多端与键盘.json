@@ -1,0 +1,29 @@
+{
+  "task": "T05",
+  "observations": "浏览器检查/observations.json",
+  "measured_viewports": [
+    390,
+    1280
+  ],
+  "page_types_per_viewport": 8,
+  "overflow_cases": 0,
+  "keyboard_article_cases": 4,
+  "download_bytes_match_source": true,
+  "screenshots": [
+    "浏览器检查/home-390.jpg",
+    "浏览器检查/home-1280.jpg",
+    "浏览器检查/home-desktop.jpg"
+  ],
+  "limitations": [
+    "Same-origin iframe CSS viewport verification, not physical phone hardware or reader learning outcomes.",
+    "One full-page desktop screenshot request timed out; viewport screenshot succeeded, observations were preserved."
+  ],
+  "build_fingerprints": {
+    "index.html": "bcbf673fdb9dbe277dc4bfcc44bff094e10fde281704f4930b143d1e512bb9f6",
+    "resources/index.html": "54ad75947043e23db2f16d3cb331a46605433dbf1b975c16c16335b91c5a467c",
+    "topics/G04/index.html": "090dcb1e6278d55788e6155d17613a86df202106d417fa48a3e73b31d8a2cc94",
+    "overview/index.html": "b3d0a06d33341c9806afc60590454d7f9438f30c67164033762b9a066af9d6de",
+    "12_图文实战指南/topics/G04/article.html": "a6df1374d4f93e2de075b1d558b27c66a41387052ca21f7cc4e11c134e55ba4c",
+    "12_图文实战指南/topics/G06/article.html": "ef91110fafb03ace26de85f2f9ed5042d19b3953f45c95dd088c9f178969864c"
+  }
+}

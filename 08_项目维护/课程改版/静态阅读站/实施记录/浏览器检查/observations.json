@@ -1,0 +1,185 @@
+{
+  "environment": "Cloud Chromium with measured same-origin iframe CSS content viewports; not physical phone testing",
+  "viewports": [
+    {
+      "client": 375,
+      "h1": "把需求工作，做得有依据。",
+      "path": "/requirement_better/",
+      "scroll": 375,
+      "smallestSvgTextHeight": null,
+      "width": 390,
+      "requested": ""
+    },
+    {
+      "client": 375,
+      "h1": "需求工程领域分类",
+      "path": "/requirement_better/categories/",
+      "scroll": 375,
+      "smallestSvgTextHeight": null,
+      "width": 390,
+      "requested": "categories/"
+    },
+    {
+      "client": 375,
+      "h1": "目标、范围与干系人",
+      "path": "/requirement_better/categories/M02/",
+      "scroll": 375,
+      "smallestSvgTextHeight": null,
+      "width": 390,
+      "requested": "categories/M02/"
+    },
+    {
+      "client": 375,
+      "h1": "让流程、状态与数据讲同一件事",
+      "path": "/requirement_better/topics/G04/",
+      "scroll": 375,
+      "smallestSvgTextHeight": null,
+      "width": 390,
+      "requested": "topics/G04/"
+    },
+    {
+      "client": 375,
+      "h1": "案例、模板与图片资料",
+      "path": "/requirement_better/resources/",
+      "scroll": 375,
+      "smallestSvgTextHeight": null,
+      "width": 390,
+      "requested": "resources/"
+    },
+    {
+      "client": 375,
+      "h1": "课程概览与建设进度",
+      "path": "/requirement_better/overview/",
+      "scroll": 375,
+      "smallestSvgTextHeight": null,
+      "width": 390,
+      "requested": "overview/"
+    },
+    {
+      "client": 375,
+      "h1": "让流程、状态与数据讲同一件事",
+      "path": "/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/article.html",
+      "scroll": 375,
+      "smallestSvgTextHeight": 16,
+      "width": 390,
+      "requested": "12_图文实战指南/topics/G04/article.html"
+    },
+    {
+      "client": 375,
+      "h1": "把需求写到别人能独立使用",
+      "path": "/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html",
+      "scroll": 375,
+      "smallestSvgTextHeight": 16,
+      "width": 390,
+      "requested": "12_图文实战指南/topics/G06/article.html"
+    },
+    {
+      "client": 1265,
+      "h1": "把需求工作，做得有依据。",
+      "path": "/requirement_better/",
+      "scroll": 1265,
+      "width": 1280,
+      "requested": ""
+    },
+    {
+      "client": 1265,
+      "h1": "需求工程领域分类",
+      "path": "/requirement_better/categories/",
+      "scroll": 1265,
+      "width": 1280,
+      "requested": "categories/"
+    },
+    {
+      "client": 1265,
+      "h1": "目标、范围与干系人",
+      "path": "/requirement_better/categories/M02/",
+      "scroll": 1265,
+      "width": 1280,
+      "requested": "categories/M02/"
+    },
+    {
+      "client": 1265,
+      "h1": "让流程、状态与数据讲同一件事",
+      "path": "/requirement_better/topics/G04/",
+      "scroll": 1265,
+      "width": 1280,
+      "requested": "topics/G04/"
+    },
+    {
+      "client": 1265,
+      "h1": "案例、模板与图片资料",
+      "path": "/requirement_better/resources/",
+      "scroll": 1265,
+      "width": 1280,
+      "requested": "resources/"
+    },
+    {
+      "client": 1265,
+      "h1": "课程概览与建设进度",
+      "path": "/requirement_better/overview/",
+      "scroll": 1265,
+      "width": 1280,
+      "requested": "overview/"
+    },
+    {
+      "client": 1265,
+      "h1": "让流程、状态与数据讲同一件事",
+      "path": "/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/article.html",
+      "scroll": 1265,
+      "width": 1280,
+      "requested": "12_图文实战指南/topics/G04/article.html"
+    },
+    {
+      "client": 1265,
+      "h1": "把需求写到别人能独立使用",
+      "path": "/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html",
+      "scroll": 1265,
+      "width": 1280,
+      "requested": "12_图文实战指南/topics/G06/article.html"
+    }
+  ],
+  "interactions": [
+    {
+      "answerOpen": true,
+      "focusOutline": "solid",
+      "focusOutlineWidth": "3px",
+      "localScrollableTables": 5,
+      "path": "/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/article.html",
+      "tocOpen": true,
+      "width": 390
+    },
+    {
+      "answerOpen": true,
+      "focusOutline": "solid",
+      "focusOutlineWidth": "3px",
+      "localScrollableTables": 6,
+      "path": "/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html",
+      "tocOpen": true,
+      "width": 390
+    },
+    {
+      "answerOpen": true,
+      "focusOutline": "solid",
+      "focusOutlineWidth": "3px",
+      "localScrollableTables": 5,
+      "path": "/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/article.html",
+      "tocOpen": true,
+      "width": 1280
+    },
+    {
+      "answerOpen": true,
+      "focusOutline": "solid",
+      "focusOutlineWidth": "3px",
+      "localScrollableTables": 6,
+      "path": "/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html",
+      "tocOpen": true,
+      "width": 1280
+    }
+  ],
+  "mobileMenu": "Enter opens menu; Enter selects resources; menu closes on navigation.",
+  "focus": "Tab focus has visible solid 3px outline.",
+  "download": {
+    "bytes": 918,
+    "startsWithMarkdownHeading": true
+  }
+}

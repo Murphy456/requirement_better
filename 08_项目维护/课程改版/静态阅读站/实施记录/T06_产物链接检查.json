@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "files": 206,
+  "html_pages": 99,
+  "internal_references_checked": 1376,
+  "external_origins_not_live_tested": [
+    "https://github.com",
+    "https://hub.ireb.org",
+    "https://murphy456.github.io"
+  ],
+  "errors": [],
+  "index_sha256": "bcbf673fdb9dbe277dc4bfcc44bff094e10fde281704f4930b143d1e512bb9f6"
+}
