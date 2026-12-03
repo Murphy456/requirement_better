@@ -1,0 +1,154 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
+import {load} from 'cheerio';
+
+const website = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const args = process.argv.slice(2);
+function option(name, fallback) {
+  const index = args.indexOf(name);
+  if (index === -1) return fallback;
+  if (!args[index + 1] || args[index + 1].startsWith('--')) throw Error('Missing value: ' + name);
+  return args[index + 1];
+}
+const root = path.resolve(option('--root', path.join(website, '..')));
+const output = path.resolve(option('--output', path.join(website, '.generated')));
+const baseUrl = option('--base-url', process.env.READING_BASE_URL || '/requirement_better/');
+if (!/^\/(?:[^?#]*\/)?$/.test(baseUrl) || baseUrl.includes('..')) throw Error('Invalid site base URL');
+const guide = '12_图文实战指南';
+const repoUrl = 'https://github.com/Murphy456/requirement_better';
+const readJson = rel => JSON.parse(fs.readFileSync(source(rel), 'utf8'));
+function source(rel) {
+  const result = path.resolve(root, rel);
+  if (!result.startsWith(root + path.sep)) throw Error('Content path escapes repository: ' + rel);
+  if (!fs.existsSync(result) || !fs.statSync(result).isFile()) throw Error('Missing content: ' + rel);
+  return result;
+}
+const href = rel => baseUrl + rel.split('/').map(encodeURIComponent).join('/');
+const blobHref = rel => repoUrl + '/blob/main/' + rel.split('/').map(encodeURIComponent).join('/');
+const plans = readJson(guide + '/topics.json');
+const modules = readJson(guide + '/modules.json');
+const config = readJson('website/catalog.json');
+const unique = (items, label) => {
+  const ids = items.map(x => x.id);
+  if (new Set(ids).size !== ids.length) throw Error('Duplicate ' + label + ' ID');
+  if (ids.some(id => !/^[A-Z][A-Za-z0-9-]*$/.test(id))) throw Error('Invalid ' + label + ' ID');
+};
+unique(plans, 'topic');
+unique(modules, 'category');
+const topicIds = new Set(plans.map(x => x.id));
+const categoryIds = new Set(modules.map(x => x.id));
+for (const module of modules) {
+  for (const id of module.topics) if (!topicIds.has(id)) throw Error('Unknown topic ' + id + ' in ' + module.id);
+}
+for (const id of Object.keys(config.categoryLabels || {})) {
+  if (!categoryIds.has(id)) throw Error('Unknown category label: ' + id);
+}
+for (const [id, category] of Object.entries(config.primaryCategories || {})) {
+  if (!topicIds.has(id) || !categoryIds.has(category)) throw Error('Invalid primary category: ' + id);
+}
+const enabled = new Set(config.enabledTopics || plans.map(x => x.id));
+for (const id of enabled) if (!topicIds.has(id)) throw Error('Unknown enabled topic: ' + id);
+const categories = modules.map(module => ({
+  id: module.id,
+  title: config.categoryLabels?.[module.id]?.title || module.title,
+  description: config.categoryLabels?.[module.id]?.description || '查看' + module.title + '相关的专题与材料。',
+}));
+const published = new Set([guide + '/index.html', 'course-map.html']);
+const topics = plans.map(plan => {
+  if (!plan.title?.trim() || !plan.question?.trim()) throw Error('Missing title or question: ' + plan.id);
+  for (const id of [...(plan.background || []), ...(plan.continue || [])]) {
+    if (!topicIds.has(id)) throw Error('Unknown related topic: ' + id);
+  }
+  const memberships = modules.filter(m => m.topics.includes(plan.id)).map(m => m.id);
+  const primary = config.primaryCategories?.[plan.id] || (memberships.length === 1 ? memberships[0] : null);
+  if (!primary || !memberships.includes(primary)) throw Error('One main category required: ' + plan.id);
+  const folder = guide + '/topics/' + plan.id;
+  const delivery = readJson(folder + '/delivery.json');
+  const article = folder + '/article.html';
+  const $ = load(fs.readFileSync(source(article), 'utf8'));
+  const headings = $('article h2[id]').toArray().map(el => ({id: $(el).attr('id'), title: $(el).text()}));
+  published.add(article);
+  published.add(folder + '/images.html');
+  const assetsDir = path.join(root, folder, 'assets');
+  for (const name of fs.readdirSync(assetsDir)) {
+    if (name.endsWith('.svg')) published.add(folder + '/assets/' + name);
+  }
+  const cards = delivery.card_pages.map(card => {
+    if (!['summary', 'full'].includes(card.purpose)) throw Error('Unknown card format: ' + plan.id);
+    published.add(folder + '/' + card.html);
+    published.add(folder + '/' + card.png);
+    return {purpose: card.purpose, url: href(folder + '/' + card.png), file: card.png};
+  });
+  return {
+    id: plan.id, title: plan.title, question: plan.question,
+    summary: $('.deck').first().text(), primary,
+    relatedCategories: memberships.filter(id => id !== primary),
+    background: plan.background || [], continue: plan.continue || [],
+    article: href(article), images: href(folder + '/images.html'),
+    headings, cards, enabled: enabled.has(plan.id),
+  };
+});
+const templates = (config.templates || []).map(template => {
+  for (const id of template.categories) if (!categoryIds.has(id)) throw Error('Unknown template category: ' + id);
+  const raw = fs.readFileSync(source(template.file), 'utf8');
+  const title = raw.match(/^#\s+(.+)$/m)?.[1];
+  if (!title) throw Error('Template title missing: ' + template.file);
+  published.add(template.file);
+  return {title, categories: template.categories, url: href(template.file), file: path.basename(template.file)};
+});
+fs.rmSync(output, {recursive: true, force: true});
+const staticDir = path.join(output, 'static');
+fs.mkdirSync(staticDir, {recursive: true});
+const rewrittenReferences = [];
+for (const rel of [...published].sort()) {
+  const original = fs.readFileSync(source(rel));
+  const dest = path.join(staticDir, rel);
+  fs.mkdirSync(path.dirname(dest), {recursive: true});
+  if (!rel.endsWith('.html')) {
+    fs.writeFileSync(dest, original);
+    continue;
+  }
+  const $ = load(original.toString('utf8'));
+  $('[href], [src]').each((_, el) => {
+    for (const attr of ['href', 'src']) {
+      const ref = $(el).attr(attr);
+      if (!ref || /^(?:[a-z]+:|\/\/|#)/i.test(ref)) continue;
+      const parsed = new URL(ref, 'https://reading.invalid/' + rel);
+      const target = decodeURIComponent(parsed.pathname).replace(/^\//, '');
+      const suffix = parsed.search + parsed.hash;
+      if (published.has(target)) {
+        $(el).attr(attr, href(target) + suffix);
+      } else {
+        source(target);
+        if (attr === 'src') throw Error('Asset outside publishing list: ' + target);
+        $(el).attr(attr, blobHref(target) + suffix);
+        rewrittenReferences.push({from: rel, to: target});
+      }
+    }
+  });
+  const topic = topics.find(t => rel === guide + '/topics/' + t.id + '/article.html');
+  const nav = $('<nav class="reading-site-nav" aria-label="阅读站导航"></nav>');
+  nav.append($('<a>阅读首页</a>').attr('href', baseUrl));
+  nav.append($('<a>领域分类</a>').attr('href', baseUrl + 'categories/'));
+  if (topic?.enabled) nav.append($('<a>专题介绍</a>').attr('href', baseUrl + 'topics/' + topic.id + '/'));
+  $('body').prepend(nav);
+  $('head').append($('<link rel="stylesheet">').attr('href', baseUrl + 'reader.css'));
+  fs.writeFileSync(dest, $.html());
+}
+let sourceCommit = process.env.GITHUB_SHA;
+if (!sourceCommit) {
+  try { sourceCommit = execFileSync('git', ['rev-parse', 'HEAD'], {cwd: root, encoding: 'utf8'}).trim(); }
+  catch { sourceCommit = 'local'; }
+}
+const catalog = {baseUrl, repoUrl, categories, topics: topics.filter(t => t.enabled), templates};
+const manifest = [...published].sort().map(file => ({
+  file,
+  sourceSha256: crypto.createHash('sha256').update(fs.readFileSync(source(file))).digest('hex'),
+}));
+fs.writeFileSync(path.join(output, 'catalog.json'), JSON.stringify(catalog, null, 2) + '\n');
+fs.writeFileSync(path.join(output, 'publish-manifest.json'), JSON.stringify({files: manifest, rewrittenReferences}, null, 2) + '\n');
+fs.writeFileSync(path.join(staticDir, 'build-info.json'), JSON.stringify({sourceCommit, topicIds: catalog.topics.map(t => t.id)}) + '\n');
+console.log(JSON.stringify({topics: catalog.topics.map(t => t.id), categories: categories.length, publishedFiles: published.size}));

@@ -1,0 +1,20 @@
+{
+  "name": "requirement-better-reading-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prepare:content": "node scripts/prepare.mjs",
+    "build": "npm run prepare:content && docusaurus build",
+    "test:site": "python3 -m unittest discover -s tests -v",
+    "check": "npm run build && npm run test:site"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@mdx-js/react": "3.1.1",
+    "cheerio": "1.2.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "engines": { "node": ">=20" }
+}

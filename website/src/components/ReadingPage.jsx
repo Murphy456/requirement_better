@@ -1,0 +1,76 @@
+import React from 'react';
+import Layout from '@theme/Layout';
+
+function TopicCard({topic, catalog}) {
+  const category = catalog.categories.find(c => c.id === topic.primary);
+  return <a className="reading-card topic-card" href={catalog.baseUrl + 'topics/' + topic.id + '/'}>
+    <span className="card-label">{category.title}</span>
+    <h3>{topic.title}</h3><p>{topic.question}</p>
+    <span className="card-end">查看专题</span>
+  </a>;
+}
+
+function CategoryCards({catalog}) {
+  return <div className="category-grid">{catalog.categories.map(category => {
+    const count = catalog.topics.filter(t => t.primary === category.id).length;
+    const related = catalog.topics.filter(t => t.relatedCategories.includes(category.id)).length;
+    return <div className="reading-card category-card" key={category.id}>
+      <h3>{count || related ? <a href={catalog.baseUrl + 'categories/' + category.id + '/'}>{category.title}</a> : category.title}</h3>
+      <p>{category.description}</p>
+      <span className="card-label">{count ? count + ' 篇专题' : related ? related + ' 篇关联阅读' : '持续补充'}</span>
+    </div>;
+  })}</div>;
+}
+
+export default function ReadingPage({catalog, selection}) {
+  const {baseUrl, categories, topics} = catalog;
+  const category = categories.find(c => c.id === selection.id);
+  const topic = topics.find(t => t.id === selection.id);
+  let title = '需求工程实战指南';
+  let description = '面向有经验的产品与业务人员。按需求工程领域找方法，带自己的材料完成实际工作。';
+  let content;
+  if (selection.kind === 'home') {
+    content = <>
+      <section className="reading-hero">
+        <div className="hero-copy"><span className="eyebrow">REQUIREMENTS / FIELD GUIDE</span>
+          <h1>把需求工作，<br/><em>做得有依据。</em></h1>
+          <p className="hero-description">{description}</p>
+          <div className="reading-actions"><a className="reading-button" href={baseUrl + 'categories/'}>按领域阅读</a><a className="reading-button secondary" href={baseUrl + 'topics/'}>查看全部专题</a></div>
+        </div>
+        <aside className="hero-note"><span className="card-label">从工作现场开始</span>
+          <h2>从一句诉求，<br/>走到可交接的需求。</h2>
+          <ul><li>找到真正要处理的问题</li><li>用证据支持判断与取舍</li><li>通过样件、任务和自查验证</li></ul>
+          <p>可独立查阅，也可沿体系补充背景。<br/>完整项目选做，无视频与固定课时要求。</p>
+        </aside>
+      </section>
+      <section className="reading-section"><div className="section-heading"><div><span className="eyebrow">KNOWLEDGE AREAS</span><h2>按需求工程领域阅读</h2></div><p>分类是知识位置，专题是完整的工作问题。</p></div><CategoryCards catalog={catalog}/></section>
+      <section className="reading-section"><div className="section-heading"><div><span className="eyebrow">FIELD NOTES</span><h2>从一篇完整专题开始</h2></div><a href={baseUrl + 'topics/'}>查看全部专题</a></div><div className="topic-grid">{topics.slice(0, 3).map(t => <TopicCard key={t.id} topic={t} catalog={catalog}/>)}</div></section>
+    </>;
+  } else if (selection.kind === 'categories') {
+    title = '需求工程领域分类';
+    content = <><header className="page-heading"><span className="eyebrow">KNOWLEDGE AREAS</span><h1>{title}</h1><p>沿十个领域定位知识。遇到具体问题时，选择相关专题独立阅读。</p></header><CategoryCards catalog={catalog}/></>;
+  } else if (selection.kind === 'category') {
+    title = category.title;
+    const main = topics.filter(t => t.primary === category.id);
+    const related = topics.filter(t => t.relatedCategories.includes(category.id));
+    content = <><header className="page-heading"><a className="breadcrumb" href={baseUrl + 'categories/'}>领域分类</a><h1>{title}</h1><p>{category.description}</p></header>
+      {main.length > 0 && <section className="reading-section"><h2>本领域专题</h2><div className="topic-grid">{main.map(t => <TopicCard key={t.id} topic={t} catalog={catalog}/>)}</div></section>}
+      {related.length > 0 && <section className="reading-section"><h2>关联阅读</h2><div className="topic-grid">{related.map(t => <TopicCard key={t.id} topic={t} catalog={catalog}/>)}</div></section>}
+    </>;
+  } else if (selection.kind === 'topics') {
+    title = '全部专题';
+    content = <><header className="page-heading"><span className="eyebrow">FIELD NOTES</span><h1>完整专题，按需查用。</h1><p>每篇从一个工作问题开始，保留案例推导、小任务与参考自查。</p></header><div className="topic-grid">{topics.map(t => <TopicCard key={t.id} topic={t} catalog={catalog}/>)}</div></>;
+  } else if (selection.kind === 'topic') {
+    title = topic.title;
+    const main = categories.find(c => c.id === topic.primary);
+    content = <><header className="page-heading topic-heading"><a className="breadcrumb" href={baseUrl + 'categories/' + main.id + '/'}>{main.title}</a><h1>{title}</h1><p>{topic.question}</p><div className="reading-actions"><a className="reading-button" href={topic.article}>阅读全文</a><a className="reading-button secondary" href={topic.images}>查看图片资料</a></div></header>
+      <div className="topic-introduction"><article><h2>这篇处理什么</h2><p>{topic.summary}</p><h2>正文中的内容</h2><ul className="outline-list">{topic.headings.map(h => <li key={h.id}><a href={topic.article + '#' + h.id}>{h.title}</a></li>)}</ul></article>
+      <aside className="reading-aside"><h2>带自己的材料来</h2><p>先判断案例中的做法，再完成文中的小任务，最后展开参考自查。</p><p className="muted">案例与数字为教学模拟，不能作为真实项目的批准或收益依据。</p>
+        {topic.relatedCategories.length > 0 && <><h3>相关领域</h3>{topic.relatedCategories.map(id => <p key={id}><a href={baseUrl + 'categories/' + id + '/'}>{categories.find(c => c.id === id).title}</a></p>)}</>}
+        {topic.background.length > 0 && <><h3>需要背景时先看</h3>{topic.background.map(id => {const t = topics.find(x => x.id === id);return t ? <p key={id}><a href={baseUrl + 'topics/' + id + '/'}>{t.title}</a></p> : null;})}</>}
+      </aside></div>
+      {topic.continue.some(id => topics.some(t => t.id === id)) && <section className="reading-section"><h2>继续处理</h2><div className="topic-grid">{topic.continue.map(id => topics.find(t => t.id === id)).filter(Boolean).map(t => <TopicCard key={t.id} topic={t} catalog={catalog}/>)}</div></section>}
+    </>;
+  }
+  return <Layout title={title} description={description}><main id="reading-content" className="reading-container">{content}</main></Layout>;
+}

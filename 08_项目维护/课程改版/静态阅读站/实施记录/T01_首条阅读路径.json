@@ -1,0 +1,28 @@
+{
+  "task": "T01",
+  "issue": 16,
+  "scope": "First generated reading path; all-topic portal and production deployment are not claimed.",
+  "preview": "http://127.0.0.1:4173/requirement_better/",
+  "browser": "cloud Chromium through CUA",
+  "observed": [
+    "Homepage to M01 category to G01 introduction to existing full HTML succeeded.",
+    "Inline SVG and original table/content rendered.",
+    "Clicked article self-check: expanded state observed.",
+    "Clicked topic-introduction return: returned to G01 portal."
+  ],
+  "checks": [
+    "Initial integration check failed because site did not exist (red).",
+    "npm run check: production build plus first-path artifact integration passed (green).",
+    "Existing guide verification passed: 12 topics, 30 mapped lessons, 45 cards."
+  ],
+  "fingerprints": {
+    "index.html": "f1e762cb2c95491dc601fd7837421d8da00ce75129f829120cdec32726c6eef3",
+    "categories/M01/index.html": "15a7367945ad4b1a868096e63d5f3e1c58113da1a43be7f1f857239f482d49df",
+    "topics/G01/index.html": "c9f7dee86da8c2e95edfb3d71eea7afb3a4e9642a1a76660d472b9bd0ec8c3a5",
+    "12_图文实战指南/topics/G01/article.html": "30231d0f9407724c0bc51dc74be702a5a6d283246fd6916324f68e9d7181b52f"
+  },
+  "limitations": [
+    "390/1280 viewport and keyboard inspection reserved for T05.",
+    "Real public URL and deployment success/failure reserved for T07."
+  ]
+}
