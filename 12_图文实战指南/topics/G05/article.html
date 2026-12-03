@@ -1,10 +1,10 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>比较方案，切出能验证的首版</title><style>:root{color-scheme:light;--paper:#f7f5ef;--ink:#1e302f;--muted:#586b68;--line:#d8e1db;--accent:#195d51;--tint:#e8f1eb;--orange:#b65b32;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>比较方案，切出能验证的首版</title><style>:root{color-scheme:light;--paper:#f7f5ef;--ink:#1e302f;--muted:#586b68;--line:#d8e1db;--accent:#195d51;--tint:#e8f1eb;--orange:#b65b32;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font-size:18px;line-height:1.95}a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid #b65b32;outline-offset:4px}
 .frame{width:min(840px,calc(100% - 48px));margin:auto}.top{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.06em}.top a{text-decoration:none}.eyebrow{font-size:12px;letter-spacing:.13em;font-weight:750;color:var(--accent)}header{padding:55px 0 35px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(32px,5.5vw,49px);line-height:1.37;letter-spacing:-.025em;margin:14px 0 18px}header .subtitle{color:var(--muted);font-size:20px;line-height:1.8}.meta{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--muted);font-size:12px;margin-top:24px}.deck{border-left:3px solid var(--accent);padding:12px 20px;background:var(--tint);font-size:17px;margin:12px 0 32px}
 article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-height:1.5;margin:54px 0 20px;padding-top:16px;border-top:1px solid var(--line);font-family:"Noto Serif CJK SC",serif}article h3{font-size:21px;line-height:1.6;margin:30px 0 10px}p{margin:16px 0}strong{font-weight:750}blockquote{margin:24px 0;padding:4px 23px;border-left:3px solid var(--orange);background:#f6ebe2}ul,ol{padding-left:1.5em}li{margin:9px 0}code{background:#e9eeea;padding:2px 5px;border-radius:3px;font-size:.9em;overflow-wrap:anywhere}pre{overflow:auto;padding:20px;background:#e9eeea}figure{margin:32px 0;padding:16px 8px;background:#fffdfa;border:1px solid var(--line);border-radius:10px}figure svg{display:block;width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);line-height:1.7;padding:10px 14px 0}.table-wrap{overflow:auto;margin:28px 0;border:1px solid var(--line);border-radius:8px;background:#fffefa}table{width:100%;border-collapse:collapse;line-height:1.7;font-size:15px}th,td{vertical-align:top;text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);min-width:115px}th{background:var(--tint);font-weight:750}tr:last-child td{border-bottom:0}details{border:1px solid #b8cfc1;background:#fffefa;padding:20px;border-radius:9px;margin:28px 0}summary{font-weight:750;color:var(--accent);cursor:pointer}details[open] summary{margin-bottom:20px}.toc{background:#eeeee7;border-radius:8px;padding:16px 22px;margin:0 0 38px;font-size:14px}.toc summary{color:var(--muted)}.toc ol{margin:10px 0}.footer{padding:26px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer a{margin-right:16px}.topic-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.topic{padding:24px;background:#fffefa;border:1px solid var(--line);border-radius:9px;scroll-margin-top:20px}.topic h2{font-size:21px;line-height:1.6;margin:7px 0}.topic p{font-size:15px;color:var(--muted)}.status{font-size:12px;color:var(--accent)}.planned{color:#746c5b}.module-index{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;font-size:15px}.module-index>div{border-bottom:1px solid var(--line);padding:14px 0}.card-page{width:1080px;margin:0;background:var(--paper);font-size:31px;line-height:1.8}.card{width:1080px;padding:65px 72px 48px;background:var(--paper)}.card article{font-size:44px}.card h1{font-size:64px}.card h2{font-size:56px;margin:28px 0 26px;border-top:0;padding-top:0}.card h3{font-size:48px}.card p{margin:24px 0}.card .eyebrow{font-size:19px}.card .meta,.card .footer,.card figcaption{font-size:20px}.card table{font-size:40px}.card td,.card th{min-width:0;padding:16px 12px}.card .table-wrap{overflow:visible}.card details{display:block}.card details>summary{list-style:none}.card .summary-body{font-size:48px}.card .note{font-size:28px;color:var(--muted);margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.card .number{font-size:19px;color:var(--muted);float:right}.card-page .deck{font-size:30px}.card-page li{margin:18px 0}.card-page figure{padding:15px}
 @media(max-width:600px){body{font-size:17px;line-height:1.95}.frame{width:calc(100% - 36px)}.top{font-size:12px;padding:16px 0}header{padding-top:34px}.meta{font-size:11px}.subtitle{font-size:18px!important}.deck{padding:12px 15px;font-size:16px}.topic-list,.module-index{grid-template-columns:1fr}figure{padding:8px 0;margin:26px 0}figcaption{font-size:12px}table{font-size:14px}th,td{padding:11px 12px;min-width:120px}.toc{padding:15px 18px}article h2{margin-top:40px}details{padding:16px}}
 @media print{.top,.toc,.footer{display:none}body{background:white}header{padding-top:0}details{break-inside:avoid}figure,table{break-inside:avoid}}
-</style></head><body><div class="frame"><nav class="top"><a href="../../index.html">← 工作问题导航</a><a href="../../index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G05</div><h1>比较方案，切出能验证的首版</h1><div class="subtitle">首版可以小，一次工作要能走完。</div><div class="meta"><span>G05 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">公平比较条目化人工模板、手选材料辅助比对和自动获取，留下可验证的首版、假设与重议条件。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">先摆共同条件，别先给功能打分</a></li><li><a href="#part-2">给每种做法一份完整账</a></li><li><a href="#part-3">保留一个有条件的选择</a></li><li><a href="#part-4">沿一次工作切首版</a></li><li><a href="#part-5">把首版当作一个待检验的解释</a></li><li><a href="#part-6">为自己的两种做法留一条退路</a></li><li><a href="#part-7">来源与后续用途</a></li></ol></details><article><p>一个方案写“人工，效率低”，另一个写“AI，一键完成”，比较已经结束了，调查却还没开始。前一个方案的贡献被抹掉，后一个方案的复核、失败和维护也消失了。</p>
+</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/categories/">领域分类</a><a href="/requirement_better/topics/G05/">专题介绍</a></nav><div class="frame"><nav class="top"><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">← 工作问题导航</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G05</div><h1>比较方案，切出能验证的首版</h1><div class="subtitle">首版可以小，一次工作要能走完。</div><div class="meta"><span>G05 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">公平比较条目化人工模板、手选材料辅助比对和自动获取，留下可验证的首版、假设与重议条件。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">先摆共同条件，别先给功能打分</a></li><li><a href="#part-2">给每种做法一份完整账</a></li><li><a href="#part-3">保留一个有条件的选择</a></li><li><a href="#part-4">沿一次工作切首版</a></li><li><a href="#part-5">把首版当作一个待检验的解释</a></li><li><a href="#part-6">为自己的两种做法留一条退路</a></li><li><a href="#part-7">来源与后续用途</a></li></ol></details><article><p>一个方案写“人工，效率低”，另一个写“AI，一键完成”，比较已经结束了，调查却还没开始。前一个方案的贡献被抹掉，后一个方案的复核、失败和维护也消失了。</p>
 <p>我们要比较的是同一项工作在不同做法下怎样完成。先把共同目标、约束和还不知道的事放齐，再决定值得试哪一段。</p>
 <h2 id="part-1">先摆共同条件，别先给功能打分</h2>
 <p>招聘原料 R-E01、02 支持这次初筛存在回查；没有连续计时。R-E04 提出按岗位条目看到出处、没写清先待核。当前讨论目标为：让 HR 更容易核对经历依据，并调查是否减少整体初筛负担。它尚不是已经验证的收益。</p>
@@ -73,43 +73,43 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <p><strong>SCOPE-G05-01</strong> 记录 B 的最小验证范围。它是后续效果判断可回查的版本，不表示已经实现了一套招聘软件。</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1060" role="img" aria-label="最小首版同时保留正常、失败与保护路径"><title>最小首版同时保留正常、失败与保护路径</title>
 <style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
-<polyline points="360.0,135 360.0,245" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="360.0,245 366.0,231.0 354.0,231.0" fill="#53716a"/>
+<polyline points="360.0,135 360.0,245" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="360.0,245 366.0,231.0 354.0,231.0" fill="#53716a"></polygon>
 <text class="label" x="460" y="195" text-anchor="middle">允许读取</text>
-<polyline points="530,85 710,85 710,835 695,835" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="695,835 709.0,841.0 709.0,829.0" fill="#53716a"/>
+<polyline points="530,85 710,85 710,835 695,835" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="695,835 709.0,841.0 709.0,829.0" fill="#53716a"></polygon>
 <text class="label" x="660" y="410" text-anchor="middle">不允许</text>
-<polyline points="270,345 270,415 180,415 180,490" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="180,490 186.0,476.0 174.0,476.0" fill="#53716a"/>
-<polyline points="450,345 450,415 540,415 540,490" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="540,490 546.0,476.0 534.0,476.0" fill="#53716a"/>
-<polyline points="180.0,600 180.0,780" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="180.0,780 186.0,766.0 174.0,766.0" fill="#53716a"/>
-<polyline points="540,600 540,690 365,690 365,345" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="365,345 359.0,359.0 371.0,359.0" fill="#53716a"/>
+<polyline points="270,345 270,415 180,415 180,490" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="180,490 186.0,476.0 174.0,476.0" fill="#53716a"></polygon>
+<polyline points="450,345 450,415 540,415 540,490" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="540,490 546.0,476.0 534.0,476.0" fill="#53716a"></polygon>
+<polyline points="180.0,600 180.0,780" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="180.0,780 186.0,766.0 174.0,766.0" fill="#53716a"></polygon>
+<polyline points="540,600 540,690 365,690 365,345" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="365,345 359.0,359.0 371.0,359.0" fill="#53716a"></polygon>
 <text class="label" x="510" y="735" text-anchor="middle">重核授权后重试</text>
-<rect x="190" y="35" width="340" height="100" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="190" y="35" width="340" height="100" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="360.0" y="74.36000000000001" text-anchor="middle" font-size="28">HR 手选材料与 JD</text>
 <text x="360.0" y="113.56" text-anchor="middle" font-size="28">核对当前授权</text>
-<rect x="190" y="245" width="340" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="190" y="245" width="340" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="360.0" y="284.35999999999996" text-anchor="middle" font-size="28">读取与条目比对</text>
 <text x="360.0" y="323.55999999999995" text-anchor="middle" font-size="28">标明材料和 JD 版本</text>
-<rect x="25" y="490" width="310" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="25" y="490" width="310" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="180.0" y="534.36" text-anchor="middle" font-size="28">已读取：支持或待核</text>
 <text x="180.0" y="573.5600000000001" text-anchor="middle" font-size="28">片段、出处、问题</text>
-<rect x="390" y="490" width="305" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="390" y="490" width="305" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="542.5" y="534.36" text-anchor="middle" font-size="28">读取失败：另列原因</text>
 <text x="542.5" y="573.5600000000001" text-anchor="middle" font-size="28">不伪造评分、留去向</text>
-<rect x="25" y="780" width="310" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="25" y="780" width="310" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="180.0" y="824.36" text-anchor="middle" font-size="28">HR 核查与业务判断</text>
 <text x="180.0" y="863.5600000000001" text-anchor="middle" font-size="28">留依据，必要时补证</text>
-<rect x="390" y="780" width="305" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="390" y="780" width="305" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="542.5" y="824.36" text-anchor="middle" font-size="28">权限条件不成立</text>
 <text x="542.5" y="863.5600000000001" text-anchor="middle" font-size="28">拒绝相关访问</text>
 <text class="label" x="360" y="975" text-anchor="middle">待核不等于否定；再次打开历史仍核对当前权限</text>
 <text class="label" x="360" y="1020" text-anchor="middle">在途撤权另待决定；本图不替代完整需求条目</text>
 </svg>
-<figcaption>一条短任务也要有失败与保护出口 · <a href="assets/slice.svg">查看原图</a></figcaption></figure>
+<figcaption>一条短任务也要有失败与保护出口 · <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G05/assets/slice.svg">查看原图</a></figcaption></figure>
 <p>起点是 HR 在当前有权岗位下手选材料、选择有效 JD 并发起任务。读取前要能核对访问条件；旧结果再次打开也检查当前权限。图中“核对授权”是业务义务，不指定使用哪种 API。授权源不可用如何处理，仍需在真实试用前与权限负责人确定。</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
@@ -141,7 +141,7 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 </tbody></table></div>
 <p>输入若有联系人字段，应排除其匹配与理由用途。任务途中撤权怎样处理仍是 G06 的 Q-G06-01 待定事项；本范围不悄悄把“再次读取拒绝”推成“所有在途处理已定义”。未明确这一依赖前，可用合成材料验证，不进入受该问题影响的真实试用。</p>
-<p>用 <a href="../G06/article.html">G06 的 CV-201</a>走 M-G05-02：r1 的 SQL 报表条目有支持，数据核验只写“维护基础报表”，故仍待核。课堂 60/40 权重得到支持 60 与待核 40，不是匹配概率或淘汰线。HR 需要知道问什么、去哪核，首版不能只交一个大号 60 分。</p>
+<p>用 <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">G06 的 CV-201</a>走 M-G05-02：r1 的 SQL 报表条目有支持，数据核验只写“维护基础报表”，故仍待核。课堂 60/40 权重得到支持 60 与待核 40，不是匹配概率或淘汰线。HR 需要知道问什么、去哪核，首版不能只交一个大号 60 分。</p>
 <p>“只做结果页面，异常后面再补”会删掉这次工作的出口；“暂不自动获取”则保留完整工作，只让选入仍由人承担。这是两种不同的裁剪。</p>
 <h2 id="part-5">把首版当作一个待检验的解释</h2>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
@@ -181,5 +181,6 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 
 <h2 id="part-7">来源与后续用途</h2>
 <p>R-E01–05、R-REQ01 为<a href="https://github.com/Murphy456/requirement_better/blob/d204b35cec35cc388f3c30d7e92a58d81a1a00dc/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">原有招聘教学模拟</a>。D-G05-01、DEC-G05-01、SCOPE-G05-01、M/H-G05 是新增分析、候选范围与假设；没有真实成本、试用或收益数据。</p>
-<p>知识位置为 <a href="https://github.com/Murphy456/requirement_better/blob/596090908e902c493929bcaf8784ca5d69705c4a/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K05_%E6%96%B9%E6%A1%88%E6%AF%94%E8%BE%83%E4%B8%8E%E4%BC%98%E5%85%88%E7%BA%A7.md">K05 方案比较与优先级</a>，对应 C05、L05.01–03。<a href="../G04/article.html">G04</a>解释处理失败与证据待核，<a href="../G06/article.html">G06</a>提供可独立走读的需求样件。后续效果专题沿本篇 SCOPE 与 H 标识检查，功能完成与工作改善分别取证。</p>
-</article><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/596090908e902c493929bcaf8784ca5d69705c4a/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G05/source.md">源文档</a><a href="../../index.html">全部专题</a><span>G05 · 2026-12-02</span></footer></div></body></html>
+<p>知识位置为 <a href="https://github.com/Murphy456/requirement_better/blob/main/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K05_%E6%96%B9%E6%A1%88%E6%AF%94%E8%BE%83%E4%B8%8E%E4%BC%98%E5%85%88%E7%BA%A7.md">K05 方案比较与优先级</a>，对应 C05、L05.01–03。<a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/article.html">G04</a>解释处理失败与证据待核，<a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">G06</a>提供可独立走读的需求样件。后续效果专题沿本篇 SCOPE 与 H 标识检查，功能完成与工作改善分别取证。</p>
+</article><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/main/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G05/source.md">源文档</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">全部专题</a><span>G05 · 2026-12-02</span></footer></div>
+</body></html>

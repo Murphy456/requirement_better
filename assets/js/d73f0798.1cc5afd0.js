@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunkrequirement_better_reading_site)?self.webpackChunkrequirement_better_reading_site:self.webpackChunkrequirement_better_reading_site=[]).push([[991],{7851(e){e.exports=JSON.parse('{"name":"reading-catalog","id":"default"}')}}]);

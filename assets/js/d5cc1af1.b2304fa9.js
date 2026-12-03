@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunkrequirement_better_reading_site)?self.webpackChunkrequirement_better_reading_site:self.webpackChunkrequirement_better_reading_site=[]).push([[969],{3572(e){e.exports=JSON.parse('{"route":"categories/M03/","kind":"category","id":"M03"}')}}]);

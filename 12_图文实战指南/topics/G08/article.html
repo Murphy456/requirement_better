@@ -1,10 +1,10 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>功能之外：数据、权限和上线准备</title><style>:root{color-scheme:light;--paper:#f7f5ef;--ink:#1e302f;--muted:#586b68;--line:#d8e1db;--accent:#195d51;--tint:#e8f1eb;--orange:#b65b32;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>功能之外：数据、权限和上线准备</title><style>:root{color-scheme:light;--paper:#f7f5ef;--ink:#1e302f;--muted:#586b68;--line:#d8e1db;--accent:#195d51;--tint:#e8f1eb;--orange:#b65b32;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font-size:18px;line-height:1.95}a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid #b65b32;outline-offset:4px}
 .frame{width:min(840px,calc(100% - 48px));margin:auto}.top{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.06em}.top a{text-decoration:none}.eyebrow{font-size:12px;letter-spacing:.13em;font-weight:750;color:var(--accent)}header{padding:55px 0 35px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(32px,5.5vw,49px);line-height:1.37;letter-spacing:-.025em;margin:14px 0 18px}header .subtitle{color:var(--muted);font-size:20px;line-height:1.8}.meta{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--muted);font-size:12px;margin-top:24px}.deck{border-left:3px solid var(--accent);padding:12px 20px;background:var(--tint);font-size:17px;margin:12px 0 32px}
 article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-height:1.5;margin:54px 0 20px;padding-top:16px;border-top:1px solid var(--line);font-family:"Noto Serif CJK SC",serif}article h3{font-size:21px;line-height:1.6;margin:30px 0 10px}p{margin:16px 0}strong{font-weight:750}blockquote{margin:24px 0;padding:4px 23px;border-left:3px solid var(--orange);background:#f6ebe2}ul,ol{padding-left:1.5em}li{margin:9px 0}code{background:#e9eeea;padding:2px 5px;border-radius:3px;font-size:.9em;overflow-wrap:anywhere}pre{overflow:auto;padding:20px;background:#e9eeea}figure{margin:32px 0;padding:16px 8px;background:#fffdfa;border:1px solid var(--line);border-radius:10px}figure svg{display:block;width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);line-height:1.7;padding:10px 14px 0}.table-wrap{overflow:auto;margin:28px 0;border:1px solid var(--line);border-radius:8px;background:#fffefa}table{width:100%;border-collapse:collapse;line-height:1.7;font-size:15px}th,td{vertical-align:top;text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);min-width:115px}th{background:var(--tint);font-weight:750}tr:last-child td{border-bottom:0}details{border:1px solid #b8cfc1;background:#fffefa;padding:20px;border-radius:9px;margin:28px 0}summary{font-weight:750;color:var(--accent);cursor:pointer}details[open] summary{margin-bottom:20px}.toc{background:#eeeee7;border-radius:8px;padding:16px 22px;margin:0 0 38px;font-size:14px}.toc summary{color:var(--muted)}.toc ol{margin:10px 0}.footer{padding:26px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer a{margin-right:16px}.topic-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.topic{padding:24px;background:#fffefa;border:1px solid var(--line);border-radius:9px;scroll-margin-top:20px}.topic h2{font-size:21px;line-height:1.6;margin:7px 0}.topic p{font-size:15px;color:var(--muted)}.status{font-size:12px;color:var(--accent)}.planned{color:#746c5b}.module-index{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;font-size:15px}.module-index>div{border-bottom:1px solid var(--line);padding:14px 0}.card-page{width:1080px;margin:0;background:var(--paper);font-size:31px;line-height:1.8}.card{width:1080px;padding:65px 72px 48px;background:var(--paper)}.card article{font-size:44px}.card h1{font-size:64px}.card h2{font-size:56px;margin:28px 0 26px;border-top:0;padding-top:0}.card h3{font-size:48px}.card p{margin:24px 0}.card .eyebrow{font-size:19px}.card .meta,.card .footer,.card figcaption{font-size:20px}.card table{font-size:40px}.card td,.card th{min-width:0;padding:16px 12px}.card .table-wrap{overflow:visible}.card details{display:block}.card details>summary{list-style:none}.card .summary-body{font-size:48px}.card .note{font-size:28px;color:var(--muted);margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.card .number{font-size:19px;color:var(--muted);float:right}.card-page .deck{font-size:30px}.card-page li{margin:18px 0}.card-page figure{padding:15px}
 @media(max-width:600px){body{font-size:17px;line-height:1.95}.frame{width:calc(100% - 36px)}.top{font-size:12px;padding:16px 0}header{padding-top:34px}.meta{font-size:11px}.subtitle{font-size:18px!important}.deck{padding:12px 15px;font-size:16px}.topic-list,.module-index{grid-template-columns:1fr}figure{padding:8px 0;margin:26px 0}figcaption{font-size:12px}table{font-size:14px}th,td{padding:11px 12px;min-width:120px}.toc{padding:15px 18px}article h2{margin-top:40px}details{padding:16px}}
 @media print{.top,.toc,.footer{display:none}body{background:white}header{padding-top:0}details{break-inside:avoid}figure,table{break-inside:avoid}}
-</style></head><body><div class="frame"><nav class="top"><a href="../../index.html">← 工作问题导航</a><a href="../../index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G08</div><h1>功能之外：数据、权限和上线准备</h1><div class="subtitle">页面能演示，工作还差哪些接点？</div><div class="meta"><span>G08 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">用一份业务字典区分空白、缺证、读失败和权限状态，再把临时准备、长期责任、回退与恢复接起来。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">先写一份能解释空值的业务字典</a></li><li><a href="#part-2">同样没有分数，接手动作可以完全不同</a></li><li><a href="#part-3">外部依赖先按业务交接写</a></li><li><a href="#part-4">临时准备和长期能力，结束条件不同</a></li><li><a href="#part-5">退回旧流程，旧结果怎么办</a></li><li><a href="#part-6">给自己的功能画一条上线前的交接线</a></li><li><a href="#part-7">来源与范围</a></li></ol></details><article><p>“权限接口没返回”与“这个 HR 没权限”，显示同一句提示很省事，业务后果却不同。前者可能还不知道能否访问，后者已经有明确拒绝依据；若前者直接拿旧缓存放行，又悄悄替团队决定了失效时的授权政策。</p>
+</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/categories/">领域分类</a><a href="/requirement_better/topics/G08/">专题介绍</a></nav><div class="frame"><nav class="top"><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">← 工作问题导航</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G08</div><h1>功能之外：数据、权限和上线准备</h1><div class="subtitle">页面能演示，工作还差哪些接点？</div><div class="meta"><span>G08 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">用一份业务字典区分空白、缺证、读失败和权限状态，再把临时准备、长期责任、回退与恢复接起来。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">先写一份能解释空值的业务字典</a></li><li><a href="#part-2">同样没有分数，接手动作可以完全不同</a></li><li><a href="#part-3">外部依赖先按业务交接写</a></li><li><a href="#part-4">临时准备和长期能力，结束条件不同</a></li><li><a href="#part-5">退回旧流程，旧结果怎么办</a></li><li><a href="#part-6">给自己的功能画一条上线前的交接线</a></li><li><a href="#part-7">来源与范围</a></li></ol></details><article><p>“权限接口没返回”与“这个 HR 没权限”，显示同一句提示很省事，业务后果却不同。前者可能还不知道能否访问，后者已经有明确拒绝依据；若前者直接拿旧缓存放行，又悄悄替团队决定了失效时的授权政策。</p>
 <p>上线准备的工作，就是把这些看起来躲在功能后面的约定，提到能讨论、能检查的位置。我们沿招聘助手整理；所有新增处理均标为候选，不从接口名推导已经获准的访问。</p>
 <h2 id="part-1">先写一份能解释空值的业务字典</h2>
 <p>字典应回答含义、来源、取值、空值、版本与维护责任。它不要求业务人员先选数据库类型。本篇 <strong>DICT-G08-01</strong> 沿 G04/G06 候选对象展开；责任角色为新增讨论安排，真实人选与确认凭据仍待落实。</p>
@@ -167,37 +167,37 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <p>培训本轮可能只是一页操作说明和一次合成任务，不必一律组织课堂。材料版本、授权同步、支持责任则不会因首轮演练结束而消失。区分临时交付与长期能力，预算才不会把上线以后的工作漏掉。</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 940" role="img" aria-label="真实试用取决于就绪条件，恢复要重新确认"><title>真实试用取决于就绪条件，恢复要重新确认</title>
 <style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
-<polyline points="280,145 280,225 180,225 180,300" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="180,300 186.0,286.0 174.0,286.0" fill="#53716a"/>
+<polyline points="280,145 280,225 180,225 180,300" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="180,300 186.0,286.0 174.0,286.0" fill="#53716a"></polygon>
 <text class="label" x="160" y="200" text-anchor="middle">已就绪</text>
-<polyline points="440,145 440,225 540,225 540,300" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="540,300 546.0,286.0 534.0,286.0" fill="#53716a"/>
+<polyline points="440,145 440,225 540,225 540,300" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="540,300 546.0,286.0 534.0,286.0" fill="#53716a"></polygon>
 <text class="label" x="570" y="200" text-anchor="middle">有阻断</text>
-<polyline points="180.0,410 180.0,560" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="180.0,560 186.0,546.0 174.0,546.0" fill="#53716a"/>
-<polyline points="180,670 180,795 390,795" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="390,795 376.0,789.0 376.0,801.0" fill="#53716a"/>
-<polyline points="695,795 710,795 710,90 520,90" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="520,90 534.0,96.0 534.0,84.0" fill="#53716a"/>
+<polyline points="180.0,410 180.0,560" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="180.0,560 186.0,546.0 174.0,546.0" fill="#53716a"></polygon>
+<polyline points="180,670 180,795 390,795" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="390,795 376.0,789.0 376.0,801.0" fill="#53716a"></polygon>
+<polyline points="695,795 710,795 710,90 520,90" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="520,90 534.0,96.0 534.0,84.0" fill="#53716a"></polygon>
 <text class="label" x="640" y="540" text-anchor="middle">恢复候选</text>
-<rect x="200" y="35" width="320" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="200" y="35" width="320" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="360.0" y="79.36000000000001" text-anchor="middle" font-size="28">合成演练与就绪核对</text>
 <text x="360.0" y="118.56" text-anchor="middle" font-size="28">材料、授权、责任</text>
-<rect x="25" y="300" width="310" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="25" y="300" width="310" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="180.0" y="344.35999999999996" text-anchor="middle" font-size="28">条件确认后</text>
 <text x="180.0" y="383.55999999999995" text-anchor="middle" font-size="28">进入候选真实试用</text>
-<rect x="390" y="300" width="305" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="390" y="300" width="305" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="542.5" y="344.35999999999996" text-anchor="middle" font-size="28">必要条件未确认</text>
 <text x="542.5" y="383.55999999999995" text-anchor="middle" font-size="28">只做合成演练</text>
-<rect x="25" y="560" width="310" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="25" y="560" width="310" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="180.0" y="604.36" text-anchor="middle" font-size="28">故障与边界失效</text>
 <text x="180.0" y="643.5600000000001" text-anchor="middle" font-size="28">暂停受影响工作</text>
-<rect x="390" y="740" width="305" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="390" y="740" width="305" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="542.5" y="784.36" text-anchor="middle" font-size="28">重核权限与版本</text>
 <text x="542.5" y="823.5600000000001" text-anchor="middle" font-size="28">明确在途去向再复测</text>
 <text class="label" x="360" y="910" text-anchor="middle">回退仍守当前权限；恢复不是只看网络重新连上</text>
 </svg>
-<figcaption>就绪检查、试用、暂停和恢复的条件关系 · <a href="assets/readiness.svg">查看原图</a></figcaption></figure>
+<figcaption>就绪检查、试用、暂停和恢复的条件关系 · <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G08/assets/readiness.svg">查看原图</a></figcaption></figure>
 <p>图中“试用”是候选状态。尚未解决的依赖阻断真实数据试用，不阻断合成演练；暂停后恢复也要重新核对当前条件，不是等待网络恢复就自动继续。</p>
 <h2 id="part-5">退回旧流程，旧结果怎么办</h2>
 <p>增加 <strong>D-G08-01 故障演练</strong>：假设试用中权限来源不可用，当前有已受理任务和旧结果。新读取暂按 CAND-G08-01 的提议阻止；旧结果再次访问仍要当前可核对的授权，不能因为它是旧结果就绕过检查。</p>
@@ -215,6 +215,7 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </details>
 
 <h2 id="part-7">来源与范围</h2>
-<p>R-E03、R-E05 与 R-REQ01 来自<a href="https://github.com/Murphy456/requirement_better/blob/ebf6c867df6f421f986ef94008958aaa86924fd4/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">原有招聘教学模拟</a>。DICT/TRANS/CAND/D-G08 均为本篇新增候选整理或演练，没有真实部署、授权批准或恢复记录。知识位置：<a href="https://github.com/Murphy456/requirement_better/blob/596090908e902c493929bcaf8784ca5d69705c4a/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K07_%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%BF%87%E6%B8%A1.md">K07</a>，对应 L07.02–03、C07。</p>
-<p><a href="../G04/article.html">G04</a>区分对象与状态，<a href="../G06/article.html">G06</a>保留实际需求样件与在途待定事项；本篇补足数据与上线前条件，不改写其历史批准状态。</p>
-</article><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/596090908e902c493929bcaf8784ca5d69705c4a/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G08/source.md">源文档</a><a href="../../index.html">全部专题</a><span>G08 · 2026-12-02</span></footer></div></body></html>
+<p>R-E03、R-E05 与 R-REQ01 来自<a href="https://github.com/Murphy456/requirement_better/blob/ebf6c867df6f421f986ef94008958aaa86924fd4/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">原有招聘教学模拟</a>。DICT/TRANS/CAND/D-G08 均为本篇新增候选整理或演练，没有真实部署、授权批准或恢复记录。知识位置：<a href="https://github.com/Murphy456/requirement_better/blob/main/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K07_%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%BF%87%E6%B8%A1.md">K07</a>，对应 L07.02–03、C07。</p>
+<p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/article.html">G04</a>区分对象与状态，<a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">G06</a>保留实际需求样件与在途待定事项；本篇补足数据与上线前条件，不改写其历史批准状态。</p>
+</article><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/main/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G08/source.md">源文档</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">全部专题</a><span>G08 · 2026-12-02</span></footer></div>
+</body></html>

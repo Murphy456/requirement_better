@@ -1,10 +1,10 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>把需求写到别人能独立使用</title><style>:root{color-scheme:light;--paper:#f7f5ef;--ink:#1e302f;--muted:#586b68;--line:#d8e1db;--accent:#195d51;--tint:#e8f1eb;--orange:#b65b32;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>把需求写到别人能独立使用</title><style>:root{color-scheme:light;--paper:#f7f5ef;--ink:#1e302f;--muted:#586b68;--line:#d8e1db;--accent:#195d51;--tint:#e8f1eb;--orange:#b65b32;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font-size:18px;line-height:1.95}a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid #b65b32;outline-offset:4px}
 .frame{width:min(840px,calc(100% - 48px));margin:auto}.top{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.06em}.top a{text-decoration:none}.eyebrow{font-size:12px;letter-spacing:.13em;font-weight:750;color:var(--accent)}header{padding:55px 0 35px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(32px,5.5vw,49px);line-height:1.37;letter-spacing:-.025em;margin:14px 0 18px}header .subtitle{color:var(--muted);font-size:20px;line-height:1.8}.meta{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--muted);font-size:12px;margin-top:24px}.deck{border-left:3px solid var(--accent);padding:12px 20px;background:var(--tint);font-size:17px;margin:12px 0 32px}
 article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-height:1.5;margin:54px 0 20px;padding-top:16px;border-top:1px solid var(--line);font-family:"Noto Serif CJK SC",serif}article h3{font-size:21px;line-height:1.6;margin:30px 0 10px}p{margin:16px 0}strong{font-weight:750}blockquote{margin:24px 0;padding:4px 23px;border-left:3px solid var(--orange);background:#f6ebe2}ul,ol{padding-left:1.5em}li{margin:9px 0}code{background:#e9eeea;padding:2px 5px;border-radius:3px;font-size:.9em;overflow-wrap:anywhere}pre{overflow:auto;padding:20px;background:#e9eeea}figure{margin:32px 0;padding:16px 8px;background:#fffdfa;border:1px solid var(--line);border-radius:10px}figure svg{display:block;width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);line-height:1.7;padding:10px 14px 0}.table-wrap{overflow:auto;margin:28px 0;border:1px solid var(--line);border-radius:8px;background:#fffefa}table{width:100%;border-collapse:collapse;line-height:1.7;font-size:15px}th,td{vertical-align:top;text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);min-width:115px}th{background:var(--tint);font-weight:750}tr:last-child td{border-bottom:0}details{border:1px solid #b8cfc1;background:#fffefa;padding:20px;border-radius:9px;margin:28px 0}summary{font-weight:750;color:var(--accent);cursor:pointer}details[open] summary{margin-bottom:20px}.toc{background:#eeeee7;border-radius:8px;padding:16px 22px;margin:0 0 38px;font-size:14px}.toc summary{color:var(--muted)}.toc ol{margin:10px 0}.footer{padding:26px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer a{margin-right:16px}.topic-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.topic{padding:24px;background:#fffefa;border:1px solid var(--line);border-radius:9px;scroll-margin-top:20px}.topic h2{font-size:21px;line-height:1.6;margin:7px 0}.topic p{font-size:15px;color:var(--muted)}.status{font-size:12px;color:var(--accent)}.planned{color:#746c5b}.module-index{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;font-size:15px}.module-index>div{border-bottom:1px solid var(--line);padding:14px 0}.card-page{width:1080px;margin:0;background:var(--paper);font-size:31px;line-height:1.8}.card{width:1080px;padding:65px 72px 48px;background:var(--paper)}.card article{font-size:44px}.card h1{font-size:64px}.card h2{font-size:56px;margin:28px 0 26px;border-top:0;padding-top:0}.card h3{font-size:48px}.card p{margin:24px 0}.card .eyebrow{font-size:19px}.card .meta,.card .footer,.card figcaption{font-size:20px}.card table{font-size:40px}.card td,.card th{min-width:0;padding:16px 12px}.card .table-wrap{overflow:visible}.card details{display:block}.card details>summary{list-style:none}.card .summary-body{font-size:48px}.card .note{font-size:28px;color:var(--muted);margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.card .number{font-size:19px;color:var(--muted);float:right}.card-page .deck{font-size:30px}.card-page li{margin:18px 0}.card-page figure{padding:15px}
 @media(max-width:600px){body{font-size:17px;line-height:1.95}.frame{width:calc(100% - 36px)}.top{font-size:12px;padding:16px 0}header{padding-top:34px}.meta{font-size:11px}.subtitle{font-size:18px!important}.deck{padding:12px 15px;font-size:16px}.topic-list,.module-index{grid-template-columns:1fr}figure{padding:8px 0;margin:26px 0}figcaption{font-size:12px}table{font-size:14px}th,td{padding:11px 12px;min-width:120px}.toc{padding:15px 18px}article h2{margin-top:40px}details{padding:16px}}
 @media print{.top,.toc,.footer{display:none}body{background:white}header{padding-top:0}details{break-inside:avoid}figure,table{break-inside:avoid}}
-</style></head><body><div class="frame"><nav class="top"><a href="../../index.html">← 工作问题导航</a><a href="../../index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G06</div><h1>把需求写到别人能独立使用</h1><div class="subtitle">作者离开会议室以后，文档还能回答什么？</div><div class="meta"><span>G06 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">把一句宽泛诉求拆成任务、共享规则与可观察义务，再用四种输入检查别人会怎样解释。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">一段没有错字、却很难验收的初稿</a></li><li><a href="#part-2">任务、规则和功能要求，各回答一个问题</a></li><li><a href="#part-3">先把模型口径接住，别在文字里偷偷改掉</a></li><li><a href="#part-4">拆分以后，每一项都能被独立追问</a></li><li><a href="#part-5">四种输入，先让文档自己回答</a></li><li><a href="#part-6">分歧出现后，要修哪里</a></li><li><a href="#part-7">什么时候一页就够，什么时候需要拆开</a></li><li><a href="#part-8">改一条自己的需求，再把解释权交出去</a></li><li><a href="#part-9">来源与后续阅读</a></li></ol></details><article><p>“我们都理解了”有时只是会议结束的另一种说法。等开发开始处理异常、测试开始准备数据，大家才发现：你说的“完成”，和我说的不是一回事。</p>
+</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/categories/">领域分类</a><a href="/requirement_better/topics/G06/">专题介绍</a></nav><div class="frame"><nav class="top"><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">← 工作问题导航</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G06</div><h1>把需求写到别人能独立使用</h1><div class="subtitle">作者离开会议室以后，文档还能回答什么？</div><div class="meta"><span>G06 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">把一句宽泛诉求拆成任务、共享规则与可观察义务，再用四种输入检查别人会怎样解释。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">一段没有错字、却很难验收的初稿</a></li><li><a href="#part-2">任务、规则和功能要求，各回答一个问题</a></li><li><a href="#part-3">先把模型口径接住，别在文字里偷偷改掉</a></li><li><a href="#part-4">拆分以后，每一项都能被独立追问</a></li><li><a href="#part-5">四种输入，先让文档自己回答</a></li><li><a href="#part-6">分歧出现后，要修哪里</a></li><li><a href="#part-7">什么时候一页就够，什么时候需要拆开</a></li><li><a href="#part-8">改一条自己的需求，再把解释权交出去</a></li><li><a href="#part-9">来源与后续阅读</a></li></ol></details><article><p>“我们都理解了”有时只是会议结束的另一种说法。等开发开始处理异常、测试开始准备数据，大家才发现：你说的“完成”，和我说的不是一回事。</p>
 <p>需求文档的用处，是让这种分歧尽早出现，并能回到具体位置修改。我们沿着招聘助手，把一段听起来很顺的话写到可以独立走读。</p>
 <h2 id="part-1">一段没有错字、却很难验收的初稿</h2>
 <blockquote>
@@ -81,45 +81,45 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <p>故事不需要承担整份规格的工作，用例也不用把每条规则重新抄一遍。把相同规则放在一个位置并引用，改口径时才找得到所有受影响的承诺。</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 890" role="img" aria-label="诉求、规则、义务与场景的对应关系"><title>诉求、规则、义务与场景的对应关系</title>
 <style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
-<polyline points="280,140 280,185 180,185 180,230" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="180,230 186.0,216.0 174.0,216.0" fill="#53716a"/>
-<polyline points="440,140 440,185 540,185 540,230" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="540,230 546.0,216.0 534.0,216.0" fill="#53716a"/>
-<polyline points="180.0,340 180.0,460" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="180.0,460 186.0,446.0 174.0,446.0" fill="#53716a"/>
-<polyline points="540,340 540,400 230,400 230,460" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="230,460 236.0,446.0 224.0,446.0" fill="#53716a"/>
-<polyline points="330,515.0 390,515.0" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="390,515.0 376.0,509.0 376.0,521.0" fill="#53716a"/>
+<polyline points="280,140 280,185 180,185 180,230" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="180,230 186.0,216.0 174.0,216.0" fill="#53716a"></polygon>
+<polyline points="440,140 440,185 540,185 540,230" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="540,230 546.0,216.0 534.0,216.0" fill="#53716a"></polygon>
+<polyline points="180.0,340 180.0,460" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="180.0,460 186.0,446.0 174.0,446.0" fill="#53716a"></polygon>
+<polyline points="540,340 540,400 230,400 230,460" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="230,460 236.0,446.0 224.0,446.0" fill="#53716a"></polygon>
+<polyline points="330,515.0 390,515.0" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="390,515.0 376.0,509.0 376.0,521.0" fill="#53716a"></polygon>
 <text class="label" x="360" y="495" text-anchor="middle">预测</text>
-<polyline points="540,570 540,650 360,650 360,720" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="360,720 366.0,706.0 354.0,706.0" fill="#53716a"/>
-<polyline points="210,775 15,775 15,515 30,515" fill="none" stroke="#53716a" stroke-width="3"/>
-<polygon points="30,515 16.0,509.0 16.0,521.0" fill="#53716a"/>
+<polyline points="540,570 540,650 360,650 360,720" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="360,720 366.0,706.0 354.0,706.0" fill="#53716a"></polygon>
+<polyline points="210,775 15,775 15,515 30,515" fill="none" stroke="#53716a" stroke-width="3"></polyline>
+<polygon points="30,515 16.0,509.0 16.0,521.0" fill="#53716a"></polygon>
 <text class="label" x="58" y="665" text-anchor="middle">修订</text>
-<rect x="190" y="35" width="340" height="105" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="190" y="35" width="340" height="105" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="360.0" y="76.86000000000001" text-anchor="middle" font-size="28">宽泛诉求 R-REQ01</text>
 <text x="360.0" y="116.06" text-anchor="middle" font-size="28">先找到要完成的工作</text>
-<rect x="30" y="230" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="30" y="230" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="180.0" y="274.35999999999996" text-anchor="middle" font-size="28">角色任务</text>
 <text x="180.0" y="313.55999999999995" text-anchor="middle" font-size="28">HR 查证据、定跟进</text>
-<rect x="390" y="230" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="390" y="230" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="540.0" y="274.35999999999996" text-anchor="middle" font-size="28">共享规则</text>
 <text x="540.0" y="313.55999999999995" text-anchor="middle" font-size="28">授权、缺证、版本</text>
-<rect x="30" y="460" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="30" y="460" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="180.0" y="504.35999999999996" text-anchor="middle" font-size="28">可观察的义务</text>
 <text x="180.0" y="543.56" text-anchor="middle" font-size="28">例如 F02 条目结果</text>
-<rect x="390" y="460" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="390" y="460" width="300" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="540.0" y="504.35999999999996" text-anchor="middle" font-size="28">给定输入 S01–04</text>
 <text x="540.0" y="543.56" text-anchor="middle" font-size="28">预测输出与拒绝项</text>
-<rect x="210" y="720" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
+<rect x="210" y="720" width="300" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="360.0" y="764.36" text-anchor="middle" font-size="28">发现具体分歧</text>
 <text x="360.0" y="803.5600000000001" text-anchor="middle" font-size="28">回到相应条款修订</text>
 <text class="label" x="360" y="870" text-anchor="middle">关系与回改路径，不是必须制作六份文档</text>
 </svg>
-<figcaption>从诉求到可走读要求的关系 · <a href="assets/expression.svg">查看原图</a></figcaption></figure>
+<figcaption>从诉求到可走读要求的关系 · <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/assets/expression.svg">查看原图</a></figcaption></figure>
 <h2 id="part-3">先把模型口径接住，别在文字里偷偷改掉</h2>
-<p><a href="../G04/article.html">G04</a> 已区分批次运行、单份读取、条目证据与 HR 复核。D-G04-01 的 T1：批次 B-G04-01 有 CV-104、CV-103 两份材料；104 已读但核验经历待核，103 仍运行。104 结束不能使整批结束。到 T2，103 读取失败，两份都有去向，批次才可结束，仍不是整批成功。</p>
+<p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/article.html">G04</a> 已区分批次运行、单份读取、条目证据与 HR 复核。D-G04-01 的 T1：批次 B-G04-01 有 CV-104、CV-103 两份材料；104 已读但核验经历待核，103 仍运行。104 结束不能使整批结束。到 T2，103 读取失败，两份都有去向，批次才可结束，仍不是整批成功。</p>
 <p>本篇沿用这些对象和条件，新增的表达只说明怎样交付给接手人：</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
@@ -292,5 +292,6 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 
 <h2 id="part-9">来源与后续阅读</h2>
 <p>R-E03、04、06 与 R-REQ01 见<a href="https://github.com/Murphy456/requirement_better/blob/f49f5ea3eac5de910768318b523bbc2fb8f9fdaa/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">招聘助手模拟材料</a>；CV-201 的 60/40 示例见<a href="https://github.com/Murphy456/requirement_better/blob/f49f5ea3eac5de910768318b523bbc2fb8f9fdaa/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.md">全课程示例</a>。D-G06-01 为本篇新增教学条件，F01–F06 与 BR-G06 为表达样件。工单对照见<a href="https://github.com/Murphy456/requirement_better/blob/f49f5ea3eac5de910768318b523bbc2fb8f9fdaa/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A06_%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E5%8C%85_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.md">A06 参考样件</a>。</p>
-<p>这些材料是虚构案例、课堂假设或明确标记的候选要求，不是现实招聘活动。方法背景可参阅 <a href="https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf">IREB Foundation 3.3.0 的需求工作产物与确认部分</a>。质量与数据的进一步问题分别进入 <a href="../../index.html#G07">G07</a>、<a href="../../index.html#G08">G08</a>；尚未交付的专题会在导航中说明状态。</p>
-</article><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/596090908e902c493929bcaf8784ca5d69705c4a/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/source.md">源文档</a><a href="../../index.html">全部专题</a><span>G06 · 2026-12-02</span></footer></div></body></html>
+<p>这些材料是虚构案例、课堂假设或明确标记的候选要求，不是现实招聘活动。方法背景可参阅 <a href="https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf">IREB Foundation 3.3.0 的需求工作产物与确认部分</a>。质量与数据的进一步问题分别进入 <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html#G07">G07</a>、<a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html#G08">G08</a>；尚未交付的专题会在导航中说明状态。</p>
+</article><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/main/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/source.md">源文档</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">全部专题</a><span>G06 · 2026-12-02</span></footer></div>
+</body></html>
