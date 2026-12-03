@@ -21,6 +21,9 @@ class Document(HTMLParser):
         attrs = dict(attributes)
         if attrs.get('id'):
             self.ids.add(attrs['id'])
+        # SEO declarations are not navigable reading links or fetched assets.
+        if tag == 'link' and attrs.get('rel') in {'canonical', 'alternate'}:
+            return
         for name in ['href', 'src', 'poster']:
             if attrs.get(name):
                 self.refs.append(attrs[name])
