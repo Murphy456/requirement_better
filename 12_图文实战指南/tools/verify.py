@@ -38,7 +38,8 @@ def main():
   plans=json.loads((ROOT/'topics.json').read_text()); assert len({p['id'] for p in plans})==len(plans)
   mapping=list(csv.DictReader((ROOT.parent/'08_项目维护/课程改版/图文实战指南/旧课映射.csv').open()))
   assert len(mapping)==30 and len({r['old_lesson_id'] for r in mapping})==30
-  assert {r['primary_topic_id'] for r in mapping}=={p['id'] for p in plans}
+  # Preserve all thirty legacy lesson mappings while allowing additional topics.
+  assert {r['primary_topic_id'] for r in mapping}<={p['id'] for p in plans}
   built=[];cards=0;pending=[]
   for plan in plans:
     folder=ROOT/'topics'/plan['id']

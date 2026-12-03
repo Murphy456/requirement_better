@@ -1,0 +1,127 @@
+name: Build and publish requirement reading site
+
+on:
+  push:
+    branches-ignore: [pages-site]
+    paths:
+      - 'website/**'
+      - '12_图文实战指南/**'
+      - '05_工作模板/**'
+      - 'course-map.html'
+      - 'README.md'
+      - '08_项目维护/课程改版/静态阅读站/**'
+      - '.github/workflows/reading-site.yml'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: requirement-reading-site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install pinned dependencies
+        run: |
+          npm ci --prefix website --no-fund --no-audit
+          npm install --prefix 12_图文实战指南 --ignore-scripts --no-package-lock --no-fund --no-audit
+          python3 -m pip install PyYAML==6.0.3
+      - name: Regenerate and verify existing reading content
+        run: |
+          python3 12_图文实战指南/tools/build.py
+          python3 12_图文实战指南/tools/verify.py
+      - name: Build and validate the complete reading site
+        run: npm run check --prefix website
+      - name: Package exactly the checked site and validation metadata
+        run: |
+          mkdir -p .release/site .release/validation
+          cp -R website/build/. .release/site/
+          cp website/.generated/catalog.json .release/validation/catalog.json
+          cp website/.generated/publish-manifest.json .release/validation/publish-manifest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reading-site
+          path: .release/
+          include-hidden-files: true
+          retention-days: 14
+
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    concurrency:
+      group: requirement-reading-site-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: source
+      - uses: actions/checkout@v6
+        with:
+          ref: pages-site
+          path: published
+      - uses: actions/download-artifact@v4
+        with:
+          name: reading-site
+          path: release
+      - name: Confirm the existing Pages publishing source
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/reading-pages.json"
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          settings=json.loads((Path(os.environ['RUNNER_TEMP'])/'reading-pages.json').read_text())
+          source=settings.get('source',{})
+          assert source.get('branch')=='pages-site' and source.get('path')=='/', 'Pages source changed; keep the current site and review configuration.'
+          with open(os.environ['GITHUB_OUTPUT'],'a') as result:
+              result.write('url='+settings['html_url']+'\n')
+          PY
+      - name: Publish the checked artifact to the existing source branch
+        run: |
+          rsync -a --delete --exclude=.git release/site/ published/
+          git -C published config user.name 'github-actions[bot]'
+          git -C published config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C published add -A
+          if ! git -C published diff --cached --quiet; then
+            git -C published commit -m "Publish reading site from $GITHUB_SHA"
+            git -C published push origin HEAD:pages-site
+          fi
+      - name: Request Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Verify the actual public revision and reading addresses
+        env:
+          READING_PUBLIC_URL: ${{ steps.pages.outputs.url }}
+        run: |
+          python3 source/website/scripts/check_online.py \
+            --url "$READING_PUBLIC_URL" --commit "$GITHUB_SHA" \
+            --site-dir release/site --catalog release/validation/catalog.json \
+            --manifest release/validation/publish-manifest.json \
+            --report release/validation/online-check.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reading-site-publication-check
+          path: release/validation/online-check.json
+          if-no-files-found: ignore
+          retention-days: 14

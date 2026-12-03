@@ -48,7 +48,7 @@ export default function ReadingPage({catalog, selection}) {
     </>;
   } else if (selection.kind === 'categories') {
     title = '需求工程领域分类';
-    content = <><header className="page-heading"><span className="eyebrow">KNOWLEDGE AREAS</span><h1>{title}</h1><p>沿十个领域定位知识。遇到具体问题时，选择相关专题独立阅读。</p></header><CategoryCards catalog={catalog}/></>;
+    content = <><header className="page-heading"><span className="eyebrow">KNOWLEDGE AREAS</span><h1>{title}</h1><p>共 {categories.length} 个领域。遇到具体问题时，选择相关专题独立阅读。</p></header><CategoryCards catalog={catalog}/></>;
   } else if (selection.kind === 'category') {
     title = category.title;
     const main = topics.filter(t => t.primary === category.id);
@@ -64,14 +64,14 @@ export default function ReadingPage({catalog, selection}) {
     title = '案例、模板与图片资料';
     content = <><header className="page-heading"><span className="eyebrow">CASES & RESOURCES</span><h1>{title}</h1><p>案例保留推导与边界，模板带自己的材料使用。按实际交付的格式查用。</p><div className="resource-jumps"><a href="#cases">正文内案例与样件</a><a href="#templates">工作模板</a><a href="#images">图片资料</a></div></header>
       <section id="cases" className="reading-section"><h2>正文内案例与样件</h2><p className="muted">以下材料嵌在完整专题中，包含初判、修订、小任务与参考自查。案例为教学模拟。</p><div className="topic-grid">{categories.flatMap(c => topics.filter(t => t.primary === c.id)).map(t => <div className="reading-card" key={t.id}><span className="card-label">{categories.find(c => c.id === t.primary).title}</span><h3>{t.title}</h3><p>{t.summary}</p><a href={t.article + (t.headings[0] ? '#' + t.headings[0].id : '')}>阅读案例与样件</a><p className="resource-back"><a href={baseUrl + 'topics/' + t.id + '/'}>专题介绍与配套资料</a></p></div>)}</div></section>
-      <section id="templates" className="reading-section"><h2>工作模板</h2><p className="muted">八份已有 Markdown 工作底稿，含用途、输入和完成检查。下载后可在自己的编辑器中填写。</p><div className="topic-grid">{catalog.templates.map(template => <div className="reading-card" key={template.file}><span className="card-label">{template.categories.map(id => categories.find(c => c.id === id).title).join(' / ')}</span><h3>{template.title}</h3><a href={template.url} download={template.file} aria-label={'下载 ' + template.title + ' Markdown'}>下载 Markdown</a></div>)}</div></section>
+      <section id="templates" className="reading-section"><h2>工作模板</h2><p className="muted">{catalog.templates.length} 份已有 Markdown 工作底稿，含用途、输入和完成检查。下载后可在自己的编辑器中填写。</p><div className="topic-grid">{catalog.templates.map(template => <div className="reading-card" key={template.file}><span className="card-label">{template.categories.map(id => categories.find(c => c.id === id).title).join(' / ')}</span><h3>{template.title}</h3><a href={template.url} download={template.file} aria-label={'下载 ' + template.title + ' Markdown'}>下载 Markdown</a></div>)}</div></section>
       <section id="images" className="reading-section"><h2>图片资料</h2><p className="muted">摘要图片用于回看和分享；完整推导请阅读正文。G04 同时提供完整图片组。</p><div className="topic-grid">{topics.map(t => {const full=t.cards.filter(c => c.purpose==='full').length;const summary=t.cards.filter(c => c.purpose==='summary').length;return <div className="reading-card" key={t.id}><h3>{t.title}</h3><p>{full ? '完整图文 ' + full + ' 张 · ' : ''}摘要 {summary} 张</p><a href={t.images}>查看按顺序排列的图片</a><p className="resource-back"><a href={t.article}>完整 HTML 正文</a></p></div>;})}</div></section>
     </>;
   } else if (selection.kind === 'overview') {
     title = '课程概览与建设进度';
     content = <><header className="page-heading"><span className="eyebrow">COURSE OVERVIEW</span><h1>{title}</h1><p>面向有经验的产品与业务人员，把需求方法串成体系，用自己的材料完成小任务与自查。</p></header>
       <div className="topic-grid">
-        <section className="reading-card"><h2>图文内容</h2><p>十二篇母稿、图示与完整 HTML 已交付，并有原版浏览器阅读检查记录。G04 另有完整图片组。</p><a href={baseUrl + 'topics/'}>查看全部专题</a></section>
+        <section className="reading-card"><h2>图文内容</h2><p>{topics.length} 篇母稿、图示与完整 HTML 已交付，并有原版浏览器阅读检查记录。G04 另有完整图片组。</p><a href={baseUrl + 'topics/'}>查看全部专题</a></section>
         <section className="reading-card"><h2>网站建设</h2><p>按下方任务记录首版改造、兼容与发布进度。任务完成与真实上线分别核验。</p><a href={catalog.repoUrl + '/issues/15'}>规格与范围</a></section>
         <section className="reading-card"><h2>真实读者效果</h2><p>待验证。记录读者实际完成的任务、遇到的困难与由此产生的修订，技术检查不能替代学习效果。</p></section>
       </div>

@@ -152,6 +152,16 @@ const progress = taskIndex.split('\n').filter(line => /^\| T\d+ \|/.test(line)).
 });
 if (!progress.length) throw Error('Task status index is empty');
 const catalog = {baseUrl, repoUrl, categories, topics: topics.filter(t => t.enabled), templates, progress};
+catalog.routes = [
+  {route: '', kind: 'home'},
+  {route: 'categories/', kind: 'categories'},
+  {route: 'topics/', kind: 'topics'},
+  {route: 'resources/', kind: 'resources'},
+  {route: 'overview/', kind: 'overview'},
+  ...categories.filter(c => catalog.topics.some(t => t.primary === c.id || t.relatedCategories.includes(c.id)))
+    .map(c => ({route: 'categories/' + c.id + '/', kind: 'category', id: c.id})),
+  ...catalog.topics.map(t => ({route: 'topics/' + t.id + '/', kind: 'topic', id: t.id})),
+];
 const manifest = [...published].sort().map(file => ({
   file,
   sourceSha256: crypto.createHash('sha256').update(fs.readFileSync(source(file))).digest('hex'),

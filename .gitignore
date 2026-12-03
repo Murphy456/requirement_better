@@ -7,3 +7,4 @@ website/build/
 website/.docusaurus/
 website/.generated/
 __pycache__/
+.release/

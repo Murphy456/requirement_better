@@ -30,9 +30,7 @@ def verify(directory, base):
     catalog = json.loads((SITE / '.generated/catalog.json').read_text())
     manifest = json.loads((SITE / '.generated/publish-manifest.json').read_text())
     selected = {item['file'] for item in manifest['files']}
-    portal = {'index.html', 'categories/index.html', 'topics/index.html', 'resources/index.html', 'overview/index.html'}
-    portal.update('categories/' + c['id'] + '/index.html' for c in catalog['categories'])
-    portal.update('topics/' + t['id'] + '/index.html' for t in catalog['topics'])
+    portal = {route['route'] + 'index.html' for route in catalog['routes']}
     technical = {'404.html', 'sitemap.xml', 'sitemap.xsl', 'favicon.svg', 'reader.css', '.nojekyll', 'build-info.json'}
     errors, external = [], set()
     files = {str(p.relative_to(directory)): p for p in directory.rglob('*') if p.is_file()}
@@ -49,7 +47,8 @@ def verify(directory, base):
             parsed = urlsplit(urljoin('https://reading.invalid' + base + rel, ref))
             if parsed.scheme not in {'http', 'https'}:
                 continue
-            if parsed.netloc != 'reading.invalid':
+            own_public_url = parsed.netloc == 'murphy456.github.io' and parsed.path.startswith(base)
+            if parsed.netloc != 'reading.invalid' and not own_public_url:
                 external.add(parsed.scheme + '://' + parsed.netloc)
                 continue
             target = unquote(parsed.path)
