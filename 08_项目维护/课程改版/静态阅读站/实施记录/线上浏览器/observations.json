@@ -1,0 +1,124 @@
+{
+  "scope": "公开页面；两种 CSS 内容视口，云端 Chromium 跨域 iframe。首轮上线后复核，布局代码对应0c896832；88a3eacd只更新G01简介和证据，没有更改布局。",
+  "measurements": [
+    {
+      "path": "",
+      "width": 390,
+      "client": 375,
+      "scroll": 375
+    },
+    {
+      "path": "categories/",
+      "width": 390,
+      "client": 375,
+      "scroll": 375
+    },
+    {
+      "path": "categories/M02/",
+      "width": 390,
+      "client": 375,
+      "scroll": 375
+    },
+    {
+      "path": "topics/G04/",
+      "width": 390,
+      "client": 375,
+      "scroll": 375
+    },
+    {
+      "path": "resources/",
+      "width": 390,
+      "client": 375,
+      "scroll": 375
+    },
+    {
+      "path": "overview/",
+      "width": 390,
+      "client": 375,
+      "scroll": 375
+    },
+    {
+      "path": "12_图文实战指南/topics/G04/article.html",
+      "width": 390,
+      "client": 375,
+      "scroll": 375
+    },
+    {
+      "path": "12_图文实战指南/topics/G06/article.html",
+      "width": 390,
+      "client": 375,
+      "scroll": 375
+    },
+    {
+      "path": "",
+      "width": 1280,
+      "client": 1265,
+      "scroll": 1265
+    },
+    {
+      "path": "categories/",
+      "width": 1280,
+      "client": 1265,
+      "scroll": 1265
+    },
+    {
+      "path": "categories/M02/",
+      "width": 1280,
+      "client": 1265,
+      "scroll": 1265
+    },
+    {
+      "path": "topics/G04/",
+      "width": 1280,
+      "client": 1265,
+      "scroll": 1265
+    },
+    {
+      "path": "resources/",
+      "width": 1280,
+      "client": 1265,
+      "scroll": 1265
+    },
+    {
+      "path": "overview/",
+      "width": 1280,
+      "client": 1265,
+      "scroll": 1265
+    },
+    {
+      "path": "12_图文实战指南/topics/G04/article.html",
+      "width": 1280,
+      "client": 1265,
+      "scroll": 1265
+    },
+    {
+      "path": "12_图文实战指南/topics/G06/article.html",
+      "width": 1280,
+      "client": 1265,
+      "scroll": 1265
+    }
+  ],
+  "mobile_keyboard": {
+    "menu_enter": "展开",
+    "tab_to_resources": "可到达",
+    "focus_outline": "solid 3px",
+    "enter_resources": "进入资料页且菜单关闭"
+  },
+  "article_keyboard": {
+    "topic": "G04",
+    "navigation_open": true,
+    "self_check_open": true,
+    "focus_outline": "solid 3px"
+  },
+  "download": {
+    "file": "T01_问题定义与角色.md",
+    "bytes": 918,
+    "matches_source": true,
+    "sha256": "518dbacab3203c0942a90e10f242c21bbc13e56ab89142d8c2f3596900ac4299"
+  },
+  "limitations": [
+    "不是实体手机或真实读者试用。",
+    "跨域iframe元素准备输入发生工具超时，改用当前焦点键盘；下载在顶层公开资料页完成。",
+    "浏览器曾命中旧首页重定向缓存，当前版本用源提交查询参数另行核对。"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "accepted": true,
+  "url": "https://murphy456.github.io/requirement_better/",
+  "commit": "88a3eacd0ecc40185a3833fa61f996876fe974c2",
+  "revision_observed": {
+    "sourceCommit": "88a3eacd0ecc40185a3833fa61f996876fe974c2",
+    "topicIds": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+    ]
+  },
+  "checked_paths": 165,
+  "errors": [],
+  "workflow": "https://github.com/Murphy456/requirement_better/actions/runs/47084512757",
+  "published_commit": "[pages-site 76257b7] Publish reading site from 88a3eacd0ecc40185a3833fa61f996876fe974c2",
+  "change": {
+    "file": "12_图文实战指南/topics.json",
+    "topic": "G01",
+    "before": "对方已经说了功能，怎样判断真正要处理什么？",
+    "after": "对方已经提出功能，怎样判断真正要解决的问题？"
+  },
+  "browser": {
+    "home": true,
+    "topic_intro": true,
+    "complete_article_refreshed": "G04",
+    "details_enter": "G04 本篇导航和参考自查均可展开，焦点为 solid 3px",
+    "download": "T01 下载事件完成，918 字节；实际文件另与源材料比对",
+    "layout": "公开页面在390/1280 CSS px视口八种页面实测均无全局横向溢出；菜单Enter展开，Tab可到资料入口，焦点solid3px，Enter进入资料页后菜单关闭。"
+  },
+  "limitations": [
+    "云端 Chromium 的 CSS 内容视口，不代表实体手机或教学效果。",
+    "跨域 iframe 的元素定位输入出现工具超时；当前焦点的原生键盘操作正常，下载改在直接打开的公开资料页完成。",
+    "浏览器保留旧首页重定向缓存，版本查询参数可看到当前门户；不将缓存命中判成新发布失败。"
+  ]
+}
+
