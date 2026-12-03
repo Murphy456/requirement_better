@@ -15,6 +15,9 @@ function option(name, fallback) {
 }
 const root = path.resolve(option('--root', path.join(website, '..')));
 const output = path.resolve(option('--output', path.join(website, '.generated')));
+if ([root, website].some(protectedDir => protectedDir === output || protectedDir.startsWith(output + path.sep))) {
+  throw Error('Generated output must not replace a source directory');
+}
 const baseUrl = option('--base-url', process.env.READING_BASE_URL || '/requirement_better/');
 if (!/^\/(?:[^?#]*\/)?$/.test(baseUrl) || baseUrl.includes('..')) throw Error('Invalid site base URL');
 const guide = '12_图文实战指南';
@@ -31,6 +34,7 @@ const blobHref = rel => repoUrl + '/blob/main/' + rel.split('/').map(encodeURICo
 const plans = readJson(guide + '/topics.json');
 const modules = readJson(guide + '/modules.json');
 const config = readJson('website/catalog.json');
+if (Object.hasOwn(config, 'enabledTopics')) throw Error('enabledTopics is not a publication filter; register prepared topics only');
 const unique = (items, label) => {
   const ids = items.map(x => x.id);
   if (new Set(ids).size !== ids.length) throw Error('Duplicate ' + label + ' ID');
@@ -49,8 +53,6 @@ for (const id of Object.keys(config.categoryLabels || {})) {
 for (const [id, category] of Object.entries(config.primaryCategories || {})) {
   if (!topicIds.has(id) || !categoryIds.has(category)) throw Error('Invalid primary category: ' + id);
 }
-const enabled = new Set(config.enabledTopics || plans.map(x => x.id));
-for (const id of enabled) if (!topicIds.has(id)) throw Error('Unknown enabled topic: ' + id);
 const categories = modules.map(module => ({
   id: module.id,
   title: config.categoryLabels?.[module.id]?.title || module.title,
@@ -88,7 +90,7 @@ const topics = plans.map(plan => {
     relatedCategories: memberships.filter(id => id !== primary),
     background: plan.background || [], continue: plan.continue || [],
     article: href(article), images: href(folder + '/images.html'),
-    headings, cards, enabled: enabled.has(plan.id),
+    headings, cards,
   };
 });
 const templates = (config.templates || []).map(template => {
@@ -133,7 +135,7 @@ for (const rel of [...published].sort()) {
   const nav = $('<nav class="reading-site-nav" aria-label="阅读站导航"></nav>');
   nav.append($('<a>阅读首页</a>').attr('href', baseUrl));
   nav.append($('<a>领域分类</a>').attr('href', baseUrl + 'categories/'));
-  if (topic?.enabled) nav.append($('<a>专题介绍</a>').attr('href', baseUrl + 'topics/' + topic.id + '/'));
+  if (topic) nav.append($('<a>专题介绍</a>').attr('href', baseUrl + 'topics/' + topic.id + '/'));
   $('body').prepend(nav);
   $('head').append($('<link rel="stylesheet">').attr('href', baseUrl + 'reader.css'));
   fs.writeFileSync(dest, $.html());
@@ -151,7 +153,7 @@ const progress = taskIndex.split('\n').filter(line => /^\| T\d+ \|/.test(line)).
   return {id: cells[0], issue: Number(match[1]), url: match[2], title: match[3], status: cells[3]};
 });
 if (!progress.length) throw Error('Task status index is empty');
-const catalog = {baseUrl, repoUrl, categories, topics: topics.filter(t => t.enabled), templates, progress};
+const catalog = {baseUrl, repoUrl, categories, topics, templates, progress};
 catalog.routes = [
   {route: '', kind: 'home'},
   {route: 'categories/', kind: 'categories'},

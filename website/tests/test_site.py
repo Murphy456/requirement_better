@@ -6,6 +6,7 @@ import json
 import tempfile
 import shutil
 import subprocess
+from urllib.parse import quote, unquote
 
 BUILD = Path(__file__).resolve().parents[1] / 'build'
 BASE = '/requirement_better/'
@@ -16,14 +17,27 @@ class Page(HTMLParser):
         super().__init__()
         self.links = []
         self.text = []
+        self.article_text = []
+        self.in_article = False
+        self.interactions = 0
         self.feed(path.read_text())
 
     def handle_starttag(self, tag, attrs):
+        if tag == 'article':
+            self.in_article = True
+        if tag in {'details', 'svg'}:
+            self.interactions += 1
         if tag == 'a':
             self.links.append(dict(attrs).get('href', ''))
 
+    def handle_endtag(self, tag):
+        if tag == 'article':
+            self.in_article = False
+
     def handle_data(self, text):
         self.text.append(text)
+        if self.in_article:
+            self.article_text.append(text)
 
 
 class ReadingSite(unittest.TestCase):
@@ -50,9 +64,9 @@ class ReadingSite(unittest.TestCase):
     def test_existing_templates_and_image_formats_can_be_found(self):
         page = Page(BUILD / 'resources/index.html')
         downloads = [url for url in page.links if '/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/' in url]
-        self.assertEqual(8, len(downloads))
+        registered = json.loads((BUILD.parent / 'catalog.json').read_text())['templates']
+        self.assertCountEqual([BASE + quote(item['file']) for item in registered], downloads)
         for url in downloads:
-            from urllib.parse import unquote
             self.assertTrue((BUILD / unquote(url.removeprefix(BASE))).is_file())
         text = ''.join(page.text)
         self.assertIn('完整图文 9 张', text)
@@ -65,13 +79,25 @@ class ReadingSite(unittest.TestCase):
         self.assertIn('https://github.com/Murphy456/requirement_better/issues/15', page.links)
         self.assertIn(BASE + 'course-map.html', page.links)
 
-    def test_all_twelve_topics_are_reachable_once_in_the_catalog(self):
+    def test_every_registered_topic_is_reachable_once_with_baseline_preserved(self):
         page = Page(BUILD / 'topics/index.html')
-        actual = [url for url in page.links if url.startswith(BASE + 'topics/G')]
-        expected = [BASE + 'topics/G' + str(i).zfill(2) + '/' for i in range(1, 13)]
+        actual = [url for url in page.links if url.startswith(BASE + 'topics/') and url != BASE + 'topics/']
+        registered = json.loads((BUILD.parents[1] / '12_图文实战指南/topics.json').read_text())
+        expected = [BASE + 'topics/' + item['id'] + '/' for item in registered]
+        baseline = {BASE + 'topics/G' + str(i).zfill(2) + '/' for i in range(1, 13)}
+        self.assertTrue(baseline <= set(actual))
         self.assertCountEqual(expected, actual)
         for i in range(1, 11):
             self.assertTrue((BUILD / ('categories/M' + str(i).zfill(2)) / 'index.html').is_file())
+
+    def test_original_article_text_and_interactions_are_preserved(self):
+        registered = json.loads((BUILD.parents[1] / '12_图文实战指南/topics.json').read_text())
+        for topic in registered:
+            rel = '12_图文实战指南/topics/' + topic['id'] + '/article.html'
+            original, published = Page(BUILD.parents[1] / rel), Page(BUILD / rel)
+            self.assertEqual(' '.join(''.join(original.article_text).split()),
+                             ' '.join(''.join(published.article_text).split()), topic['id'])
+            self.assertEqual(original.interactions, published.interactions, topic['id'])
 
     def test_reader_can_follow_category_to_existing_full_article(self):
         home = Page(BUILD / 'index.html')
@@ -123,20 +149,22 @@ class AuthoringCommand(unittest.TestCase):
             modules_path = root / '12_图文实战指南/modules.json'
             config_path = root / 'website/catalog.json'
             plans = json.loads(plans_path.read_text())
-            plans.append({'id':'G13','title':'新增专题测试','question':'新的专题能否按分类进入？','background':[],'continue':[]})
+            new_topic = 'G' + str(max(int(item['id'][1:]) for item in plans if item['id'][1:].isdigit()) + 1).zfill(2)
+            plans.append({'id':new_topic,'title':'新增专题测试','question':'新的专题能否按分类进入？','background':[],'continue':[]})
             plans_path.write_text(json.dumps(plans, ensure_ascii=False))
             modules = json.loads(modules_path.read_text())
-            modules.append({'id':'M11','title':'新增领域测试','topics':['G13']})
+            new_category = 'M' + str(max(int(item['id'][1:]) for item in modules if item['id'][1:].isdigit()) + 1).zfill(2)
+            modules.append({'id':new_category,'title':'新增领域测试','topics':[new_topic]})
             modules_path.write_text(json.dumps(modules, ensure_ascii=False))
             config = json.loads(config_path.read_text())
             config['categoryLabels']['M01']['title'] = '需求基础测试名'
             config_path.write_text(json.dumps(config, ensure_ascii=False))
             original = BUILD.parents[1] / '12_图文实战指南/topics/G01'
-            shutil.copytree(original, root / '12_图文实战指南/topics/G13')
+            shutil.copytree(original, root / '12_图文实战指南/topics' / new_topic)
             result = self.command(root, Path(tmp) / 'output')
             self.assertEqual(0, result.returncode, result.stderr)
             catalog = json.loads((Path(tmp) / 'output/catalog.json').read_text())
-            self.assertEqual('M11', next(t for t in catalog['topics'] if t['id']=='G13')['primary'])
+            self.assertEqual(new_category, next(t for t in catalog['topics'] if t['id']==new_topic)['primary'])
             self.assertEqual('需求基础测试名', next(c for c in catalog['categories'] if c['id']=='M01')['title'])
             self.assertEqual(BASE + '12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G01/article.html',
                              next(t for t in catalog['topics'] if t['id']=='G01')['article'])
@@ -153,9 +181,9 @@ class AuthoringCommand(unittest.TestCase):
                 if case == 'duplicate':
                     plans.append(plans[0])
                 elif case == 'category':
-                    config['primaryCategories']['G01'] = 'M404'
+                    config['primaryCategories']['G01'] = 'M_UNREGISTERED'
                 elif case == 'reference':
-                    plans[0]['background'] = ['G404']
+                    plans[0]['background'] = ['G_UNREGISTERED']
                 else:
                     config['templates'] = [{'file':'05_工作模板/not-found.md','categories':['M01']}]
                 plans_path.write_text(json.dumps(plans, ensure_ascii=False))
