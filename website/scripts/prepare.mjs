@@ -143,7 +143,15 @@ if (!sourceCommit) {
   try { sourceCommit = execFileSync('git', ['rev-parse', 'HEAD'], {cwd: root, encoding: 'utf8'}).trim(); }
   catch { sourceCommit = 'local'; }
 }
-const catalog = {baseUrl, repoUrl, categories, topics: topics.filter(t => t.enabled), templates};
+const taskIndex = fs.readFileSync(source('08_项目维护/课程改版/静态阅读站/任务索引.md'), 'utf8');
+const progress = taskIndex.split('\n').filter(line => /^\| T\d+ \|/.test(line)).map(line => {
+  const cells = line.split('|').slice(1, -1).map(x => x.trim());
+  const match = cells[1].match(/^\[#(\d+)\]\(([^)]+)\)\s+(.+)$/);
+  if (!match || !cells[3]) throw Error('Invalid task status row: ' + cells[0]);
+  return {id: cells[0], issue: Number(match[1]), url: match[2], title: match[3], status: cells[3]};
+});
+if (!progress.length) throw Error('Task status index is empty');
+const catalog = {baseUrl, repoUrl, categories, topics: topics.filter(t => t.enabled), templates, progress};
 const manifest = [...published].sort().map(file => ({
   file,
   sourceSha256: crypto.createHash('sha256').update(fs.readFileSync(source(file))).digest('hex'),

@@ -1,0 +1,18 @@
+{
+  "browser": "cloud Chromium through CUA",
+  "preview": "http://127.0.0.1:4173/requirement_better/",
+  "checks": "Production build and 5 artifact/author-command integration tests passed; original content is retained.",
+  "task": "T02",
+  "observed": [
+    "Observed 12 topic cards in the complete list and 10 linked categories.",
+    "M02 shows G03 as main and G01 as related reading.",
+    "Temporary authoring fixture added G13/M11 and renamed M01 without changing G01 address; invalid duplicate, primary category and reference registrations fail."
+  ],
+  "fingerprints": {
+    "topics/index.html": "583ce26c4853210070377db10633ccffdb403f4602b1362fc6fb6074b4a9473a",
+    "categories/M02/index.html": "876184e3198d3328ec13bb5ca57af94f45b6108a3f06503f76c2a179021f5864"
+  },
+  "limitations": [
+    "Online release and full multi-width verification are subsequent tasks."
+  ]
+}

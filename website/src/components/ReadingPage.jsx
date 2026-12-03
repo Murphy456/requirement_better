@@ -60,6 +60,19 @@ export default function ReadingPage({catalog, selection}) {
   } else if (selection.kind === 'topics') {
     title = '全部专题';
     content = <><header className="page-heading"><span className="eyebrow">FIELD NOTES</span><h1>完整专题，按需查用。</h1><p>每篇从一个工作问题开始，保留案例推导、小任务与参考自查。</p></header><div className="topic-grid">{topics.map(t => <TopicCard key={t.id} topic={t} catalog={catalog}/>)}</div></>;
+  } else if (selection.kind === 'overview') {
+    title = '课程概览与建设进度';
+    content = <><header className="page-heading"><span className="eyebrow">COURSE OVERVIEW</span><h1>{title}</h1><p>面向有经验的产品与业务人员，把需求方法串成体系，用自己的材料完成小任务与自查。</p></header>
+      <div className="topic-grid">
+        <section className="reading-card"><h2>图文内容</h2><p>十二篇母稿、图示与完整 HTML 已交付，并有原版浏览器阅读检查记录。G04 另有完整图片组。</p><a href={baseUrl + 'topics/'}>查看全部专题</a></section>
+        <section className="reading-card"><h2>网站建设</h2><p>按下方任务记录首版改造、兼容与发布进度。任务完成与真实上线分别核验。</p><a href={catalog.repoUrl + '/issues/15'}>规格与范围</a></section>
+        <section className="reading-card"><h2>真实读者效果</h2><p>待验证。记录读者实际完成的任务、遇到的困难与由此产生的修订，技术检查不能替代学习效果。</p></section>
+      </div>
+      <section className="reading-section"><h2>建设任务</h2><p className="muted">状态来自仓库任务索引的构建快照。最新进展和完成证据请查看对应 Issue。</p>
+        <div className="table-scroll" role="region" aria-label="建设任务，可横向阅读" tabIndex="0"><table><thead><tr><th>任务</th><th>当前记录</th></tr></thead><tbody>{catalog.progress.map(task => <tr key={task.id}><td><a href={task.url}>{task.title}</a></td><td>{task.status}</td></tr>)}</tbody></table></div>
+      </section>
+      <section className="reading-section"><h2>课程结构与历史材料</h2><p>十领域是持续扩展的知识位置。原十模块、三十课教学基线保留参考用途，当前图文路线不要求视频、固定课时或结课评分。</p><div className="reading-actions"><a className="reading-button secondary" href={baseUrl + 'categories/'}>查看领域结构</a><a className="reading-button secondary" href={baseUrl + 'course-map.html'}>查看原课程概览地图</a><a className="reading-button secondary" href={catalog.repoUrl + '/blob/main/' + encodeURI('08_项目维护/课程改版/静态阅读站/任务索引.md')}>查看完整任务索引</a></div></section>
+    </>;
   } else if (selection.kind === 'topic') {
     title = topic.title;
     const main = categories.find(c => c.id === topic.primary);

@@ -1,0 +1,17 @@
+{
+  "browser": "cloud Chromium through CUA",
+  "preview": "http://127.0.0.1:4173/requirement_better/",
+  "checks": "Production build and 5 artifact/author-command integration tests passed; original content is retained.",
+  "task": "T04",
+  "observed": [
+    "Overview is a separate auxiliary navigation entry.",
+    "Seven task rows link to actual GitHub issues; T01 is recorded complete, other tasks pending in this snapshot.",
+    "Real reader effects remain explicitly unverified; original course map and #15 are linked."
+  ],
+  "fingerprints": {
+    "overview/index.html": "f5301f6813ad3c0093d7d4a9be8bfc25bffb410cf317194d69774ed1251b05bb"
+  },
+  "limitations": [
+    "Online release and full multi-width verification are subsequent tasks."
+  ]
+}
