@@ -27,6 +27,18 @@ class Page(HTMLParser):
 
 
 class ReadingSite(unittest.TestCase):
+    def test_existing_templates_and_image_formats_can_be_found(self):
+        page = Page(BUILD / 'resources/index.html')
+        downloads = [url for url in page.links if '/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/' in url]
+        self.assertEqual(8, len(downloads))
+        for url in downloads:
+            from urllib.parse import unquote
+            self.assertTrue((BUILD / unquote(url.removeprefix(BASE))).is_file())
+        text = ''.join(page.text)
+        self.assertIn('完整图文 9 张', text)
+        self.assertIn('摘要 3 张', text)
+        self.assertIn('正文内案例与样件', text)
+
     def test_maintenance_overview_is_separate_from_reading(self):
         page = Page(BUILD / 'overview/index.html')
         self.assertIn('真实读者效果', ''.join(page.text))
@@ -110,7 +122,7 @@ class AuthoringCommand(unittest.TestCase):
                              next(t for t in catalog['topics'] if t['id']=='G01')['article'])
 
     def test_invalid_registration_fails_with_a_locatable_reason(self):
-        cases = [('duplicate','Duplicate topic'), ('category','Invalid primary category'), ('reference','Unknown related topic')]
+        cases = [('duplicate','Duplicate topic'), ('category','Invalid primary category'), ('reference','Unknown related topic'), ('resource','Missing content')]
         for case, message in cases:
             with self.subTest(case=case), tempfile.TemporaryDirectory() as tmp:
                 root = self.fixture(tmp)
@@ -122,8 +134,10 @@ class AuthoringCommand(unittest.TestCase):
                     plans.append(plans[0])
                 elif case == 'category':
                     config['primaryCategories']['G01'] = 'M404'
-                else:
+                elif case == 'reference':
                     plans[0]['background'] = ['G404']
+                else:
+                    config['templates'] = [{'file':'05_工作模板/not-found.md','categories':['M01']}]
                 plans_path.write_text(json.dumps(plans, ensure_ascii=False))
                 config_path.write_text(json.dumps(config, ensure_ascii=False))
                 result = self.command(root, Path(tmp) / 'output')

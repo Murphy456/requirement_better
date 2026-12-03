@@ -1,0 +1,19 @@
+{
+  "task": "T03",
+  "checks": [
+    "Production build and 6 integration tests passed, including missing resource failure."
+  ],
+  "observed": [
+    "Resources page contains 12 embedded-case entries, 8 real Markdown download controls and 12 image-gallery entries.",
+    "Clicked first Markdown download: browser produced a completed download event.",
+    "G04 gallery shows 9 full images and 3 summary images, all 12 images loaded with natural width 1080.",
+    "Full-image and summary-image groups are explicitly distinguished."
+  ],
+  "fingerprints": {
+    "resources/index.html": "54ad75947043e23db2f16d3cb331a46605433dbf1b975c16c16335b91c5a467c",
+    "12_图文实战指南/topics/G04/images.html": "13287472de8722ae73aaa1442eaa2d556a37e08f08c0565596e76ccf69ea7920"
+  },
+  "limitations": [
+    "Full responsive and keyboard checks and real production deployment remain subsequent tasks."
+  ]
+}

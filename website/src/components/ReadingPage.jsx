@@ -60,6 +60,13 @@ export default function ReadingPage({catalog, selection}) {
   } else if (selection.kind === 'topics') {
     title = '全部专题';
     content = <><header className="page-heading"><span className="eyebrow">FIELD NOTES</span><h1>完整专题，按需查用。</h1><p>每篇从一个工作问题开始，保留案例推导、小任务与参考自查。</p></header><div className="topic-grid">{topics.map(t => <TopicCard key={t.id} topic={t} catalog={catalog}/>)}</div></>;
+  } else if (selection.kind === 'resources') {
+    title = '案例、模板与图片资料';
+    content = <><header className="page-heading"><span className="eyebrow">CASES & RESOURCES</span><h1>{title}</h1><p>案例保留推导与边界，模板带自己的材料使用。按实际交付的格式查用。</p><div className="resource-jumps"><a href="#cases">正文内案例与样件</a><a href="#templates">工作模板</a><a href="#images">图片资料</a></div></header>
+      <section id="cases" className="reading-section"><h2>正文内案例与样件</h2><p className="muted">以下材料嵌在完整专题中，包含初判、修订、小任务与参考自查。案例为教学模拟。</p><div className="topic-grid">{categories.flatMap(c => topics.filter(t => t.primary === c.id)).map(t => <div className="reading-card" key={t.id}><span className="card-label">{categories.find(c => c.id === t.primary).title}</span><h3>{t.title}</h3><p>{t.summary}</p><a href={t.article + (t.headings[0] ? '#' + t.headings[0].id : '')}>阅读案例与样件</a><p className="resource-back"><a href={baseUrl + 'topics/' + t.id + '/'}>专题介绍与配套资料</a></p></div>)}</div></section>
+      <section id="templates" className="reading-section"><h2>工作模板</h2><p className="muted">八份已有 Markdown 工作底稿，含用途、输入和完成检查。下载后可在自己的编辑器中填写。</p><div className="topic-grid">{catalog.templates.map(template => <div className="reading-card" key={template.file}><span className="card-label">{template.categories.map(id => categories.find(c => c.id === id).title).join(' / ')}</span><h3>{template.title}</h3><a href={template.url} download={template.file} aria-label={'下载 ' + template.title + ' Markdown'}>下载 Markdown</a></div>)}</div></section>
+      <section id="images" className="reading-section"><h2>图片资料</h2><p className="muted">摘要图片用于回看和分享；完整推导请阅读正文。G04 同时提供完整图片组。</p><div className="topic-grid">{topics.map(t => {const full=t.cards.filter(c => c.purpose==='full').length;const summary=t.cards.filter(c => c.purpose==='summary').length;return <div className="reading-card" key={t.id}><h3>{t.title}</h3><p>{full ? '完整图文 ' + full + ' 张 · ' : ''}摘要 {summary} 张</p><a href={t.images}>查看按顺序排列的图片</a><p className="resource-back"><a href={t.article}>完整 HTML 正文</a></p></div>;})}</div></section>
+    </>;
   } else if (selection.kind === 'overview') {
     title = '课程概览与建设进度';
     content = <><header className="page-heading"><span className="eyebrow">COURSE OVERVIEW</span><h1>{title}</h1><p>面向有经验的产品与业务人员，把需求方法串成体系，用自己的材料完成小任务与自查。</p></header>
@@ -79,6 +86,8 @@ export default function ReadingPage({catalog, selection}) {
     content = <><header className="page-heading topic-heading"><a className="breadcrumb" href={baseUrl + 'categories/' + main.id + '/'}>{main.title}</a><h1>{title}</h1><p>{topic.question}</p><div className="reading-actions"><a className="reading-button" href={topic.article}>阅读全文</a><a className="reading-button secondary" href={topic.images}>查看图片资料</a></div></header>
       <div className="topic-introduction"><article><h2>这篇处理什么</h2><p>{topic.summary}</p><h2>正文中的内容</h2><ul className="outline-list">{topic.headings.map(h => <li key={h.id}><a href={topic.article + '#' + h.id}>{h.title}</a></li>)}</ul></article>
       <aside className="reading-aside"><h2>带自己的材料来</h2><p>先判断案例中的做法，再完成文中的小任务，最后展开参考自查。</p><p className="muted">案例与数字为教学模拟，不能作为真实项目的批准或收益依据。</p>
+        <h3>配套工作底稿</h3>{catalog.templates.filter(t => t.categories.includes(topic.primary)).map(template => <p key={template.file}><a href={template.url} download={template.file}>{template.title}（Markdown）</a></p>)}
+        <p><a href={baseUrl + 'resources/'}>查看案例、模板与图片资料</a></p>
         {topic.relatedCategories.length > 0 && <><h3>相关领域</h3>{topic.relatedCategories.map(id => <p key={id}><a href={baseUrl + 'categories/' + id + '/'}>{categories.find(c => c.id === id).title}</a></p>)}</>}
         {topic.background.length > 0 && <><h3>需要背景时先看</h3>{topic.background.map(id => {const t = topics.find(x => x.id === id);return t ? <p key={id}><a href={baseUrl + 'topics/' + id + '/'}>{t.title}</a></p> : null;})}</>}
       </aside></div>

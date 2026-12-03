@@ -14,6 +14,7 @@ module.exports = function readingCatalog(context) {
         {route: 'categories/', kind: 'categories'},
         {route: 'topics/', kind: 'topics'},
         {route: 'overview/', kind: 'overview'},
+        {route: 'resources/', kind: 'resources'},
         ...content.categories.filter(c => content.topics.some(t => t.primary === c.id || t.relatedCategories.includes(c.id)))
           .map(c => ({route: 'categories/' + c.id + '/', kind: 'category', id: c.id})),
         ...content.topics.map(t => ({route: 'topics/' + t.id + '/', kind: 'topic', id: t.id})),
