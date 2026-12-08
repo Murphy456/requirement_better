@@ -1,450 +1,65 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111e1b">
-<meta name="description" content="需求工程试讲 · L07.03 · 招聘助手案例 · 25 分钟">
-<title>上线前有哪些临时但必要的要求 · L07.03 需求工程</title>
-<style>
-  :root {
-    color-scheme: light;
-    --shell: #111e1b;
-    --paper: #f6f4e9;
-    --ink: #182b25;
-    --muted: #4e6259;
-    --line: #cbd4c5;
-    --accent: #266248;
-    --mint: #cceda5;
-    --wash: #e5ebdb;
-    --serif: "Noto Serif CJK SC", "Songti SC", SimSun, serif;
-    --sans: "Inter", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  }
-  * { box-sizing: border-box; }
-  [hidden] { display: none !important; }
-  body { margin: 0; background: var(--shell); color: var(--paper); font: 16px var(--sans); }
-  button, input { font: inherit; }
-  button { cursor: pointer; }
-  button:disabled { cursor: default; }
-  :focus-visible { outline: 3px solid #b46627; outline-offset: 4px; }
-  .deck {
-    width: min(calc(100% - 32px), 1450px); min-height: 100dvh;
-    margin-inline: auto; display: flex; flex-direction: column; justify-content: center;
-  }
-  .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; }
-  .course { display: flex; align-items: center; gap: 10px; letter-spacing: .08em; font-size: 13px; font-weight: 700; }
-  .course::before { content: ""; width: 10px; height: 10px; border: 2px solid var(--mint); transform: rotate(45deg); }
-  .tools, .navigation { display: flex; align-items: center; gap: 8px; }
-  .tool, .nav-button {
-    background: transparent; color: var(--paper); border: 1px solid #51635b;
-    border-radius: 7px; padding: 7px 11px; font-size: 13px; min-height: 36px;
-  }
-  .tool:hover, .nav-button:hover:not(:disabled) { background: #2e4439; }
-  .tool[aria-expanded=true] { background: var(--mint); color: var(--shell); }
-  .nav-button { min-width: 42px; font-size: 18px; line-height: 1; }
-  .nav-button:disabled { opacity: .38; }
-  .stage {
-    color: var(--ink); background: var(--paper); border-radius: 11px;
-    container-type: inline-size; position: relative; overflow: hidden;
-  }
-  .slide {
-    --pad: clamp(24px, 5.1cqw, 82px);
-    min-height: min(65dvh, 620px); padding: clamp(25px, 4.3cqw, 67px) var(--pad);
-    display: flex; flex-direction: column; justify-content: center; gap: clamp(12px, 1.55cqw, 24px);
-  }
-  .slide:focus { outline: none; }
-  .slide.dark {
-    background: radial-gradient(ellipse at 88% 12%, #3d5843, transparent 53%), #1a3027;
-    color: var(--paper);
-  }
-  .eyebrow { margin: 0; color: var(--accent); font-size: clamp(12px, 1.25cqw, 18px); font-weight: 800; letter-spacing: .13em; }
-  .dark .eyebrow { color: var(--mint); }
-  h1, h2, h3, p { margin: 0; }
-  h1, h2 { font-family: var(--serif); font-weight: 750; line-height: 1.22; letter-spacing: -.04em; }
-  h1 { font-size: clamp(35px, 5.8cqw, 86px); }
-  h2 { font-size: clamp(29px, 4.05cqw, 62px); }
-  h3 { font-size: clamp(19px, 1.9cqw, 28px); line-height: 1.35; }
-  .lead { color: var(--muted); font-size: clamp(15px, 1.65cqw, 23px); line-height: 1.65; }
-  .dark .lead { color: #dfebd8; }
-  .accent { color: var(--mint); }
-  .small { font-size: clamp(13px, 1.23cqw, 17px); line-height: 1.55; }
-  .body-copy { font-size: clamp(15px, 1.47cqw, 21px); line-height: 1.6; }
-  .cover-grid, .lab-grid { display: grid; align-items: center; grid-template-columns: 1.12fr .88fr; gap: 5cqw; }
-  .cover-copy > .lead { margin-top: 2.1cqw; }
-  .request { border-radius: 11px; background: var(--mint); color: var(--ink); padding: 3.1cqw; min-width: 0; }
-  .request-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 1.4cqw; border-bottom: 1px solid #829d68; gap: 12px; }
-  .request-title { margin-block: 2cqw; font: 750 clamp(26px, 3.1cqw, 48px)/1.28 var(--serif); }
-  .request-question { color: #345742; }
-  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(9px, 1.4cqw, 22px); }
-  .card, .lab-controls, .lab-result {
-    border: 1px solid var(--line); border-radius: 10px; padding: clamp(14px, 1.7cqw, 26px); min-width: 0;
-  }
-  .card { background: #fbfaf3; }
-  .reveal-card { min-height: 11.2cqw; }
-  .reveal {
-    width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 7px;
-    color: var(--ink); text-align: left; border: 0; background: transparent; padding: 0;
-    font-size: clamp(18px, 1.95cqw, 28px); font-weight: 800; min-height: 35px;
-  }
-  .reveal::after { content: "+"; color: var(--accent); font-size: 1.15em; }
-  .reveal[aria-expanded=true]::after { content: "−"; }
-  .reveal-card p { margin-top: .75rem; }
-  .reveal-card:has(button[aria-expanded=true]) { border-color: #749580; background: #eaf1e2; }
-  .evidence { display: grid; grid-template-columns: 1.04fr .96fr; gap: 2cqw; }
-  .quote { margin: 0; background: #e8eddf; border-radius: 10px; padding: 2.4cqw; }
-  .quote p { margin-top: .65em; font: 720 clamp(19px, 2.42cqw, 35px)/1.4 var(--serif); }
-  .quote cite { font-style: normal; color: var(--accent); font-weight: 700; }
-  .metric-example {
-    display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px;
-    margin-top: .2cqw; padding-top: 1.3cqw; border-top: 1px solid var(--line);
-  }
-  .metric-example strong { font-size: clamp(16px, 1.65cqw, 24px); }
-  .metric-example p { color: var(--muted); }
-  .lab .lead { font-size: clamp(14px, 1.39cqw, 20px); }
-  .lab-grid { grid-template-columns: .86fr 1.14fr; align-items: stretch; gap: 1.6cqw; }
-  .lab-controls { display: grid; gap: .9rem; align-content: center; background: #fbfaf3; }
-  .lab-result { background: #e8efdd; display: grid; align-content: center; gap: .65rem; }
-  fieldset { padding: 0; border: 0; margin: 0; min-width: 0; }
-  legend, .range-label { display: block; font-weight: 700; margin-bottom: 7px; }
-  .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
-  .choice { display: grid; place-items: center; position: relative; }
-  .choice input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-  .choice span { width: 100%; text-align: center; padding: 7px 4px; border: 1px solid var(--line); border-radius: 6px; }
-  .choice input:checked + span { background: #255b44; color: #fff; border-color: #255b44; font-weight: 700; }
-  .choice input:focus-visible + span { outline: 3px solid #b46627; outline-offset: 3px; }
-  .range-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-  .range-value { font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 800; }
-  input[type=range] { margin: 0; accent-color: var(--accent); width: 100%; min-height: 24px; }
-  .numbers { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-  .percent { font-size: clamp(28px, 3.6cqw, 52px); line-height: 1; font-weight: 800; letter-spacing: -.05em; }
-  .status { border-radius: 4px; padding: 3px 7px; background: #cce9bb; color: #214e37; font-weight: 800; }
-  .status.failed { background: #f2dbcb; color: #733716; }
-  .dots { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 3px; }
-  .dot { border-radius: 2px; height: clamp(8px, 1.15cqw, 17px); background: #a9b7a7; }
-  .dot.passed { background: #347352; }
-  .criterion {
-    border-left: 4px solid var(--accent); padding: .55em .8em; background: #f9f8ee;
-    font-size: clamp(14px, 1.36cqw, 20px); line-height: 1.55;
-  }
-  .case-result { display: inline-block; margin-block: .55em; color: var(--accent); font-weight: 800; }
-  .card .case-result.fail { color: #83401e; }
-  .exercise { max-width: 970px; }
-  .exercise .lead { margin-top: .7em; }
-  .exercise-answer { margin-top: .8rem; padding: .75rem 1rem; color: #eff5e8; background: #2e4439; border-left: 4px solid var(--mint); }
-  .answer-button { background: var(--mint); color: var(--shell); border: 0; border-radius: 6px; min-height: 40px; padding: 8px 14px; font-weight: 800; }
-  .progress { height: 3px; background: #4a5d51; margin: 0 3px; }
-  .progress div { height: 100%; background: var(--mint); transition: width .2s ease; }
-  .slide-count { min-width: 61px; text-align: center; color: #e6eee2; font-size: 13px; font-variant-numeric: tabular-nums; }
-  .hint { font-size: 12px; color: #bfcfc4; }
-  .notes {
-    position: fixed; z-index: 1; right: max(16px, calc((100vw - 1450px) / 2)); bottom: 60px;
-    width: min(440px, calc(100vw - 32px)); background: #fbfaf3; color: var(--ink);
-    border: 1px solid var(--line); border-radius: 9px; box-shadow: 0 10px 40px #0b1614a6; padding: 17px 20px;
-  }
-  .notes h2 { font: 800 15px var(--sans); margin-bottom: 7px; }
-  @media (min-width: 830px) and (min-height: 590px) {
-    .deck { width: min(calc(100% - 48px), calc((100dvh - 110px) * 16 / 9), 1450px); }
-    .stage { aspect-ratio: 16 / 9; }
-    .slide { min-height: 100%; }
-  }
-  @media (max-width: 680px) {
-    .deck { width: calc(100% - 20px); justify-content: flex-start; }
-    .stage { flex: 1; display: flex; align-items: stretch; }
-    .slide { width: 100%; min-height: calc(100dvh - 108px); justify-content: flex-start; }
-    .cover-grid, .lab-grid, .evidence, .cards { grid-template-columns: 1fr; }
-    .cover-grid { gap: 24px; }
-    .request, .quote { padding: 17px; }
-    .request-head { padding-bottom: 10px; }
-    .request-title { margin-block: 16px; }
-    .reveal-card { min-height: auto; }
-    .metric-example { padding-top: 10px; }
-    .lab-controls { gap: .6rem; }
-    .hint { display: none; }
-    .deck > footer { position: sticky; bottom: 0; background: var(--shell); z-index: 1; box-shadow: 0 -1px #526359; }
-    .notes { z-index: 2; }
-  }
-  @media (prefers-reduced-motion: reduce) { .progress div { transition: none; } }
-  :root { --warn: #783918; --warn-wash: #f3e2d3; }
-  .toolbar { flex-wrap: wrap; }
-  .toolbar .hint { margin-right: auto; }
-  .course { white-space: nowrap; }
-  .course::before { flex: 0 0 auto; }
-  .cover-copy { min-width: 0; }
-  .cover-copy .lead { max-width: 31em; }
-  .cover-grid { grid-template-columns: 1.02fr .98fr; gap: 3.8cqw; }
-  .request-title.long { font-size: clamp(20px, 2.44cqw, 36px); }
-  .dark .question { color: var(--mint); }
-  .question { font-weight: 750; }
-  .panel {
-    border: 1px solid var(--line); border-radius: 10px; background: #fbfaf3;
-    padding: clamp(14px, 1.65cqw, 25px); min-width: 0;
-  }
-  .panel.soft { background: var(--wash); }
-  .panel > * + * { margin-top: .45em; }
-  .cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .cards.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .cards .body-copy { margin-top: .35em; }
-  .list { margin: 0; padding-left: 1.5em; }
-  .list li + li { margin-top: .4em; }
-  .caption { color: var(--muted); }
-  .dark .caption { color: #dfebd8; }
-  .stack { display: grid; gap: .65rem; }
-  .callout { padding: clamp(10px, 1.2cqw, 17px) clamp(13px, 1.75cqw, 26px); border-left: 4px solid var(--accent); background: var(--wash); }
-  .callout strong { color: var(--accent); }
-  .dark .callout { border-color: var(--mint); background: #294237; }
-  .dark .callout strong { color: var(--mint); }
-  .answer-box {
-    background: #e8efdd; color: var(--ink); border-left: 4px solid var(--accent);
-    padding: clamp(12px, 1.5cqw, 22px); margin-top: .65rem;
-  }
-  .dark .answer-box { color: var(--paper); background: #2e4439; border-color: var(--mint); }
-  .answer-button { border: 1px solid #91af72; min-height: 42px; }
-  .answer-button:hover { background: #badd95; }
-  .feedback .answer-box > * + * { margin-top: .45em; }
-  .matrix { border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
-  table { width: 100%; border-spacing: 0; text-align: left; color: var(--ink); background: #fbfaf3; }
-  caption { text-align: left; padding: .45em .8em; color: var(--accent); font-weight: 800; background: var(--wash); }
-  th, td { padding: .35em .8em; vertical-align: top; border-top: 1px solid var(--line); }
-  thead th { background: #ecefe2; }
-  tbody th { font-weight: 650; white-space: nowrap; }
-  td.empty { color: var(--warn); }
-  .dark .matrix { border-color: #a8b59a; }
-  .balance { font: 800 clamp(25px, 3.6cqw, 48px)/1.1 var(--sans); color: var(--accent); font-variant-numeric: tabular-nums; }
-  .docket .panel { display: grid; gap: .4em; }
-  .docket .panel > * { margin: 0; }
-  .docket .panel:last-child, .docket .panel:nth-child(3) { background: #f6ecde; }
-  .meter { height: 13px; border-radius: 8px; overflow: hidden; }
-  .meter > span { min-width: 0; height: 100%; display: block; background: var(--accent); }
-  .meter > span.late { background: #93ae7d; }
-  .meter > span.error { background: #ac6d4e; }
-  .meter > span.pending { background: #e2b05a; }
-  .timeline {
-    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
-    font-size: clamp(15px, 1.45cqw, 21px);
-  }
-  .timeline > span:not(.arrow) { background: var(--wash); border-radius: 6px; padding: .45em .65em; }
-  .timeline > span.target { background: var(--mint); font-weight: 800; }
-  .timeline .arrow { color: var(--accent); }
-  .estimate { padding-top: .55rem; border-top: 1px solid var(--line); }
-  .phase { color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 800; }
-  .notes { overflow: auto; max-height: calc(100dvh - 120px); }
-  .notes .note-timing { color: var(--accent); font-weight: 800; margin-bottom: .35em; }
-  .notes h2 { margin-bottom: .3em; }
-  .startup { margin: 1rem 0; color: var(--paper); }
-  @media (min-width: 830px) and (min-height: 590px) {
-    .slide { height: 100%; overflow: auto; justify-content: safe center; }
-    .stage { flex: 0 0 auto; }
-    .slide.compact { --pad: clamp(22px, 4.4cqw, 69px); padding-block: clamp(18px, 2.9cqw, 45px); gap: clamp(9px, 1.2cqw, 17px); }
-  }
-  @media (max-width: 825px) {
-    .cards.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
-  @media (max-width: 680px) {
-    .toolbar { gap: 7px; }
-    .tool, .nav-button { min-height: 42px; }
-    .slide { --pad: clamp(16px, 5cqw, 30px); }
-    .cards.two { grid-template-columns: 1fr; }
-    .cover-grid { grid-template-columns: 1fr; gap: 20px; }
-    .cover-copy h1 br { display: none; }
-    th, td, caption { padding-inline: .55em; }
-    .hint { display: none; }
-  }
-  @media (max-width: 355px) {
-    .cards.four, .choices { grid-template-columns: 1fr; }
-  }
-  .opening .cover-grid { align-items: center; }
-  .opening .request-title { overflow-wrap: break-word; }
-  .table-2 table, .table-3 table { table-layout: fixed; overflow-wrap: anywhere; }
-  .table-2 th:first-child { width: 34%; }
-  .table-3 th:first-child { width: 25%; }
-  .table-3 th:nth-child(2) { width: 36%; }
-  .walkthrough td { line-height: 1.48; }
-  .walkthrough .lead { line-height: 1.45; }
-  .walkthrough .answer-box { padding-block: .55em; }
-  .walkthrough .answer-box .body-copy { line-height: 1.45; }
-  .slide .list { max-width: 58em; }
-  .slide .list li + li { margin-top: .55em; }
-  @media (max-width: 680px) {
-    .opening .cover-grid { gap: 17px; }
-    .cover-copy > .lead { margin-top: 13px; }
-    .table-2 th:first-child, .table-3 th:first-child, .table-3 th:nth-child(2) { width: auto; }
-  }
-</style>
-</head>
-<body>
-<main class="deck">
-  <header class="toolbar">
-    <span class="course">需求工程课</span>
-    <div class="tools">
-      <button type="button" id="notes-toggle" class="tool" aria-controls="speaker-notes" aria-expanded="false">讲者备注</button>
-      <button type="button" id="fullscreen" class="tool">全屏</button>
-    </div>
-  </header>
-  <div class="stage">
-    <section class="slide dark compact opening" tabindex="-1" aria-labelledby="slide-title-1"
-      data-time="00:00–03:00" data-notes="00–03：给 45 秒列一个启动条件，再请两人说明谁能提供证据。把回答暂分为首次准备和每次使用都要满足的条件，所有日期仅为课堂情境。">
-      <p class="eyebrow">L07.03 · 招聘助手</p>
-      <div class="cover-grid"><div class="cover-copy"><h1 id="slide-title-1">上线前有哪些临时但必要的要求</h1><p class="lead question">第一位 HR 开始用之前，哪一项证据必须先拿到？</p></div>
-          <div class="request opening-card">
-            <div class="request-head small"><strong>课堂情境</strong><span>模拟</span></div>
-            <p class="request-title long">助手已经能输出评分和理由，团队想下周开始招聘试点。</p>
-            <p class="request-question small">R-E03 教学授权与结果规则 · R-E06 JD 更新后的复核记录 · R-REQ01 练习用功能候选 · R-Q01 练习用性能候选 · A07 质量与依赖</p>
-          </div></div>
-    </section>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>上线前有哪些临时但必要的要求 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M07/L07.03_上线前有哪些临时但必要的要求.md"><meta name="history-source-sha256" content="4d50a93f7fdad526d2fb23ea0421af198499207bbb4a2ec1cb4431b2aff916b1"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="../../../../README.md">课程说明</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>上线前有哪些临时但必要的要求</h1><p class="meta">验证交付 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-功能做出来周一谁能用">功能做出来，周一谁能用</a></li><li><a href="#03001300-列依赖切换检查和回退">列依赖、切换检查和回退</a></li><li><a href="#13002000-选做写一张切换前能用的清单">选做：写一张切换前能用的清单</a></li><li><a href="#20002500-给未决项一个可执行去向">给未决项一个可执行去向</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><article><p><a id="l0703-上线前有哪些临时但必要的要求"></a></p>
 
-    <section class="slide compact" tabindex="-1" aria-labelledby="slide-title-2"
-      data-time="03:00–08:00" data-notes="03–08：请学员把授权首次核对与持续访问规则分别归类。提醒培训结束不表示持续规则结束，自动收集的可行性也不能由手动流程验证代替。" hidden>
-      <p class="eyebrow">判断方法</p>
-      <h2 id="slide-title-2">把准备、运行和恢复分别写清</h2>
-<p class="lead">试点清单应说明谁做、完成到什么程度、缺条件时暂停哪项动作。以下安排是课堂方案，真实采用仍需项目确认。</p><div class="cards"><article class="panel"><h3>一次性准备</h3><p class="body-copy">核对试点岗位授权、选择有效 JD、用虚构简历走读结果及人工复核方法。每项留下完成证据。</p></article>
-<article class="panel"><h3>长期运行</h3><p class="body-copy">HR 每次复核能追查所用 JD 和证据出处；当前授权约束持续有效，撤权后不得再开该岗位历史结果。</p></article>
-<article class="panel"><h3>暂停与恢复</h3><p class="body-copy">规定什么问题触发暂停、如何回到有授权的人工初筛、谁在修复与复核后决定恢复。</p></article></div>
-    </section>
+<p>系统能生成文件，试点仍可能缺可靠授权、补号渠道或回退办法。本课找出上线前临时但必要的准备，并写清何时结束。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>准备范围决策的首版范围、质量与依赖清单初稿与 <a href="../../../../04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%AD%A6%E5%91%98%E9%A1%B5.md">质量与依赖清单学员页</a> 第三课。假设要在 A 园区先试。课堂列准备和回退条件，不把任何未决项当作已批准。</p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-功能做出来周一谁能用">功能做出来，周一谁能用</h2><details class="teaching-note"><summary><p>（投屏「下周一替换旧的核对准备方式」。请学员用 45 秒列一个需要在当天之前核对的条件。）</p></summary></details><p>第一位财务经办还没配权限，或者拿到文件却不知道缺号找谁，测试里的成功路径就走不起来。过渡要求要写清从现状转到试点谁做什么，做到哪个结果才能开始。</p></section>
 
-    <section class="slide compact walkthrough" tabindex="-1" aria-labelledby="slide-title-3"
-      data-time="08:00–13:00" data-notes="08–13：先读前三行，请学员指出哪份证据缺了就不能启动。再揭示错引事件，追问已有结果如何处理。不要默认删除全部历史，也不要默认永久保留；实际保留、处置和恢复规则须确认。" hidden>
-      <p class="eyebrow">案例走读</p>
-      <h2 id="slide-title-3">给手动指定的首版做准备</h2>
-<p class="lead">下面是一个课堂试点清单候选。只讨论手动提交获授权简历后的辅助比对，HR 负责后续沟通决定。</p><div class="matrix table-3">
-  <table class="small"><thead><tr><th scope="col">工作与责任</th><th scope="col">完成证据</th><th scope="col">未完成时</th></tr></thead><tbody><tr><td>数据对接负责人核实岗位访问范围</td><td>可说明授权来源，并用虚构账号验证撤权后拒绝再开历史结果</td><td>暂缓真实数据试点，继续合成材料演练</td></tr>
-<tr><td>HR 与用人经理走读 JD 和证据</td><td>能用 CV-201 找到 SQL 原文，并解释数据核验为何待核对</td><td>修订说明和复核方法后再评</td></tr>
-<tr><td>交付与测试准备质量验证</td><td>明确 R-Q01 环境、负载、计时和失败统计，另查理由准确性</td><td>不能宣称速度或理由质量已达标</td></tr>
-<tr><td>业务与交付约定暂停和恢复</td><td>越权或证据错引的处理记录、复测范围与恢复决定角色</td><td>受影响范围暂停，转有授权的人工初筛</td></tr></tbody></table>
-</div><div class="feedback">
-  <button type="button" class="answer-button" aria-controls="demo-check" aria-expanded="false"
-    data-closed="暂停也要有去向" data-open="收起">暂停也要有去向</button>
-  <div class="answer-box" id="demo-check" hidden><p class="body-copy">课堂候选：发现结果引用到另一份简历时，暂停受影响结果的辅助复核，保留问题定位信息，按确认的访问和处置规则处理已有材料，修正并复测后再由责任角色决定恢复。</p></div>
-</div>
-    </section>
 
-    <section class="slide compact" tabindex="-1" aria-labelledby="slide-title-4"
-      data-time="13:00–20:00" data-notes="13–20：1 分钟说明任务；3 分钟独立写 A07；2 分钟互换演练暂停事件，追问已有材料和恢复责任；1 分钟修订，保留无法从材料确定的条件。" hidden>
-      <p class="eyebrow">独立作答 · A07</p>
-      <h2 id="slide-title-4">写一张能执行的试点清单</h2>
-<ol class="list body-copy"><li>写两项一次性准备，各标责任、完成证据和未完成影响。</li><li>写一项长期要求，说明如何在使用中持续检查。</li><li>写一个暂停条件、人工替代路径及恢复前复核步骤。</li></ol><p class="estimate small"><span class="phase">1 分钟</span> 交代　<span class="phase">3 分钟</span> 独立写　<span class="phase">2 分钟</span> 互查　<span class="phase">1 分钟</span> 修订</p>
-    </section>
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-列依赖切换检查和回退">列依赖、切换检查和回退</h2><details class="teaching-note"><summary><p>（03–06 分钟分别写一次性工作和长期要求。请两人举例。）</p></summary></details><p>首次试点要确认 A 园区账号范围，校验关键字段与既有台账的对应关系，用演练教经办识别快照时点和缺号标记。完成后这些准备工作可结束。以后每次申请都要检查权限，系统也要继续提供可看见的失败原因。把一次性准备和长期运行的责任分别写。</p><details class="teaching-note"><summary><p>（06–10 分钟在板书加「角色、完成标准、未完成影响」。用一项历史兼容问题作示范。）</p></summary></details><p>如果试点时要用旧台账，先抽样核对现有工单与资产标识能否对应。历史编号映射只有实际发现影响当前任务才列为必要工作。不能默认搬所有历史记录。实在缺数据，可缩小试点范围、做一个受控样本，或恢复人工核对。还要确定授权来源、数据核对责任、测量环境和文件及日志期限。没确认的一项要说明能否在受控演练下先验证，什么条件下不能用真实数据。</p><details class="teaching-note"><summary><p>（10–13 分钟给一张事件卡「试点发现输出包含另一个园区的数据」。请一人扮现场负责人说明第一步。）</p></summary></details><p>先暂停受影响范围，停止继续出文件，用原有获授权的人工核对流程维持工作。已生成的材料受访问和保留规则约束，限制再次取得，按确认的保留和处置方案处理。不能只说删掉重来。记录受影响的申请、处置者和状态，确认纠正后再评估恢复。</p><p>这里也需要区分暂停和日常失败。一件普通任务失败可以按条目重试。出现越权或边界无法判明，要提升到试点层面处理。每个触发条件写明谁可下暂停决定、重开前要核对什么。</p><p>在清单后面写一行操作顺序。先用合成样本演练核对、授权变化和失败。再请业务看样件是否可用，检验责任能否到人。未决条件补齐后，再安排受控试点。哪一步缺条件就说明能继续验证什么，哪些动作要暂缓。例如保留期限未确认时，可以先用合成材料复核状态和说明，真实文件如何保留则交给业务和信息管理决定。这样一项未决不必让所有工作一起停。</p><p><a id="13002000-写一张切换前能用的清单"></a></p></section>
 
-    <section class="slide compact" tabindex="-1" aria-labelledby="slide-title-5"
-      data-time="20:00–24:00" data-notes="20–24：选一条含糊准备和一条回退方案共同修改。请另一位学员按修订稿说明现在可以做什么、恢复需要谁决定，讲师核对授权范围与人工复核责任。" hidden>
-      <p class="eyebrow">讲评 · A07</p>
-      <h2 id="slide-title-5">完成标准必须可以被检查</h2>
-<p class="lead">先请一位学员读出自己的写法，再打开参考。</p><div class="feedback">
-  <button type="button" class="answer-button" aria-controls="sample-answer" aria-expanded="false"
-    data-closed="展开讲评参考" data-open="收起">展开讲评参考</button>
-  <div class="answer-box" id="sample-answer" hidden><ol class="list body-copy"><li>把培训一下改成 HR 能解释所用 JD、证据位置和待核对项。</li><li>缺条件时指出具体暂缓范围，并说明合成材料还能验证什么。</li><li>恢复需有修复与相关场景复核证据，不能只写问题已处理。</li></ol></div>
-</div>
-    </section>
 
-    <section class="slide dark compact" tabindex="-1" aria-labelledby="slide-title-6"
-      data-time="24:00–25:00" data-notes="24–25：收 A07 清单并标版本。提醒课堂完成清单并不代表真实试点已经获得批准。" hidden>
-      <p class="eyebrow">离场检查</p>
-      <h2 id="slide-title-6">交两项准备、一个未决阻断和一条完整的暂停—替代—恢复路径。</h2>
-<p class="lead"><strong>下一步</strong>　携带 A06、A07 进入 M08，检查需求是否写得清楚、业务能否使用以及实现如何验收。</p>
-    </section>
-  </div>
-  <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
-  <footer class="toolbar">
-    <span class="hint">方向键翻页 · N 切换讲者备注</span>
-    <div class="navigation">
-      <button type="button" class="nav-button" id="previous" aria-label="上一页" disabled>←</button>
-      <span class="slide-count" id="page-count" role="status" aria-live="polite">1 / 6</span>
-      <button type="button" class="nav-button" id="next" aria-label="下一页">→</button>
-    </div>
-  </footer>
-  <aside id="speaker-notes" class="notes" aria-labelledby="notes-heading" hidden>
-    <h2 id="notes-heading">讲者备注</h2>
-    <p id="notes-time" class="note-timing small"></p>
-    <p id="notes-text" class="small"></p>
-  </aside>
-  <noscript><p class="startup">请启用浏览器的 JavaScript，以使用翻页和课堂互动。</p></noscript>
-</main>
-<script>
-  const slides = [...document.querySelectorAll(".slide")];
-  const previous = document.getElementById("previous");
-  const next = document.getElementById("next");
-  const pageCount = document.getElementById("page-count");
-  const progress = document.getElementById("progress-fill");
-  const notesToggle = document.getElementById("notes-toggle");
-  const notesPanel = document.getElementById("speaker-notes");
-  const notesTime = document.getElementById("notes-time");
-  const notesText = document.getElementById("notes-text");
-  const fullscreen = document.getElementById("fullscreen");
-  let currentSlide = 0;
 
-  function showSlide(target, moveFocus = false) {
-    const index = Math.max(0, Math.min(target, slides.length - 1));
-    if (moveFocus && index === currentSlide) return;
-    slides[currentSlide].hidden = true;
-    currentSlide = index;
-    const slide = slides[index];
-    slide.hidden = false;
-    previous.disabled = index === 0;
-    next.disabled = index === slides.length - 1;
-    pageCount.textContent = (index + 1) + " / " + slides.length;
-    progress.style.width = ((index + 1) / slides.length * 100) + "%";
-    notesTime.textContent = slide.dataset.time;
-    notesText.textContent = slide.dataset.notes;
-    notesPanel.scrollTop = 0;
-    if (moveFocus) {
-      slide.scrollTop = 0;
-      slide.focus({ preventScroll: true });
-      window.scrollTo(0, 0);
-    }
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做写一张切换前能用的清单">选做：写一张切换前能用的清单</h2><details class="teaching-note"><summary><p>（13–14 分钟说明，14–17 分钟填写，17–19 分钟交换演练，19–20 分钟修改。）</p></summary></details><p>选两项一次性准备，各写责任、完成证据和未完成影响。再选一项长期要求，给出一个暂停条件、临时替代路径和恢复条件。互查时问已生成的资料怎么记录。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-给未决项一个可执行去向">给未决项一个可执行去向</h2><details class="teaching-note"><summary><p>（展示 <a href="../../../../04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.md">质量与依赖清单参考样件</a> 第三课。比较「培训一下」和「经办可用演练单解释三个结果」。）</p></summary></details><p>口径可以具体写成经办能复述快照时点、能识别缺号、知道撤权后应重新申请。实测环境和保留期限还未定时，把相关代表、完成证据和下一次评审写出来。这样需求确认与验收才能区分可评的需求和还不能启动的试点。</p><details class="teaching-note"><summary><p>（最后一分钟交两项准备、一个阻断项和一条回退路径。带功能需求包和质量与依赖清单进入需求确认与验收。）</p></summary></details><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="../../../../03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">招聘助手模拟材料</a>，课后接力任务见<a href="../../../../03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.md">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>一次性准备可以是试点岗位的授权核对和模拟样本评审。试点开始后，招聘专员每次复核仍要能追查所用的岗位说明。</p>
+</blockquote><p><strong>选做练习</strong></p><p>按一次性和长期运行分两栏，给每项写责任人和完成证据。设一个暂停并回到人工初筛的条件，以及恢复前的复核步骤。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="../../../../01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K07_%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%BF%87%E6%B8%A1.md">质量数据与过渡 · 核心知识</a></p><p><a href="../../../../02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M07_%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%BF%87%E6%B8%A1.md">质量数据与过渡 · 教学设计</a></p><p><a href="../../../../04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.md">评分量规与评分校准 · 练习与自查</a></p><p><a href="../../../../04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.md">质量与依赖 · 参考样件与讲评 · 练习与自查</a></p><p><a href="../../../../04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%AD%A6%E5%91%98%E9%A1%B5.md">质量与依赖 · 学员页 · 练习与自查</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M07/L07.03_%E4%B8%8A%E7%BA%BF%E5%89%8D%E6%9C%89%E5%93%AA%E4%BA%9B%E4%B8%B4%E6%97%B6%E4%BD%86%E5%BF%85%E8%A6%81%E7%9A%84%E8%A6%81%E6%B1%82.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
   }
-
-  function togglePanel(button) {
-    const panel = document.getElementById(button.getAttribute("aria-controls"));
-    panel.hidden = !panel.hidden;
-    button.setAttribute("aria-expanded", String(!panel.hidden));
-    if (button.dataset.closed) {
-      button.textContent = panel.hidden ? button.dataset.closed : button.dataset.open;
-    }
-    return panel.hidden;
-  }
-
-  previous.addEventListener("click", () => showSlide(currentSlide - 1, true));
-  next.addEventListener("click", () => showSlide(currentSlide + 1, true));
-  notesToggle.addEventListener("click", () => togglePanel(notesToggle));
-  document.querySelectorAll(".reveal, .answer-button").forEach(button => {
-    button.addEventListener("click", () => togglePanel(button));
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
   });
-
-  fullscreen.hidden = !document.fullscreenEnabled;
-  fullscreen.addEventListener("click", async () => {
-    try {
-      if (document.fullscreenElement) {
-        await document.exitFullscreen();
-      } else {
-        await document.documentElement.requestFullscreen();
-      }
-    } catch {
-      fullscreen.textContent = "全屏不可用";
-    }
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
   });
-  document.addEventListener("fullscreenchange", () => {
-    fullscreen.textContent = document.fullscreenElement ? "退出全屏" : "全屏";
-  });
-
-  const directions = { ArrowRight: 1, PageDown: 1, ArrowLeft: -1, PageUp: -1 };
-  document.addEventListener("keydown", event => {
-    if (event.altKey || event.metaKey || event.ctrlKey || event.isComposing) return;
-    if (event.key === "Escape" && !notesPanel.hidden) {
-      togglePanel(notesToggle);
-      if (notesPanel.contains(document.activeElement)) notesToggle.focus();
-      return;
-    }
-    if (event.target.closest("input, select, textarea, [contenteditable]")) return;
-    if (event.key.toLowerCase() === "n" && !event.repeat) {
-      togglePanel(notesToggle);
-      return;
-    }
-    if (Object.hasOwn(directions, event.key)) {
-      event.preventDefault();
-      showSlide(currentSlide + directions[event.key], true);
-    }
-  });
-
-  showSlide(0);
-</script>
-</body>
-</html>
+  show();
+})();
+</script></body></html>

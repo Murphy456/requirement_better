@@ -22,7 +22,8 @@ module.exports = {
       logo: {alt: '', src: 'favicon.svg'},
       items: [
         {to: '/categories/', label: '领域分类', position: 'left'},
-        {to: '/topics/', label: '全部文章', position: 'left'},
+        {to: '/topics/', label: '实战指南', position: 'left'},
+        {to: '/course/', label: '系统课程', position: 'left'},
         {to: '/resources/', label: '模板与图片', position: 'left'},
         {to: '/overview/', label: '课程概览', position: 'right'},
         {href: 'https://github.com/Murphy456/requirement_better', label: 'GitHub', position: 'right'},
@@ -32,7 +33,8 @@ module.exports = {
       style: 'light',
       links: [{title: '需求工程', items: [
         {label: '领域分类', to: '/categories/'},
-        {label: '全部文章', to: '/topics/'},
+        {label: '实战指南', to: '/topics/'},
+        {label: '系统课程', to: '/course/'},
         {label: '模板与图片', to: '/resources/'},
         {label: '课程概览', to: '/overview/'},
       ]}],

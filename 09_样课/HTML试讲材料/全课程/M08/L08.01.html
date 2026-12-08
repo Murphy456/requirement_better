@@ -1,449 +1,68 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111e1b">
-<meta name="description" content="需求工程试讲 · L08.01 · 招聘助手案例 · 25 分钟">
-<title>检查写得对，也检查需不需要 · L08.01 需求工程</title>
-<style>
-  :root {
-    color-scheme: light;
-    --shell: #111e1b;
-    --paper: #f6f4e9;
-    --ink: #182b25;
-    --muted: #4e6259;
-    --line: #cbd4c5;
-    --accent: #266248;
-    --mint: #cceda5;
-    --wash: #e5ebdb;
-    --serif: "Noto Serif CJK SC", "Songti SC", SimSun, serif;
-    --sans: "Inter", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  }
-  * { box-sizing: border-box; }
-  [hidden] { display: none !important; }
-  body { margin: 0; background: var(--shell); color: var(--paper); font: 16px var(--sans); }
-  button, input { font: inherit; }
-  button { cursor: pointer; }
-  button:disabled { cursor: default; }
-  :focus-visible { outline: 3px solid #b46627; outline-offset: 4px; }
-  .deck {
-    width: min(calc(100% - 32px), 1450px); min-height: 100dvh;
-    margin-inline: auto; display: flex; flex-direction: column; justify-content: center;
-  }
-  .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; }
-  .course { display: flex; align-items: center; gap: 10px; letter-spacing: .08em; font-size: 13px; font-weight: 700; }
-  .course::before { content: ""; width: 10px; height: 10px; border: 2px solid var(--mint); transform: rotate(45deg); }
-  .tools, .navigation { display: flex; align-items: center; gap: 8px; }
-  .tool, .nav-button {
-    background: transparent; color: var(--paper); border: 1px solid #51635b;
-    border-radius: 7px; padding: 7px 11px; font-size: 13px; min-height: 36px;
-  }
-  .tool:hover, .nav-button:hover:not(:disabled) { background: #2e4439; }
-  .tool[aria-expanded=true] { background: var(--mint); color: var(--shell); }
-  .nav-button { min-width: 42px; font-size: 18px; line-height: 1; }
-  .nav-button:disabled { opacity: .38; }
-  .stage {
-    color: var(--ink); background: var(--paper); border-radius: 11px;
-    container-type: inline-size; position: relative; overflow: hidden;
-  }
-  .slide {
-    --pad: clamp(24px, 5.1cqw, 82px);
-    min-height: min(65dvh, 620px); padding: clamp(25px, 4.3cqw, 67px) var(--pad);
-    display: flex; flex-direction: column; justify-content: center; gap: clamp(12px, 1.55cqw, 24px);
-  }
-  .slide:focus { outline: none; }
-  .slide.dark {
-    background: radial-gradient(ellipse at 88% 12%, #3d5843, transparent 53%), #1a3027;
-    color: var(--paper);
-  }
-  .eyebrow { margin: 0; color: var(--accent); font-size: clamp(12px, 1.25cqw, 18px); font-weight: 800; letter-spacing: .13em; }
-  .dark .eyebrow { color: var(--mint); }
-  h1, h2, h3, p { margin: 0; }
-  h1, h2 { font-family: var(--serif); font-weight: 750; line-height: 1.22; letter-spacing: -.04em; }
-  h1 { font-size: clamp(35px, 5.8cqw, 86px); }
-  h2 { font-size: clamp(29px, 4.05cqw, 62px); }
-  h3 { font-size: clamp(19px, 1.9cqw, 28px); line-height: 1.35; }
-  .lead { color: var(--muted); font-size: clamp(15px, 1.65cqw, 23px); line-height: 1.65; }
-  .dark .lead { color: #dfebd8; }
-  .accent { color: var(--mint); }
-  .small { font-size: clamp(13px, 1.23cqw, 17px); line-height: 1.55; }
-  .body-copy { font-size: clamp(15px, 1.47cqw, 21px); line-height: 1.6; }
-  .cover-grid, .lab-grid { display: grid; align-items: center; grid-template-columns: 1.12fr .88fr; gap: 5cqw; }
-  .cover-copy > .lead { margin-top: 2.1cqw; }
-  .request { border-radius: 11px; background: var(--mint); color: var(--ink); padding: 3.1cqw; min-width: 0; }
-  .request-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 1.4cqw; border-bottom: 1px solid #829d68; gap: 12px; }
-  .request-title { margin-block: 2cqw; font: 750 clamp(26px, 3.1cqw, 48px)/1.28 var(--serif); }
-  .request-question { color: #345742; }
-  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(9px, 1.4cqw, 22px); }
-  .card, .lab-controls, .lab-result {
-    border: 1px solid var(--line); border-radius: 10px; padding: clamp(14px, 1.7cqw, 26px); min-width: 0;
-  }
-  .card { background: #fbfaf3; }
-  .reveal-card { min-height: 11.2cqw; }
-  .reveal {
-    width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 7px;
-    color: var(--ink); text-align: left; border: 0; background: transparent; padding: 0;
-    font-size: clamp(18px, 1.95cqw, 28px); font-weight: 800; min-height: 35px;
-  }
-  .reveal::after { content: "+"; color: var(--accent); font-size: 1.15em; }
-  .reveal[aria-expanded=true]::after { content: "−"; }
-  .reveal-card p { margin-top: .75rem; }
-  .reveal-card:has(button[aria-expanded=true]) { border-color: #749580; background: #eaf1e2; }
-  .evidence { display: grid; grid-template-columns: 1.04fr .96fr; gap: 2cqw; }
-  .quote { margin: 0; background: #e8eddf; border-radius: 10px; padding: 2.4cqw; }
-  .quote p { margin-top: .65em; font: 720 clamp(19px, 2.42cqw, 35px)/1.4 var(--serif); }
-  .quote cite { font-style: normal; color: var(--accent); font-weight: 700; }
-  .metric-example {
-    display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px;
-    margin-top: .2cqw; padding-top: 1.3cqw; border-top: 1px solid var(--line);
-  }
-  .metric-example strong { font-size: clamp(16px, 1.65cqw, 24px); }
-  .metric-example p { color: var(--muted); }
-  .lab .lead { font-size: clamp(14px, 1.39cqw, 20px); }
-  .lab-grid { grid-template-columns: .86fr 1.14fr; align-items: stretch; gap: 1.6cqw; }
-  .lab-controls { display: grid; gap: .9rem; align-content: center; background: #fbfaf3; }
-  .lab-result { background: #e8efdd; display: grid; align-content: center; gap: .65rem; }
-  fieldset { padding: 0; border: 0; margin: 0; min-width: 0; }
-  legend, .range-label { display: block; font-weight: 700; margin-bottom: 7px; }
-  .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
-  .choice { display: grid; place-items: center; position: relative; }
-  .choice input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-  .choice span { width: 100%; text-align: center; padding: 7px 4px; border: 1px solid var(--line); border-radius: 6px; }
-  .choice input:checked + span { background: #255b44; color: #fff; border-color: #255b44; font-weight: 700; }
-  .choice input:focus-visible + span { outline: 3px solid #b46627; outline-offset: 3px; }
-  .range-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-  .range-value { font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 800; }
-  input[type=range] { margin: 0; accent-color: var(--accent); width: 100%; min-height: 24px; }
-  .numbers { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-  .percent { font-size: clamp(28px, 3.6cqw, 52px); line-height: 1; font-weight: 800; letter-spacing: -.05em; }
-  .status { border-radius: 4px; padding: 3px 7px; background: #cce9bb; color: #214e37; font-weight: 800; }
-  .status.failed { background: #f2dbcb; color: #733716; }
-  .dots { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 3px; }
-  .dot { border-radius: 2px; height: clamp(8px, 1.15cqw, 17px); background: #a9b7a7; }
-  .dot.passed { background: #347352; }
-  .criterion {
-    border-left: 4px solid var(--accent); padding: .55em .8em; background: #f9f8ee;
-    font-size: clamp(14px, 1.36cqw, 20px); line-height: 1.55;
-  }
-  .case-result { display: inline-block; margin-block: .55em; color: var(--accent); font-weight: 800; }
-  .card .case-result.fail { color: #83401e; }
-  .exercise { max-width: 970px; }
-  .exercise .lead { margin-top: .7em; }
-  .exercise-answer { margin-top: .8rem; padding: .75rem 1rem; color: #eff5e8; background: #2e4439; border-left: 4px solid var(--mint); }
-  .answer-button { background: var(--mint); color: var(--shell); border: 0; border-radius: 6px; min-height: 40px; padding: 8px 14px; font-weight: 800; }
-  .progress { height: 3px; background: #4a5d51; margin: 0 3px; }
-  .progress div { height: 100%; background: var(--mint); transition: width .2s ease; }
-  .slide-count { min-width: 61px; text-align: center; color: #e6eee2; font-size: 13px; font-variant-numeric: tabular-nums; }
-  .hint { font-size: 12px; color: #bfcfc4; }
-  .notes {
-    position: fixed; z-index: 1; right: max(16px, calc((100vw - 1450px) / 2)); bottom: 60px;
-    width: min(440px, calc(100vw - 32px)); background: #fbfaf3; color: var(--ink);
-    border: 1px solid var(--line); border-radius: 9px; box-shadow: 0 10px 40px #0b1614a6; padding: 17px 20px;
-  }
-  .notes h2 { font: 800 15px var(--sans); margin-bottom: 7px; }
-  @media (min-width: 830px) and (min-height: 590px) {
-    .deck { width: min(calc(100% - 48px), calc((100dvh - 110px) * 16 / 9), 1450px); }
-    .stage { aspect-ratio: 16 / 9; }
-    .slide { min-height: 100%; }
-  }
-  @media (max-width: 680px) {
-    .deck { width: calc(100% - 20px); justify-content: flex-start; }
-    .stage { flex: 1; display: flex; align-items: stretch; }
-    .slide { width: 100%; min-height: calc(100dvh - 108px); justify-content: flex-start; }
-    .cover-grid, .lab-grid, .evidence, .cards { grid-template-columns: 1fr; }
-    .cover-grid { gap: 24px; }
-    .request, .quote { padding: 17px; }
-    .request-head { padding-bottom: 10px; }
-    .request-title { margin-block: 16px; }
-    .reveal-card { min-height: auto; }
-    .metric-example { padding-top: 10px; }
-    .lab-controls { gap: .6rem; }
-    .hint { display: none; }
-    .deck > footer { position: sticky; bottom: 0; background: var(--shell); z-index: 1; box-shadow: 0 -1px #526359; }
-    .notes { z-index: 2; }
-  }
-  @media (prefers-reduced-motion: reduce) { .progress div { transition: none; } }
-  :root { --warn: #783918; --warn-wash: #f3e2d3; }
-  .toolbar { flex-wrap: wrap; }
-  .toolbar .hint { margin-right: auto; }
-  .course { white-space: nowrap; }
-  .course::before { flex: 0 0 auto; }
-  .cover-copy { min-width: 0; }
-  .cover-copy .lead { max-width: 31em; }
-  .cover-grid { grid-template-columns: 1.02fr .98fr; gap: 3.8cqw; }
-  .request-title.long { font-size: clamp(20px, 2.44cqw, 36px); }
-  .dark .question { color: var(--mint); }
-  .question { font-weight: 750; }
-  .panel {
-    border: 1px solid var(--line); border-radius: 10px; background: #fbfaf3;
-    padding: clamp(14px, 1.65cqw, 25px); min-width: 0;
-  }
-  .panel.soft { background: var(--wash); }
-  .panel > * + * { margin-top: .45em; }
-  .cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .cards.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .cards .body-copy { margin-top: .35em; }
-  .list { margin: 0; padding-left: 1.5em; }
-  .list li + li { margin-top: .4em; }
-  .caption { color: var(--muted); }
-  .dark .caption { color: #dfebd8; }
-  .stack { display: grid; gap: .65rem; }
-  .callout { padding: clamp(10px, 1.2cqw, 17px) clamp(13px, 1.75cqw, 26px); border-left: 4px solid var(--accent); background: var(--wash); }
-  .callout strong { color: var(--accent); }
-  .dark .callout { border-color: var(--mint); background: #294237; }
-  .dark .callout strong { color: var(--mint); }
-  .answer-box {
-    background: #e8efdd; color: var(--ink); border-left: 4px solid var(--accent);
-    padding: clamp(12px, 1.5cqw, 22px); margin-top: .65rem;
-  }
-  .dark .answer-box { color: var(--paper); background: #2e4439; border-color: var(--mint); }
-  .answer-button { border: 1px solid #91af72; min-height: 42px; }
-  .answer-button:hover { background: #badd95; }
-  .feedback .answer-box > * + * { margin-top: .45em; }
-  .matrix { border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
-  table { width: 100%; border-spacing: 0; text-align: left; color: var(--ink); background: #fbfaf3; }
-  caption { text-align: left; padding: .45em .8em; color: var(--accent); font-weight: 800; background: var(--wash); }
-  th, td { padding: .35em .8em; vertical-align: top; border-top: 1px solid var(--line); }
-  thead th { background: #ecefe2; }
-  tbody th { font-weight: 650; white-space: nowrap; }
-  td.empty { color: var(--warn); }
-  .dark .matrix { border-color: #a8b59a; }
-  .balance { font: 800 clamp(25px, 3.6cqw, 48px)/1.1 var(--sans); color: var(--accent); font-variant-numeric: tabular-nums; }
-  .docket .panel { display: grid; gap: .4em; }
-  .docket .panel > * { margin: 0; }
-  .docket .panel:last-child, .docket .panel:nth-child(3) { background: #f6ecde; }
-  .meter { height: 13px; border-radius: 8px; overflow: hidden; }
-  .meter > span { min-width: 0; height: 100%; display: block; background: var(--accent); }
-  .meter > span.late { background: #93ae7d; }
-  .meter > span.error { background: #ac6d4e; }
-  .meter > span.pending { background: #e2b05a; }
-  .timeline {
-    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
-    font-size: clamp(15px, 1.45cqw, 21px);
-  }
-  .timeline > span:not(.arrow) { background: var(--wash); border-radius: 6px; padding: .45em .65em; }
-  .timeline > span.target { background: var(--mint); font-weight: 800; }
-  .timeline .arrow { color: var(--accent); }
-  .estimate { padding-top: .55rem; border-top: 1px solid var(--line); }
-  .phase { color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 800; }
-  .notes { overflow: auto; max-height: calc(100dvh - 120px); }
-  .notes .note-timing { color: var(--accent); font-weight: 800; margin-bottom: .35em; }
-  .notes h2 { margin-bottom: .3em; }
-  .startup { margin: 1rem 0; color: var(--paper); }
-  @media (min-width: 830px) and (min-height: 590px) {
-    .slide { height: 100%; overflow: auto; justify-content: safe center; }
-    .stage { flex: 0 0 auto; }
-    .slide.compact { --pad: clamp(22px, 4.4cqw, 69px); padding-block: clamp(18px, 2.9cqw, 45px); gap: clamp(9px, 1.2cqw, 17px); }
-  }
-  @media (max-width: 825px) {
-    .cards.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
-  @media (max-width: 680px) {
-    .toolbar { gap: 7px; }
-    .tool, .nav-button { min-height: 42px; }
-    .slide { --pad: clamp(16px, 5cqw, 30px); }
-    .cards.two { grid-template-columns: 1fr; }
-    .cover-grid { grid-template-columns: 1fr; gap: 20px; }
-    .cover-copy h1 br { display: none; }
-    th, td, caption { padding-inline: .55em; }
-    .hint { display: none; }
-  }
-  @media (max-width: 355px) {
-    .cards.four, .choices { grid-template-columns: 1fr; }
-  }
-  .opening .cover-grid { align-items: center; }
-  .opening .request-title { overflow-wrap: break-word; }
-  .table-2 table, .table-3 table { table-layout: fixed; overflow-wrap: anywhere; }
-  .table-2 th:first-child { width: 34%; }
-  .table-3 th:first-child { width: 25%; }
-  .table-3 th:nth-child(2) { width: 36%; }
-  .walkthrough td { line-height: 1.48; }
-  .walkthrough .lead { line-height: 1.45; }
-  .walkthrough .answer-box { padding-block: .55em; }
-  .walkthrough .answer-box .body-copy { line-height: 1.45; }
-  .slide .list { max-width: 58em; }
-  .slide .list li + li { margin-top: .55em; }
-  @media (max-width: 680px) {
-    .opening .cover-grid { gap: 17px; }
-    .cover-copy > .lead { margin-top: 13px; }
-    .table-2 th:first-child, .table-3 th:first-child, .table-3 th:nth-child(2) { width: auto; }
-  }
-</style>
-</head>
-<body>
-<main class="deck">
-  <header class="toolbar">
-    <span class="course">需求工程课</span>
-    <div class="tools">
-      <button type="button" id="notes-toggle" class="tool" aria-controls="speaker-notes" aria-expanded="false">讲者备注</button>
-      <button type="button" id="fullscreen" class="tool">全屏</button>
-    </div>
-  </header>
-  <div class="stage">
-    <section class="slide dark compact opening" tabindex="-1" aria-labelledby="slide-title-1"
-      data-time="00:00–03:00" data-notes="00–03：给 45 秒各写一个追问，请两人说明需要看哪份材料才能判断。保留多个可能原因，不先把所有问题归为测试没做好。">
-      <p class="eyebrow">L08.01 · 招聘助手</p>
-      <div class="cover-grid"><div class="cover-copy"><h1 id="slide-title-1">检查写得对，也检查需不需要</h1><p class="lead question">这是条文不清、业务任务未被支持，还是实现没做到约定？</p></div>
-          <div class="request opening-card">
-            <div class="request-head small"><strong>课堂情境</strong><span>模拟</span></div>
-            <p class="request-title long">每条推荐理由都有文字，却都写着项目经验丰富。HR 仍得回原简历翻找。</p>
-            <p class="request-question small">R-E01 招聘 HR 的开场说法 · R-E04 用人经理的口径 · R-REQ01 练习用功能候选 · CV-201 推荐结果教学示例 · A08 评审与验收包</p>
-          </div></div>
-    </section>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>检查写得对，也检查需不需要 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M08/L08.01_检查写得对也检查需不需要.md"><meta name="history-source-sha256" content="49c97b6b53e293d1e9d19615f6a9ff2bc72b11cdbf40fcada8c4557df7e26c95"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="../../../../README.md">课程说明</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>检查写得对，也检查需不需要</h1><p class="meta">验证交付 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-文件出来了谁可以说通过">文件出来了，谁可以说通过</a></li><li><a href="#03001300-用同一条需求做三次检查">用同一条需求做三次检查</a></li><li><a href="#13002000-选做写三行有答案来源的计划">选做：写三行有答案来源的计划</a></li><li><a href="#20002500-给一条通过记录加上边界">给一条通过记录加上边界</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><article><p><a id="l0801-检查写得对也检查需不需要"></a></p>
 
-    <section class="slide compact" tabindex="-1" aria-labelledby="slide-title-2"
-      data-time="03:00–08:00" data-notes="03–08：依次请业务、交付和测试角色给出一个问题及所需材料。强调角色可以共同参与，分类取决于检查对象；没有实际实现时只能制订验收计划或走读样件。" hidden>
-      <p class="eyebrow">判断方法</p>
-      <h2 id="slide-title-2">三类检查各回答一个问题</h2>
-<p class="lead">同一条 R-REQ01 可以同时接受三类检查，但它们需要不同证据，结论也不能互相替代。</p><div class="cards"><article class="panel"><h3>表达检查</h3><p class="body-copy">条文能否让读者得出相同预期？检查 JD 条目、理由、原文位置和待核对的定义是否可判断。</p></article>
-<article class="panel"><h3>需要确认</h3><p class="body-copy">HR 用这份结果能否完成证据复核？让 HR 走任务，观察找回原文和确定待补问项的过程。</p></article>
-<article class="panel"><h3>实现验收</h3><p class="body-copy">实际输出是否满足约定？按同一 JD、简历和有效授权，对照预期检查版本、理由、出处和状态。</p></article></div>
-    </section>
+<p>测试说文件正常生成，财务却说材料无法使用。两句话可能都成立：表达是否清楚、是否支持实际工作、实现是否符合约定，需要不同证据。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>准备功能需求包的按申请时点生成工单快照、质量与依赖清单的质量候选以及 <a href="../../../../04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A08_%E8%AF%84%E5%AE%A1%E9%AA%8C%E6%94%B6%E5%8C%85_%E5%AD%A6%E5%91%98%E9%A1%B5.md">评审验收包学员页</a> 第一课。学员分别扮业务、交付与测试代表，记下三类检查各需要什么材料。</p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-文件出来了谁可以说通过">文件出来了，谁可以说通过</h2><details class="teaching-note"><summary><p>（投屏「测试说文件正常生成，财务说这份材料没法用」。请学员用 45 秒给双方各拟一个追问。）</p></summary></details><p>测试团队可能只检查了能否生成。财务说没法用，也可能是它需要复查某个已经固定的结算版本。两句话可以同时成立。先弄清每个人在检查什么，下一步才知道补规范、调研用途，还是修交付结果。</p></section>
 
-    <section class="slide compact walkthrough" tabindex="-1" aria-labelledby="slide-title-3"
-      data-time="08:00–13:00" data-notes="08–13：先展示笼统理由，让学员判断还需检查什么，再逐行揭示。请一人模拟 HR 复核 SQL 证据，另一人记录数据核验仍未知的部分。教学样件不得被称为已执行的产品验收。" hidden>
-      <p class="eyebrow">案例走读</p>
-      <h2 id="slide-title-3">用 CV-201 找出理由的短板</h2>
-<p class="lead">教学样件使用 JD v1。简历写用 SQL 汇总投放日报、按渠道生成周报；数据核验仅有维护基础报表的描述。</p><div class="matrix table-3">
-  <table class="small"><thead><tr><th scope="col">检查</th><th scope="col">具体动作</th><th scope="col">能够支持的判断</th></tr></thead><tbody><tr><td>表达</td><td>两人仅凭条文指出 SQL 理由应显示什么出处</td><td>若一人写原文位置、一人只写有经验，先补可判断口径</td></tr>
-<tr><td>需要</td><td>请 HR 从样件回到 SQL 原文，并提出数据核验待补问项</td><td>记录是否能完成复核及卡点，不以一句满意代替任务证据</td></tr>
-<tr><td>实现</td><td>用相同输入核对实际结果是否显示 JD v1、对应出处与待核对项</td><td>只对已执行条件下的输出作判断，不能宣称业务收益已证实</td></tr></tbody></table>
-</div><div class="feedback">
-  <button type="button" class="answer-button" aria-controls="demo-check" aria-expanded="false"
-    data-closed="有文字不等于有证据" data-open="收起">有文字不等于有证据</button>
-  <div class="answer-box" id="demo-check" hidden><p class="body-copy">项目经验丰富没有指出对应 JD 条目及原文位置。按 R-REQ01 应能回查依据；即便格式和引用通过，HR 是否减少翻找仍需任务观察。</p></div>
-</div>
-    </section>
 
-    <section class="slide compact" tabindex="-1" aria-labelledby="slide-title-4"
-      data-time="13:00–20:00" data-notes="13–20：1 分钟解释 A08 三行作答；3 分钟独立写；2 分钟互查材料是否能回答对应问题；1 分钟修订，标出尚未取得的证据。" hidden>
-      <p class="eyebrow">独立作答 · A08</p>
-      <h2 id="slide-title-4">为同一需求写三行检查计划</h2>
-<ol class="list body-copy"><li>给表达检查写一问、一位参与角色和一份可核查材料。</li><li>设计一个 HR 实际复核任务，说明未上线时可用的样件。</li><li>写一个实现验收问题，再补理由有字却找不到原文的反例。</li></ol><p class="estimate small"><span class="phase">1 分钟</span> 交代　<span class="phase">3 分钟</span> 独立写　<span class="phase">2 分钟</span> 互查　<span class="phase">1 分钟</span> 修订</p>
-    </section>
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-用同一条需求做三次检查">用同一条需求做三次检查</h2><details class="teaching-note"><summary><p>（03–06 分钟给一份写有「按月取最新数据」的条目。请两人各推一次十月的含义。）</p></summary></details><p>第一项是表达检查。问「谁读这条会得出不同结果」。如果一个人理解为快照时的已关闭状态，另一人把历史关闭事件也算进去，就要补状态条件、月份口径和时点。业务分析师可以组织，开发与测试用盲读结果指出歧义。证据是原条目、规则和两种推导。</p><details class="teaching-note"><summary><p>（06–10 分钟展示一份快照样件和财务历史复核的课堂情境。请财务角色说明是否能够完成任务。）</p></summary></details><p>第二项是需要确认。拿一份材料和实际任务一起走，问「靠它能不能完成核对准备」。如果财务目前只能拿着当前快照，却必须复现历史结算，需要重新讨论范围。需要和业务经办、业务负责人找任务或材料依据。原型可以帮助走读，但爽快点头不等于风险已经接受。</p><details class="teaching-note"><summary><p>（10–13 分钟给五行工单记录和已限定 A 园区的假设请求。请测试角色说会核对什么。）</p></summary></details><p>第三项是实现验收。按约定输入去看结果。选 A 园区十月，预期工单甲、工单乙、工单戊，另外两条排除。实际样件还要看零记录、权限变化、失败重试。拿实现的输出和记录对照明确的期望。如果实现满足要求，可以记录相应行为通过。业务工作实际省下多少时间，仍要看试点观察。</p><p>同一次会议能涉及这三类问题。纪要里分别记录问题、出处和谁能回答，避免一个「通过」替代了三个不同结论。</p><details class="teaching-note"><summary><p>（投屏一条薄弱证据「经办觉得表格挺好」。给 30 秒让学员写一项更完整的任务说法。）</p></summary></details><p>例如「请按现有办法，用这份文件完成一次样例核对。遇到缺号时请说下一步找谁。」如果经办能完成，记录样例任务的条件和成功标准。如果她卡在月份含义，记下来回到规格和业务口径。还可以请另一位处理同类任务的经办做一次，了解适用范围。不必给「满意」一个总分，先写哪一段工作是否得到支持。</p><details class="teaching-note"><summary><p>（再问一个反向例子。）</p></summary></details><p>如果业务已确认需要当前快照，测试发现导出混进跨期重开的工单，应查交付实现。在重开事实和规则都明确的情况下，不需要重新投票决定这份文件是否有价值。不同检查发现的问题，应该交给能重新核实的人。</p><p><a id="13002000-写三行有答案来源的计划"></a></p></section>
 
-    <section class="slide compact" tabindex="-1" aria-labelledby="slide-title-5"
-      data-time="20:00–24:00" data-notes="20–24：挑一份把三类检查都写成测试通过的答案，请同伴逐行改写。要求每条结论说清对象、证据和仍未知的部分，不增加自动录用或淘汰规则。" hidden>
-      <p class="eyebrow">讲评 · A08</p>
-      <h2 id="slide-title-5">让通过结论带上证据范围</h2>
-<p class="lead">先请一位学员读出自己的写法，再打开参考。</p><div class="feedback">
-  <button type="button" class="answer-button" aria-controls="sample-answer" aria-expanded="false"
-    data-closed="展开讲评参考" data-open="收起">展开讲评参考</button>
-  <div class="answer-box" id="sample-answer" hidden><ol class="list body-copy"><li>条文可测不保证解决 HR 的问题，需要走一次复核任务。</li><li>样件走读支持需求讨论，实际实现是否符合仍要执行验收。</li><li>输出通过也不证明招聘效果或人工耗时已经改善。</li></ol></div>
-</div>
-    </section>
 
-    <section class="slide dark compact" tabindex="-1" aria-labelledby="slide-title-6"
-      data-time="24:00–25:00" data-notes="24–25：收 A08 检查计划，记录需补充的材料和责任角色，保留同一需求版本。" hidden>
-      <p class="eyebrow">离场检查</p>
-      <h2 id="slide-title-6">提交三类检查各一项，并写出目前还不能宣布通过的那一项。</h2>
-<p class="lead"><strong>下一步</strong>　下一课把输出和权限预期写成另一位测试者能复现的实例。</p>
-    </section>
-  </div>
-  <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
-  <footer class="toolbar">
-    <span class="hint">方向键翻页 · N 切换讲者备注</span>
-    <div class="navigation">
-      <button type="button" class="nav-button" id="previous" aria-label="上一页" disabled>←</button>
-      <span class="slide-count" id="page-count" role="status" aria-live="polite">1 / 6</span>
-      <button type="button" class="nav-button" id="next" aria-label="下一页">→</button>
-    </div>
-  </footer>
-  <aside id="speaker-notes" class="notes" aria-labelledby="notes-heading" hidden>
-    <h2 id="notes-heading">讲者备注</h2>
-    <p id="notes-time" class="note-timing small"></p>
-    <p id="notes-text" class="small"></p>
-  </aside>
-  <noscript><p class="startup">请启用浏览器的 JavaScript，以使用翻页和课堂互动。</p></noscript>
-</main>
-<script>
-  const slides = [...document.querySelectorAll(".slide")];
-  const previous = document.getElementById("previous");
-  const next = document.getElementById("next");
-  const pageCount = document.getElementById("page-count");
-  const progress = document.getElementById("progress-fill");
-  const notesToggle = document.getElementById("notes-toggle");
-  const notesPanel = document.getElementById("speaker-notes");
-  const notesTime = document.getElementById("notes-time");
-  const notesText = document.getElementById("notes-text");
-  const fullscreen = document.getElementById("fullscreen");
-  let currentSlide = 0;
 
-  function showSlide(target, moveFocus = false) {
-    const index = Math.max(0, Math.min(target, slides.length - 1));
-    if (moveFocus && index === currentSlide) return;
-    slides[currentSlide].hidden = true;
-    currentSlide = index;
-    const slide = slides[index];
-    slide.hidden = false;
-    previous.disabled = index === 0;
-    next.disabled = index === slides.length - 1;
-    pageCount.textContent = (index + 1) + " / " + slides.length;
-    progress.style.width = ((index + 1) / slides.length * 100) + "%";
-    notesTime.textContent = slide.dataset.time;
-    notesText.textContent = slide.dataset.notes;
-    notesPanel.scrollTop = 0;
-    if (moveFocus) {
-      slide.scrollTop = 0;
-      slide.focus({ preventScroll: true });
-      window.scrollTo(0, 0);
-    }
+
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做写三行有答案来源的计划">选做：写三行有答案来源的计划</h2><details class="teaching-note"><summary><p>（13–14 分钟说明，14–17 分钟填写，17–19 分钟互查，19–20 分钟修改。）</p></summary></details><p>用按申请时点生成工单快照每类写一问、一位责任角色和一份可核查材料。同行提问时只问这份材料能不能回答它。若要求「拿正式使用数据」，也写出在暂未上线时可用什么做需要走读。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-给一条通过记录加上边界">给一条通过记录加上边界</h2><details class="teaching-note"><summary><p>（展示 <a href="../../../../04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A08_%E8%AF%84%E5%AE%A1%E9%AA%8C%E6%94%B6%E5%8C%85_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.md">评审验收包参考样件</a> 第一课。选一份把业务效果填为「测试通过」的答案。）</p></summary></details><p>请把「测试通过，所以需求有效」改成「按给定输入，文件包含预期工单。财务是否减少核对准备工作，待试点观察」。越具体，越容易决定还要找谁做什么。若需求本身写得含糊，先补口径再试；若用途不符，先问该支持哪个任务。</p><details class="teaching-note"><summary><p>（最后一分钟提交三类检查各一项。下一节将实现验收写成可复现的实例。）</p></summary></details><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="../../../../03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">招聘助手模拟材料</a>，课后接力任务见<a href="../../../../03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.md">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>验收时发现每条理由都有文字，但都是「项目经验丰富」。写作格式过关了，招聘专员还是得回原简历找。</p>
+</blockquote><p><strong>选做练习</strong></p><p>对照简历辅助比对候选要求分别填「条文是否可测」和「是否支持实际复核」。写一个能检出短板的反例，例如理由有字却找不到原文。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="../../../../01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K08_%E9%9C%80%E6%B1%82%E7%A1%AE%E8%AE%A4%E4%B8%8E%E9%AA%8C%E6%94%B6.md">需求确认与验收 · 核心知识</a></p><p><a href="../../../../02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M08_%E9%9C%80%E6%B1%82%E7%A1%AE%E8%AE%A4%E4%B8%8E%E9%AA%8C%E6%94%B6.md">需求确认与验收 · 教学设计</a></p><p><a href="../../../../04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.md">评分量规与评分校准 · 练习与自查</a></p><p><a href="../../../../04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A08_%E8%AF%84%E5%AE%A1%E9%AA%8C%E6%94%B6%E5%8C%85_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.md">评审验收包 · 参考样件与讲评 · 练习与自查</a></p><p><a href="../../../../04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A08_%E8%AF%84%E5%AE%A1%E9%AA%8C%E6%94%B6%E5%8C%85_%E5%AD%A6%E5%91%98%E9%A1%B5.md">评审验收包 · 学员页 · 练习与自查</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M08/L08.01_%E6%A3%80%E6%9F%A5%E5%86%99%E5%BE%97%E5%AF%B9%E4%B9%9F%E6%A3%80%E6%9F%A5%E9%9C%80%E4%B8%8D%E9%9C%80%E8%A6%81.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
   }
-
-  function togglePanel(button) {
-    const panel = document.getElementById(button.getAttribute("aria-controls"));
-    panel.hidden = !panel.hidden;
-    button.setAttribute("aria-expanded", String(!panel.hidden));
-    if (button.dataset.closed) {
-      button.textContent = panel.hidden ? button.dataset.closed : button.dataset.open;
-    }
-    return panel.hidden;
-  }
-
-  previous.addEventListener("click", () => showSlide(currentSlide - 1, true));
-  next.addEventListener("click", () => showSlide(currentSlide + 1, true));
-  notesToggle.addEventListener("click", () => togglePanel(notesToggle));
-  document.querySelectorAll(".reveal, .answer-button").forEach(button => {
-    button.addEventListener("click", () => togglePanel(button));
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
   });
-
-  fullscreen.hidden = !document.fullscreenEnabled;
-  fullscreen.addEventListener("click", async () => {
-    try {
-      if (document.fullscreenElement) {
-        await document.exitFullscreen();
-      } else {
-        await document.documentElement.requestFullscreen();
-      }
-    } catch {
-      fullscreen.textContent = "全屏不可用";
-    }
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
   });
-  document.addEventListener("fullscreenchange", () => {
-    fullscreen.textContent = document.fullscreenElement ? "退出全屏" : "全屏";
-  });
-
-  const directions = { ArrowRight: 1, PageDown: 1, ArrowLeft: -1, PageUp: -1 };
-  document.addEventListener("keydown", event => {
-    if (event.altKey || event.metaKey || event.ctrlKey || event.isComposing) return;
-    if (event.key === "Escape" && !notesPanel.hidden) {
-      togglePanel(notesToggle);
-      if (notesPanel.contains(document.activeElement)) notesToggle.focus();
-      return;
-    }
-    if (event.target.closest("input, select, textarea, [contenteditable]")) return;
-    if (event.key.toLowerCase() === "n" && !event.repeat) {
-      togglePanel(notesToggle);
-      return;
-    }
-    if (Object.hasOwn(directions, event.key)) {
-      event.preventDefault();
-      showSlide(currentSlide + directions[event.key], true);
-    }
-  });
-
-  showSlide(0);
-</script>
-</body>
-</html>
+  show();
+})();
+</script></body></html>

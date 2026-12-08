@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {load} from 'cheerio';
+import {historyCourse} from './history.mjs';
 
 const website = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -103,14 +104,20 @@ const templates = (config.templates || []).map(template => {
   published.add(template.file);
   return {title, categories: template.categories, url: href(template.file), file: path.basename(template.file)};
 });
+const history = historyCourse({root, config, baseUrl});
+for (const file of history.documents.keys()) published.add(file);
 fs.rmSync(output, {recursive: true, force: true});
 const staticDir = path.join(output, 'static');
 fs.mkdirSync(staticDir, {recursive: true});
 const rewrittenReferences = [];
 for (const rel of [...published].sort()) {
-  const original = fs.readFileSync(source(rel));
   const dest = path.join(staticDir, rel);
   fs.mkdirSync(path.dirname(dest), {recursive: true});
+  if (history.documents.has(rel)) {
+    fs.writeFileSync(dest, history.render(rel));
+    continue;
+  }
+  const original = fs.readFileSync(source(rel));
   if (!rel.endsWith('.html')) {
     fs.writeFileSync(dest, original);
     continue;
@@ -126,7 +133,11 @@ for (const rel of [...published].sort()) {
       const parsed = new URL(ref, 'https://reading.invalid/' + rel);
       const target = decodeURIComponent(parsed.pathname).replace(/^\//, '');
       const suffix = parsed.search + parsed.hash;
-      if (published.has(target)) {
+      if (target === 'README.md') {
+        $(el).attr(attr, baseUrl + suffix);
+      } else if (history.sourceRoutes.has(target)) {
+        $(el).attr(attr, href(history.sourceRoutes.get(target)) + suffix);
+      } else if (published.has(target)) {
         const navigation = target === guide + '/index.html';
         const destinationTopic = navigation && topics.find(t => '#' + t.id === parsed.hash);
         $(el).attr(attr, destinationTopic ? destinationTopic.article : navigation ? baseUrl + suffix : href(target) + suffix);
@@ -141,7 +152,8 @@ for (const rel of [...published].sort()) {
   const topic = topics.find(t => rel === guide + '/topics/' + t.id + '/article.html');
   const nav = $('<nav class="reading-site-nav" aria-label="阅读站导航"></nav>');
   nav.append($('<a>阅读首页</a>').attr('href', baseUrl));
-  nav.append($('<a>全部文章</a>').attr('href', baseUrl + '#modules'));
+  nav.append($('<a>实战指南</a>').attr('href', baseUrl + '#modules'));
+  nav.append($('<a>系统课程</a>').attr('href', baseUrl + 'course/'));
   if (topic) {
     const category = categories.find(c => c.id === topic.primary);
     nav.append($('<a></a>').text(category.title).attr('href', baseUrl + 'categories/' + category.id + '/'));
@@ -175,22 +187,26 @@ const progress = taskIndex.split('\n').filter(line => /^\| T\d+ \|/.test(line)).
   return {id: cells[0], issue: Number(match[1]), url: match[2], title: match[3], status: cells[3]};
 });
 if (!progress.length) throw Error('Task status index is empty');
-const catalog = {baseUrl, repoUrl, categories, topics, templates, progress};
+const catalog = {baseUrl, repoUrl, categories, topics, templates, progress, history: history.catalog};
 catalog.routes = [
   {route: '', kind: 'home'},
   {route: 'categories/', kind: 'categories'},
   {route: 'topics/', kind: 'topics'},
   {route: 'resources/', kind: 'resources'},
   {route: 'overview/', kind: 'overview'},
+  {route: 'course/', kind: 'course'},
+  {route: 'course/materials/', kind: 'course-materials'},
+  {route: 'course/revisions/', kind: 'course-revisions'},
   ...categories.filter(c => catalog.topics.some(t => t.primary === c.id || t.relatedCategories.includes(c.id)))
     .map(c => ({route: 'categories/' + c.id + '/', kind: 'category', id: c.id})),
   ...catalog.topics.map(t => ({route: 'topics/' + t.id + '/', kind: 'topic', id: t.id})),
 ];
 const manifest = [...published].sort().map(file => ({
   file,
-  sourceSha256: crypto.createHash('sha256').update(fs.readFileSync(source(file))).digest('hex'),
+  source: history.sourceFor ? history.sourceFor(file) : file,
+  sourceSha256: crypto.createHash('sha256').update(fs.readFileSync(source(history.sourceFor ? history.sourceFor(file) : file))).digest('hex'),
 }));
 fs.writeFileSync(path.join(output, 'catalog.json'), JSON.stringify(catalog, null, 2) + '\n');
 fs.writeFileSync(path.join(output, 'publish-manifest.json'), JSON.stringify({files: manifest, rewrittenReferences}, null, 2) + '\n');
-fs.writeFileSync(path.join(staticDir, 'build-info.json'), JSON.stringify({sourceCommit, topicIds: catalog.topics.map(t => t.id)}) + '\n');
+fs.writeFileSync(path.join(staticDir, 'build-info.json'), JSON.stringify({sourceCommit, topicIds: catalog.topics.map(t => t.id),courseLessonIds: catalog.history.lessons.filter(l=>l.version==='baseline').map(l=>l.id)}) + '\n');
 console.log(JSON.stringify({topics: catalog.topics.map(t => t.id), categories: categories.length, publishedFiles: published.size}));

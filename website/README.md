@@ -2,6 +2,8 @@
 
 正文继续维护原图文母稿和图示；本站负责按十领域直接列出的文章目录、工作阶段提示、统一阅读导航、资料索引与辅助概览。旧专题介绍地址直接转到全文。独立 HTML、图片和模板按清单发布，旧阅读地址保留。
 
+系统课程另列根版三十课，候选讲稿作为独立修订参考。知识、教学设计、案例和练习按明确登记转换为可读资料页；每课的必要材料直接展开，讲师组织提示可按需打开。
+
 ## 本地构建
 
 使用 Node.js 24、Python 3.12：
@@ -9,13 +11,24 @@
 ~~~sh
 npm ci --prefix website
 npm install --prefix 12_图文实战指南 --ignore-scripts --no-package-lock
-python3 -m pip install PyYAML==6.0.3
+python3 -m pip install -r 12_图文实战指南/requirements.txt
+node website/scripts/build-history.mjs
 python3 12_图文实战指南/tools/build.py
 python3 12_图文实战指南/tools/verify.py
 npm run check --prefix website
 ~~~
 
 静态产物位于本站的 build 目录，站点前缀是现有项目地址中的 /requirement_better/。本地预览需保留该前缀；云端按项目既有内部预览约定启动，测试用页面不进入发布清单。
+
+需要实际浏览器验收时，先安装 Playwright 对应的 Chromium，再运行图文与历史课程各自的浏览器检查，最后验证当前记录：
+
+~~~sh
+python3 -m playwright install chromium
+python3 12_图文实战指南/tools/check_browser.py
+python3 website/scripts/check-history-browser.py
+python3 12_图文实战指南/tools/verify.py --full-scope
+python3 website/scripts/verify_history.py --browser
+~~~
 
 ## 内容怎样维护
 
@@ -27,6 +40,9 @@ npm run check --prefix website
 - 工作模板登记实际文件和适用领域，标题从已有文件读取；案例链接回正文，摘要图与完整图组分开显示。
 - 课程概览的建设状态从公开内容可读性优化的任务索引派生，是带来源链接的构建快照；最新状态和证据仍在 GitHub Issues。
 - 修改页面或资料后执行完整检查。无效归属、缺失目标、坏锚点和未选定文件会使检查失败。
+- 历史课程在 catalog 的 history 字段明确登记源 Markdown 与旧 HTML 地址，主版本与候选版各三十课。新增资料须列入登记，不通过复制整个历史目录发布。
+- `history.mjs` 负责两套讲稿的公共阅读、必要材料摘录和配套关联；构建命令同时更新旧投屏和原课程地图。默认显示全文，分段投屏只按原授课时段切换；旧投屏由对应版本的当前讲稿生成。
+- `verify_history.py` 核对旧标题锚点、十三份关键材料的数字、120/184 个连续授课时段、源与生成器指纹，以及按档案保留的文件。数值检查不代替规则含义的编辑复核。
 
 ## 发布与恢复
 
@@ -41,3 +57,5 @@ Actions 使用其内置令牌的 contents / pages 写权限，不需要新增个
 ## 验证范围
 
 自动检查覆盖最终静态产物、旧地址、资料、锚点、选定发布范围及实际公开版本。云端浏览器另记录 390/1280 CSS px 视口、菜单、键盘、目录、自查和图示；这些检查不等于真实手机硬件或学习效果验证。
+
+历史课程浏览器检查在隔离 Chromium 中实际打开两个版本的六十课，检查两种宽度、目录、讲师提示、全部授课分段与返回全文；同时验证旧地址、配套图示及评分资料。截图和当前源指纹分别保存，不用静态排版代替浏览器截图。

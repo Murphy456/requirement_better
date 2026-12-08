@@ -21,6 +21,27 @@ function ArticleGroups({catalog, categories = catalog.categories}) {
   })}</div>;
 }
 
+function CourseGroups({catalog, version}) {
+  const lessons = catalog.history.lessons.filter(l => l.version === version);
+  return <div className="course-groups">{catalog.categories.map(category => {
+    const group = lessons.filter(l => l.module === category.id);
+    if (!group.length) return null;
+    return <section className="reading-section course-group" key={category.id}>
+      <h2>{category.title}</h2><div className="topic-grid">{group.map(lesson => <a className="reading-card course-card" href={lesson.url} key={lesson.id}>
+        <span className="stage-label">{lesson.stage}</span><h3>{lesson.title}</h3><span className="card-end">阅读完整讲解 →</span>
+      </a>)}</div>
+    </section>;
+  })}</div>;
+}
+
+function CourseResources({catalog, version}) {
+  const entries = catalog.history.resources.filter(e => e.version === version);
+  const groups = [...new Set(entries.map(e => e.role))];
+  return <div className="course-resources">{groups.map(role => <section className="reading-section" key={role}>
+    <h2>{role}</h2><ul className="resource-list">{entries.filter(e => e.role === role).map(e => <li key={e.source}><a href={e.url}>{e.title}</a></li>)}</ul>
+  </section>)}</div>;
+}
+
 export default function ReadingPage({catalog, selection}) {
   const {baseUrl, categories, topics} = catalog;
   const category = categories.find(c => c.id === selection.id);
@@ -40,15 +61,30 @@ export default function ReadingPage({catalog, selection}) {
     content = <><header className="reading-intro"><span className="eyebrow">需求工程实战指南</span>
       <h1>把需求工作，<em>做得有依据。</em></h1><p>{description}</p>
       <p className="muted">按领域查找，点击标题即可阅读。阶段标签提示何时可能用到，不要求按顺序学完。</p>
+      <p className="course-entry"><a href={baseUrl + 'course/'}>系统课程 · 三十课完整讲解 →</a><span>按需查用每课，练习选做。</span></p>
     </header><ArticleGroups catalog={catalog}/></>;
+  } else if (selection.kind === 'course') {
+    title = '系统课程：从问题到交付';
+    content = <><header className="page-heading"><h1>{title}</h1><p>三十课按十个需求领域组织。标题直接进入全文，每课就地提供案例材料；阶段标签提示何时可能用到。</p>
+      <p><a href={baseUrl + 'course/materials/'}>课程资料与选做练习</a> · <a href={baseUrl + 'course/revisions/'}>讲稿修订参考</a></p>
+      <p className="muted">授课预算和分组安排用于备课，自学不设阅读限时。真实试讲与学习效果仍待验证。</p>
+    </header><CourseGroups catalog={catalog} version="baseline"/></>;
+  } else if (selection.kind === 'course-materials') {
+    title = '系统课程资料';
+    content = <><header className="page-heading"><h1>{title}</h1><p>核心知识、案例、练习与教学设计各有用途。也可从每课正文直接取得对应资料。</p><a href={baseUrl + 'course/'}>返回三十课目录</a></header><CourseResources catalog={catalog} version="baseline"/></>;
+  } else if (selection.kind === 'course-revisions') {
+    title = '讲稿修订参考';
+    content = <><header className="page-heading"><h1>{title}</h1><p>这里保留候选版讲稿及配套资料，主要使用招聘初筛情境。它与完整讲解分别维护；相同课题不表示两套业务规则可以互换。</p>
+      <p><a href={baseUrl + 'course/'}>查看主课程目录</a></p></header><CourseGroups catalog={catalog} version="candidate"/><h2 className="reading-section">候选版配套资料</h2><CourseResources catalog={catalog} version="candidate"/></>;
   } else if (selection.kind === 'categories' || selection.kind === 'topics') {
-    title = selection.kind === 'categories' ? '需求工程领域分类' : '全部文章';
+    title = selection.kind === 'categories' ? '需求工程领域分类' : '实战指南';
     content = <><header className="page-heading"><h1>{title}</h1><p>按工作问题选择文章。每篇可独立阅读，练习选做。</p></header><ArticleGroups catalog={catalog}/></>;
   } else if (selection.kind === 'category') {
     title = category.title;
     const related = topics.filter(t => t.relatedCategories.includes(category.id));
     content = <><header className="page-heading"><a href={baseUrl + '#modules'}>全部领域</a><h1>{title}</h1><p>{category.description}</p></header>
       <ArticleGroups catalog={catalog} categories={[category]}/>
+      <section className="reading-section"><h2>系统课程</h2><ul className="resource-list">{catalog.history.lessons.filter(l => l.version === 'baseline' && l.module === category.id).map(l => <li key={l.id}><a href={l.url}>{l.title}</a> <span className="stage-label">{l.stage}</span></li>)}</ul></section>
       {related.length > 0 && <section className="reading-section"><h2>关联阅读</h2><div className="topic-grid">{related.map(t => <TopicCard key={t.id} topic={t} catalog={catalog}/>)}</div></section>}
     </>;
   } else if (selection.kind === 'resources') {
@@ -77,8 +113,9 @@ export default function ReadingPage({catalog, selection}) {
         <div className="table-scroll" role="region" aria-label="建设任务，可横向阅读" tabIndex="0"><table><thead><tr><th>任务</th><th>当前记录</th></tr></thead><tbody>{catalog.progress.map(task => <tr key={task.id}><td><a href={task.url}>{task.title}</a></td><td>{task.status}</td></tr>)}</tbody></table></div>
       </section>
       <section className="reading-section"><h2>真实读者效果</h2><p>待验证。网页可用、实际学习收获和工作改善需要分别取得证据。</p></section>
-      <section className="reading-section"><h2>历史材料与后续工作</h2><p>原三十课与完整讲稿保留参考，后续内容优化单独跟踪。</p>
-        <p><a href={catalog.repoUrl + '/issues/24'}>历史内容优化待办</a></p><p><a href={baseUrl + 'course-map.html'}>原课程概览地图</a></p><p><a href={catalog.repoUrl + '/issues/15'}>首版阅读站规格与记录</a></p>
+      <section className="reading-section"><h2>系统课程与历史版本</h2><p>三十课完整讲解已接入独立目录；教学设计、练习和候选讲稿按用途分别查阅。</p>
+        <p><a href={baseUrl + 'course/'}>系统课程</a> · <a href={baseUrl + 'course/revisions/'}>讲稿修订参考</a></p>
+        <p><a href={catalog.repoUrl + '/issues/24'}>历史课程改写与发布记录</a></p><p><a href={baseUrl + 'course-map.html'}>原课程概览地图</a></p><p><a href={catalog.repoUrl + '/issues/15'}>首版阅读站规格与记录</a></p>
       </section>
     </>;
   }

@@ -7,10 +7,21 @@ on:
       - 'website/**'
       - '12_图文实战指南/**'
       - '05_工作模板/**'
+      - '00_课程设计/**'
+      - '01_知识体系/**'
+      - '02_课程模块/**'
+      - '03_贯穿案例/**'
+      - '04_练习与评价/**'
+      - '06_AI辅助/**'
+      - '07_参考资料/**'
+      - '09_样课/**'
+      - '10_完整讲稿/**'
+      - '11_文稿优化候选版_v1.1/**'
       - 'course-map.html'
       - 'README.md'
       - '08_项目维护/课程改版/静态阅读站/**'
       - '08_项目维护/课程改版/公开内容可读性优化/**'
+      - '08_项目维护/课程改版/历史课程可读性优化/**'
       - '.github/workflows/reading-site.yml'
   pull_request:
   workflow_dispatch:
@@ -44,6 +55,7 @@ jobs:
           sudo apt-get install -y fonts-noto-cjk
       - name: Regenerate existing reading content
         run: |
+          node website/scripts/build-history.mjs
           python3 12_图文实战指南/tools/build.py
           for topic in G01 G02 G03 G04 G05 G06 G07 G08 G09 G10 G11 G12; do
             python3 12_图文实战指南/tools/export_images.py --topic "$topic"
@@ -55,7 +67,9 @@ jobs:
       - name: Exercise final files in isolated Chromium and verify current evidence
         run: |
           python3 12_图文实战指南/tools/check_browser.py
+          python3 website/scripts/check-history-browser.py
           python3 12_图文实战指南/tools/verify.py --full-scope
+          python3 website/scripts/verify_history.py --browser
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -69,6 +83,7 @@ jobs:
             12_图文实战指南/tools/preview-versions.json
             12_图文实战指南/checks/chromium-*.jpg
             08_项目维护/课程改版/公开内容可读性优化/实施记录/浏览器验收/
+            08_项目维护/课程改版/历史课程可读性优化/浏览器验收/
           retention-days: 14
       - name: Package exactly the checked site and validation metadata
         run: |
@@ -82,6 +97,34 @@ jobs:
           path: .release/
           include-hidden-files: true
           retention-days: 14
+
+  record-history-evidence:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/codex/history-readability-20261208'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: codex/history-readability-20261208
+      - uses: actions/download-artifact@v4
+        with:
+          name: reading-browser-evidence
+          path: checked
+      - name: Archive actual history browser records on the unchanged implementation branch
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          cp -R checked/08_项目维护/课程改版/历史课程可读性优化/浏览器验收 08_项目维护/课程改版/历史课程可读性优化/
+          cp checked/12_图文实战指南/integration-check.json 12_图文实战指南/
+          cp checked/12_图文实战指南/checks/chromium-*.jpg 12_图文实战指南/checks/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 08_项目维护/课程改版/历史课程可读性优化/浏览器验收 12_图文实战指南/integration-check.json 12_图文实战指南/checks/chromium-*.jpg
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive history Chromium evidence for $GITHUB_SHA"
+            git push origin HEAD:codex/history-readability-20261208
+          fi
 
   publish:
     needs: build

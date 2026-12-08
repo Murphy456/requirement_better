@@ -1,0 +1,4113 @@
+{
+  "baseline": "813d48fe3e44623bbdf532af0ddd8ebd7c5525be",
+  "files": [
+    {
+      "path": "00_课程设计/01_课程总设计.md",
+      "version": "baseline",
+      "bytes": 6571,
+      "sha256": "fc97c7df5b07b94fa490960de5faade7c01748caacba60d7c9cf26ceb58c1f63",
+      "action": "pending-review",
+      "heading_anchors": [
+        "需求分析与需求开发面向产品与业务人员的工程实践",
+        "1-课程要解决的工作问题",
+        "2-设计选择及其理由",
+        "3-三个设计要求如何落到成果",
+        "4-学完后必须能完成什么",
+        "5-课程结构工作量与依赖",
+        "6-内容边界",
+        "7-本次交付的完成定义",
+        "8-维护责任与未决事项"
+      ]
+    },
+    {
+      "path": "00_课程设计/02_能力与评价矩阵.md",
+      "version": "baseline",
+      "bytes": 3134,
+      "sha256": "b8b8e5bc86b7b135bf9df4f7e456c306b7e5a5e8fadcc6c2af79effb626ef5f3",
+      "action": "pending-review",
+      "heading_anchors": [
+        "能力与评价矩阵",
+        "对齐规则",
+        "评价证据如何使用"
+      ]
+    },
+    {
+      "path": "00_课程设计/03_课程地图.md",
+      "version": "baseline",
+      "bytes": 4022,
+      "sha256": "e7669bcf43722dbe4c45900726eec131d5f4a56897d5ea10f9497a3d641b3963",
+      "action": "pending-review",
+      "heading_anchors": [
+        "课程地图与导航",
+        "读法",
+        "与初版的变化"
+      ]
+    },
+    {
+      "path": "00_课程设计/04_教学与试点方案.md",
+      "version": "baseline",
+      "bytes": 4634,
+      "sha256": "3393a1401d1da48c6015749a123ccd07c4003104d1a2860d7c236e19d638322e",
+      "action": "pending-review",
+      "heading_anchors": [
+        "教学组织与试点方案",
+        "8周建议安排",
+        "工作坊怎样开展",
+        "如何试点而不是宣称有效",
+        "反馈怎样进入下一版"
+      ],
+      "numeric_facts": [
+        "1",
+        "1",
+        "1",
+        "1.25",
+        "1.25",
+        "1.25",
+        "1.25",
+        "1.25",
+        "1.25",
+        "1.5",
+        "1.5",
+        "1.5",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "12.5",
+        "15",
+        "15",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2.5",
+        "2.5",
+        "2.5",
+        "20",
+        "20",
+        "20",
+        "3",
+        "30",
+        "30",
+        "33.5",
+        "4",
+        "4",
+        "5",
+        "5",
+        "6",
+        "6",
+        "6",
+        "6",
+        "60",
+        "7",
+        "8",
+        "8",
+        "8",
+        "90",
+        "90",
+        "90",
+        "90",
+        "90",
+        "90",
+        "90",
+        "90"
+      ]
+    },
+    {
+      "path": "01_知识体系/K01_需求本质与层次.md",
+      "version": "baseline",
+      "bytes": 2342,
+      "sha256": "0ca8c636fea79e855508bab4c1aa4a70193e70f7ee4ddadd7190e1872aeae727",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k01-需求本质与层次",
+        "为什么功能清单不够",
+        "一个可操作的拆解办法",
+        "如何判断分析进了一步",
+        "误用与练习",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "01_知识体系/K02_目标范围与干系人.md",
+      "version": "baseline",
+      "bytes": 2430,
+      "sha256": "26454592a105bd9a3a0745a12ff229ba4190c28cdb866d2dfb6072197a6d6795",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k02-目标范围与干系人",
+        "先定义变化再分配功能",
+        "范围有三种边界",
+        "干系人不是通讯录",
+        "成功标准需要测量责任",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "01_知识体系/K03_获取证据与不确定性.md",
+      "version": "baseline",
+      "bytes": 2468,
+      "sha256": "914b2a43d7cab92c7204b40f03eba8c4e9d646626f6a2447bc5e711e5b911519",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k03-获取证据与不确定性",
+        "先问发生过什么",
+        "证据台账至少保留什么",
+        "样本与反证",
+        "验证计划以决策为终点",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "01_知识体系/K04_业务建模与规则.md",
+      "version": "baseline",
+      "bytes": 2381,
+      "sha256": "a41708662057d9b4cbbd9a589de04605463b2394feb9a64caa98c76a422f733b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k04-业务建模与规则",
+        "模型各自回答不同问题",
+        "从一个实例开始",
+        "规则应可以检验",
+        "模型质量的实际标准",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "01_知识体系/K05_方案比较与优先级.md",
+      "version": "baseline",
+      "bytes": 2355,
+      "sha256": "a6261c0605ca08ec542284652971b6ded1e21cc9f457a56cb9cb39cccafe4a28",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k05-方案比较与优先级",
+        "先确保比较的是同一个问题",
+        "分开处理必要条件与偏好",
+        "如何切首版",
+        "练习",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "01_知识体系/K06_功能需求表达.md",
+      "version": "baseline",
+      "bytes": 2354,
+      "sha256": "766a69531b7da03ec46db1062e68b7ec3743b9a6f964776f5777eaf1e9fef07d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k06-功能需求表达",
+        "表达的目的是形成共同约定",
+        "粒度怎样判断",
+        "正常路径之外",
+        "一次有效的互审",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "01_知识体系/K07_质量数据与过渡.md",
+      "version": "baseline",
+      "bytes": 2463,
+      "sha256": "47c3636fc1604d0ba2bb3667ec39dbea9bc07a61a7f8db3b4f8fc337adabf65b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k07-质量数据与过渡",
+        "功能存在不代表功能可用",
+        "数据是业务约定的一部分",
+        "权限和外部依赖",
+        "过渡要求",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "01_知识体系/K08_需求确认与验收.md",
+      "version": "baseline",
+      "bytes": 2340,
+      "sha256": "408ec908321b1442ce7aec00c53f115b9acf7fa0c7c673020d10101bd73ef994",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k08-需求确认与验收",
+        "三个容易混在一起的问题",
+        "用实例暴露理解差异",
+        "场景也有边界",
+        "评审需要留下决定",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "01_知识体系/K09_追踪基线与变更.md",
+      "version": "baseline",
+      "bytes": 2218,
+      "sha256": "36f0f236c18b54fe6e609aafdd9cc05aee2edf1bc9fd9f5311990e1dfe0eab0e",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k09-追踪基线与变更",
+        "追踪是为了回答变化的问题",
+        "状态与版本不要混用",
+        "分析一次变更",
+        "管理强度随风险调整",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "01_知识体系/K10_效果评价与迁移.md",
+      "version": "baseline",
+      "bytes": 2375,
+      "sha256": "da8c6e7a9f8a19b9324225e7563a02841fe32f6b0977e143036fe413e0a276c0",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k10-效果评价与迁移",
+        "把交付和效果分开记录",
+        "小试点适合发现什么",
+        "何时继续调整或停止",
+        "迁移能力如何证明",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "02_课程模块/M01_需求本质与层次.md",
+      "version": "baseline",
+      "bytes": 6469,
+      "sha256": "4bac2c11bd2e29aa89295c9d54f1799fee14f282c624431acbb20b18cacf1739",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m01-需求本质与层次",
+        "l0101-一句诉求里有几层意思",
+        "l0102-从业务目标走到系统要求",
+        "l0103-需求分析中的事实与判断",
+        "模块成果及反馈"
+      ]
+    },
+    {
+      "path": "02_课程模块/M02_目标范围与干系人.md",
+      "version": "baseline",
+      "bytes": 3963,
+      "sha256": "8d687fec8e66a4b8b5108823cf753e5db47b1f68522a18feeea689724c5d9a72",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m02-目标范围与干系人",
+        "l0201-把问题写到可以开始调查",
+        "l0202-找到真正需要参与决策的人",
+        "l0203-界定范围和成功标准"
+      ]
+    },
+    {
+      "path": "02_课程模块/M03_获取证据与不确定性.md",
+      "version": "baseline",
+      "bytes": 4082,
+      "sha256": "492a7d8fb033c90bf3daf6a5592f65687eefb34413c65dcf700396db21717409",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m03-获取证据与不确定性",
+        "l0301-访谈怎样问到具体经历",
+        "l0302-观察记录和数据怎样互相校验",
+        "l0303-如何处理暂时不知道的事情",
+        "阶段提交与反馈"
+      ]
+    },
+    {
+      "path": "02_课程模块/M04_业务建模与规则.md",
+      "version": "baseline",
+      "bytes": 3480,
+      "sha256": "3af40be6316991164eec1d5e127720b7e9a6fd79025950ec56e803b66a3d1746",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m04-业务建模与规则",
+        "l0401-用流程看见交接与返工",
+        "l0402-状态数据与规则怎样互相约束",
+        "l0403-模型如何帮助发现遗漏",
+        "阶段提交与反馈"
+      ]
+    },
+    {
+      "path": "02_课程模块/M05_方案比较与优先级.md",
+      "version": "baseline",
+      "bytes": 3453,
+      "sha256": "52532dd96cdc29ede28c7cd7d4df1684caef7fa7c0f1ad5c72fbb2205dd11008",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m05-方案比较与优先级",
+        "l0501-同一目标可以怎样实现",
+        "l0502-优先级怎样从意见变成决策",
+        "l0503-把范围切成能验证的首版",
+        "阶段提交与反馈"
+      ]
+    },
+    {
+      "path": "02_课程模块/M06_功能需求表达.md",
+      "version": "baseline",
+      "bytes": 3067,
+      "sha256": "eabe20aed27f7e787164e3ab2bb0267fa7b7d4839f1e08331728d4c6a39bec75",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m06-功能需求表达",
+        "l0601-选择合适的表达粒度",
+        "l0602-把正常路径和异常写清楚",
+        "l0603-让需求能被共同评审",
+        "阶段提交与反馈"
+      ]
+    },
+    {
+      "path": "02_课程模块/M07_质量数据与过渡.md",
+      "version": "baseline",
+      "bytes": 3099,
+      "sha256": "0b2cbbd1ec72271e303f919e2c56af2d1dcf43904ec47638568df80f1236b968",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m07-质量数据与过渡",
+        "l0701-把快稳好用变成条件",
+        "l0702-数据权限和接口也是业务需求",
+        "l0703-上线前有哪些临时但必要的要求",
+        "阶段提交与反馈"
+      ]
+    },
+    {
+      "path": "02_课程模块/M08_需求确认与验收.md",
+      "version": "baseline",
+      "bytes": 3210,
+      "sha256": "7846bd8bf4f4a1830762f65a174116404ac116f5830b401ce223e431ea978910",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m08-需求确认与验收",
+        "l0801-检查写得对也检查需不需要",
+        "l0802-用实例写出可观察的验收条件",
+        "l0803-组织一次有结论的联合评审",
+        "阶段提交与反馈"
+      ]
+    },
+    {
+      "path": "02_课程模块/M09_追踪基线与变更.md",
+      "version": "baseline",
+      "bytes": 2911,
+      "sha256": "30177aab23342d91a9855feaa3991753dbd5f57827a619a11a24c015262ae6fa",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m09-追踪基线与变更",
+        "l0901-让需求的来龙去脉可查",
+        "l0902-变更影响如何分析",
+        "l0903-基线和版本怎样支持协作",
+        "阶段提交与反馈"
+      ]
+    },
+    {
+      "path": "02_课程模块/M10_效果评价与迁移.md",
+      "version": "baseline",
+      "bytes": 3229,
+      "sha256": "29ae28a79787393ad618567a6042cc944cfc0e57539f4435c57a9637679afe4f",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m10-效果评价与迁移",
+        "l1001-做完以后怎样知道有用",
+        "l1002-把方法迁移到陌生业务",
+        "l1003-交付一个经得起追问的需求包",
+        "阶段提交与反馈"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/00_案例说明.md",
+      "version": "baseline",
+      "bytes": 2822,
+      "sha256": "c973b461a8d37403efa6e7bf59c0625f48fc8641864bc3bf88efc54f51b96805",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-01-星桥设备服务的工单对账准备",
+        "角色",
+        "分批释放材料",
+        "编号与阅读顺序"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/01_原始材料.md",
+      "version": "baseline",
+      "bytes": 3221,
+      "sha256": "cefb1bfa3e41b6875b63e7cba770f4702dfc0e7fa971e920aa1d5b70f2e2b1ba",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-01-原始材料",
+        "e01-财务经办的开场说法",
+        "e02-一次核对准备的观察记录",
+        "e03-园区授权规则材料",
+        "e04-维修班组的说明",
+        "e05-小批量记录检查",
+        "e06-后续补充的事件",
+        "h01h03-待验证假设"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/02_分析与建模参考.md",
+      "version": "baseline",
+      "bytes": 3961,
+      "sha256": "651d3aa267dcb3f8a070245c31d6e9c30768bbe5a161e939c84b83f82b60330d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-01-参考分析与业务模型",
+        "问题与目标",
+        "方案比较与教学决策",
+        "模拟协商后的规则",
+        "工单状态",
+        "数据与历史的解释",
+        "最小追踪链"
+      ],
+      "numeric_facts": [
+        "00",
+        "00",
+        "00",
+        "00",
+        "1",
+        "1",
+        "10",
+        "10",
+        "11",
+        "2",
+        "3",
+        "31"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/03_需求规格与验收参考.md",
+      "version": "baseline",
+      "bytes": 5690,
+      "sha256": "e911b4c11e3fe5f7c7385c73a96940b17fc4cc9e48cad98c0c29c8a98b7ad7ec",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-01-需求规格与验收参考",
+        "需求条目",
+        "字段字典",
+        "验收场景",
+        "候选质量与运行要求",
+        "上线依赖"
+      ],
+      "numeric_facts": [
+        "0",
+        "0",
+        "0",
+        "0.1",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "08",
+        "08",
+        "1",
+        "1",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10,000",
+        "100",
+        "11",
+        "11",
+        "3",
+        "30",
+        "95%"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/04_变更与效果验证.md",
+      "version": "baseline",
+      "bytes": 3126,
+      "sha256": "87cc09384007fbbda7bb05c077495d259608d179f038d41dce42096a6ee1640f",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-01-变更与效果验证",
+        "cr-01-变更注入",
+        "goal-01效果验证计划",
+        "结果如何改变下一步"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/05_迁移案例.md",
+      "version": "baseline",
+      "bytes": 2149,
+      "sha256": "7423f9086768b7ed43edc665c878019e33578bd3a8d2b26e718c6aa6253f416e",
+      "action": "pending-review",
+      "heading_anchors": [
+        "迁移案例把方法带出工单系统",
+        "case-02-共享会议室预约",
+        "case-03-ai制度问答助手",
+        "case-04-个人资料整理工具"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/招聘助手/00_案例说明.md",
+      "version": "baseline",
+      "bytes": 2551,
+      "sha256": "5455af9ddfb80bb9e028a0b98a6743c33ca361cc944a564c171f63ec87d015e2",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-02-招聘助手",
+        "业务线索",
+        "试讲材料怎么用"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/招聘助手/01_模拟材料.md",
+      "version": "baseline",
+      "bytes": 4077,
+      "sha256": "9fb12f959c5e42cf6a0b7720e422479650a82f182565c5e08cdf62bfa3e43593",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手--模拟材料",
+        "r-e01-一位招聘-hr-的开场说法",
+        "r-e02-一次初筛观察",
+        "r-e03-教学授权与结果规则",
+        "r-e04-用人经理的口径",
+        "r-e05-一批记录中的方便样本",
+        "r-e06-jd-更新后的复核记录",
+        "r-req01-练习用功能候选",
+        "r-q01-练习用性能候选"
+      ],
+      "numeric_facts": [
+        "1",
+        "10",
+        "100",
+        "2",
+        "20",
+        "3",
+        "30",
+        "30",
+        "30",
+        "60",
+        "60",
+        "60",
+        "94",
+        "95%"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/招聘助手/02_试讲学员页.md",
+      "version": "baseline",
+      "bytes": 1755,
+      "sha256": "5ddd5fdecce0f58ae5a8f8c16c2c362a7df68053bd10a973e7dd02f589ec44c4",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手--三节试讲学员页",
+        "a01--从一句自动刷简历的诉求开始",
+        "a03--三份材料各支持哪一句话",
+        "a07--把打分要快写成可测的要求"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/招聘助手/03_讲评参考.md",
+      "version": "baseline",
+      "bytes": 2649,
+      "sha256": "9631bbee4199392ea82ad12a600f72b9b5422516c534c9075fa07232f90425a0",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手--三节试讲讲评参考",
+        "a01--目标角色需要能力与约束",
+        "a03--样本分母与来源依赖",
+        "a07--分母终点与业务收益"
+      ]
+    },
+    {
+      "path": "03_贯穿案例/招聘助手/04_全课程示例与接力任务.md",
+      "version": "baseline",
+      "bytes": 4512,
+      "sha256": "bb653e4824b95b5666a54d425a8d5461d9ffc75a1d2eeda2f0f4f5b5319e1dcc",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手--全课程示例与接力任务",
+        "走读用的实例",
+        "一条推荐结果如何被复核",
+        "一条要求和三项验证"
+      ]
+    },
+    {
+      "path": "04_练习与评价/01_阶段任务.md",
+      "version": "baseline",
+      "bytes": 4091,
+      "sha256": "c2a2a407b78946176ebbd0a3418f413251d9b538020164694aef45d28387582e",
+      "action": "pending-review",
+      "heading_anchors": [
+        "阶段任务与通过条件",
+        "阶段门",
+        "修订机制"
+      ]
+    },
+    {
+      "path": "04_练习与评价/02_评分量规.md",
+      "version": "baseline",
+      "bytes": 3837,
+      "sha256": "1108f7a05f35b7be8f73d01fc5bc907aa6012417f22518f862baaa700cdbb476",
+      "action": "pending-review",
+      "heading_anchors": [
+        "评分量规与评分校准",
+        "维度与分值",
+        "通过条件",
+        "如何给分",
+        "试点评价"
+      ],
+      "numeric_facts": [
+        "0",
+        "1",
+        "10",
+        "10",
+        "10",
+        "100",
+        "100",
+        "15",
+        "15",
+        "15",
+        "2",
+        "2",
+        "2",
+        "2",
+        "20",
+        "3",
+        "3",
+        "3",
+        "30%",
+        "40%",
+        "5",
+        "70%",
+        "75",
+        "75"
+      ]
+    },
+    {
+      "path": "04_练习与评价/03_诊断与结课任务.md",
+      "version": "baseline",
+      "bytes": 4546,
+      "sha256": "a1dd920a4b90be68bf4dbdd74f5205234b7d3fd5b2e9cb455a79746e18d45969",
+      "action": "pending-review",
+      "heading_anchors": [
+        "诊断综合与迁移任务",
+        "课前诊断20分钟不计总评",
+        "综合任务case-01需求包",
+        "公开迁移练习case-02会议室预约",
+        "结课计分迁移首次释放的等难变式90分钟",
+        "参考分析的使用"
+      ],
+      "numeric_facts": [
+        "00",
+        "00",
+        "00",
+        "00",
+        "08",
+        "09",
+        "18",
+        "2",
+        "20",
+        "20",
+        "25",
+        "30",
+        "30",
+        "30%",
+        "5",
+        "60",
+        "60",
+        "8",
+        "8",
+        "90",
+        "90",
+        "90"
+      ]
+    },
+    {
+      "path": "04_练习与评价/04_参考答案与讲师指南.md",
+      "version": "baseline",
+      "bytes": 2706,
+      "sha256": "b0b2c84f0ead26efeb9bdb0cc9d7cdc67cc22a772281f0a3e0521e57a4c52286",
+      "action": "pending-review",
+      "heading_anchors": [
+        "参考答案与讲师指南",
+        "诊断任务的合理回答",
+        "主案例的关键判分点",
+        "会议室题的分析边界",
+        "反馈语言",
+        "学术与职业边界"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A01_需求层次图_参考样件.md",
+      "version": "baseline",
+      "bytes": 4497,
+      "sha256": "b803dfcce81df0fd6474d0d77c4ba6011ab43db2c8878478f3ec53e103990f5c",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a01-需求层次图--参考样件与讲评",
+        "第一课--保留原话与修订",
+        "第二课--写出关联及其限度",
+        "第三课--写出一条能被推翻的决定",
+        "常见答案怎么反馈"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A01_需求层次图_学员页.md",
+      "version": "baseline",
+      "bytes": 3252,
+      "sha256": "ad54acd0cf6838766b0edf7e528ffdabb2518a7bfeeddb1988a9d7f5d36fcda5",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a01-需求层次图--学员页",
+        "材料卡-e01--财务经办的开场说法",
+        "材料卡-e03--园区授权规则",
+        "第一课--写出初判并修订",
+        "第二课--把条目连起来",
+        "第三课--比较方案并说明何时改判",
+        "提交前自查"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A02_问题简报_参考样件.md",
+      "version": "baseline",
+      "bytes": 4058,
+      "sha256": "ebc71a6eadced6a586b54122ce0405430e9f75dac6816d71cd2733809c1680c0",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a02-问题简报--参考样件与讲评",
+        "第一课--问题说明",
+        "第二课--参与者与决策",
+        "第三课--范围与成功标准"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A02_问题简报_学员页.md",
+      "version": "baseline",
+      "bytes": 2609,
+      "sha256": "2aefbd61fda7fb39f9d5ca502083d74f6ab791f46d244f31a88126650c4a53af",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a02-问题简报--学员页",
+        "第一课--写一段能调查的问题",
+        "第二课--找到要参加决定的人",
+        "第三课--划边界并定义观察办法",
+        "m03-后修订"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A03_证据台账_参考样件.md",
+      "version": "baseline",
+      "bytes": 4640,
+      "sha256": "e6b29eb7abf021752cab5a22db6764077c574a509b2d65998623b42d4933402d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a03-证据台账--参考样件与讲评",
+        "第一课--一次可核查的访谈",
+        "第二课--台账示例",
+        "第三课--验证优先级和-a02-修订",
+        "g1-讲评"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A03_证据台账_学员页.md",
+      "version": "baseline",
+      "bytes": 3575,
+      "sha256": "28694ccc03cd2589b6ffdb86d5a1d6b09ea60b62696be37d95d1089b155964a2",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a03-证据台账--学员页",
+        "第一课--从最近一次问起",
+        "第二课--对照三份材料",
+        "第三课--保留初判再修订",
+        "交给-w1-与-g1-的材料"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A04_业务模型_参考样件.md",
+      "version": "baseline",
+      "bytes": 4005,
+      "sha256": "b34b131998f65e1fbdaebf380b611f94cedc0d1f7f76809f91e7ff3c5cdd229f",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a04-业务模型--参考样件与讲评",
+        "第一课--补上缺号交接",
+        "第二课--状态与字段",
+        "第三课--走读-wo-106"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A04_业务模型_学员页.md",
+      "version": "baseline",
+      "bytes": 3061,
+      "sha256": "c13fa892908da3281bd09baf14af6b791b973b39cd83648c942eaf690b526202",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a04-业务模型--学员页",
+        "第一课--现状和目标各画一遍",
+        "第二课--练习规则卡",
+        "第三课--让同一工单穿过三种模型"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A05_范围决策_参考样件.md",
+      "version": "baseline",
+      "bytes": 3978,
+      "sha256": "4dd18e887509ef7fd91d84e8892a212ea349cfb0de7aa3efb051d33908a520a4",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a05-范围决策--参考样件与讲评",
+        "第一课--同目标下的方案比较",
+        "第二课--顺序与复议",
+        "第三课--首版与验证"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A05_范围决策_学员页.md",
+      "version": "baseline",
+      "bytes": 2219,
+      "sha256": "f7adb35735fef4a602973fce5073d9d288d725eb8f9f5849125750dee798c413",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a05-范围决策--学员页",
+        "第一课--比较两种完整做法",
+        "第二课--先查约束再排优先级",
+        "第三课--划范围和验证办法"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A06_功能需求包_参考样件.md",
+      "version": "baseline",
+      "bytes": 3129,
+      "sha256": "c67a1fc4122f65f42bb41bf1726518ff155e487da33b44306341a0e83403140b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a06-功能需求包--参考样件与讲评",
+        "第一课--形式与粒度",
+        "第二课--功能条目",
+        "第三课--盲读反馈及版本记录"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A06_功能需求包_学员页.md",
+      "version": "baseline",
+      "bytes": 2064,
+      "sha256": "c51890973c65a32cb2b8d8b91124c72187ca82cba116e18192f8bbb8dae174aa",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a06-功能需求包--学员页",
+        "第一课--为不同读者选表达",
+        "第二课--写清具体行为",
+        "第三课--让没看过的人读一遍"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A07_质量与依赖_参考样件.md",
+      "version": "baseline",
+      "bytes": 3443,
+      "sha256": "5dbf51f703368307e93724e71d4c47d6102209d006bf9c12b3cae9ca96ddb1f0",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a07-质量与依赖--参考样件与讲评",
+        "第一课--观察时限达标率",
+        "第二课--字段与接口",
+        "第三课--上线前准备和回退"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A07_质量与依赖_学员页.md",
+      "version": "baseline",
+      "bytes": 1906,
+      "sha256": "3982f0835feda4a8ffb962f24a9bc58836ceaa3dfd78148afd44cc67e314178a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a07-质量与依赖--学员页",
+        "第一课--质量要求怎样测",
+        "第二课--字段访问和接口",
+        "第三课--切换及回退"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A08_评审验收包_参考样件.md",
+      "version": "baseline",
+      "bytes": 4210,
+      "sha256": "c483a1f3fe0f9e3c09bdb02b29cdc79959fe86c8593a25902fb02996389f3ebb",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a08-评审验收包--参考样件与讲评",
+        "第一课--三类检查",
+        "第二课--验收场景表",
+        "第三课--联合评审记录"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A08_评审验收包_学员页.md",
+      "version": "baseline",
+      "bytes": 1892,
+      "sha256": "aff68a96853145402ff26ff2b8e5e3aa2efbcf7b64ba6c5d9e74e736f7c6485a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a08-评审验收包--学员页",
+        "第一课--先说清检查的对象",
+        "第二课--写可复现的例子",
+        "第三课--给评审一个明确结论"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A09_变更影响_参考样件.md",
+      "version": "baseline",
+      "bytes": 4025,
+      "sha256": "0ee36aa1dd0ae2648a745be7862c0982bc4c988d8eb8dd90fb121fc3d6daa23a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a09-变更影响--参考样件与讲评",
+        "第一课--顺着和倒着追",
+        "第二课--cr-01-差异与回归",
+        "第三课--版本状态与决定"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A09_变更影响_学员页.md",
+      "version": "baseline",
+      "bytes": 2083,
+      "sha256": "cc9f4e0d354094112a7b414566ba01da116b7794d7545f188cba433adea341b1",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a09-变更影响--学员页",
+        "第一课--顺查和倒查",
+        "第二课--变更卡与影响",
+        "第三课--给状态变化留记录"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A10_综合交付_参考样件.md",
+      "version": "baseline",
+      "bytes": 4108,
+      "sha256": "b3fbf7b1631a8552dbcd9884c3c767aba1aad7321baf3237405cd42b264f4ab5",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a10-综合交付--参考样件与讲评",
+        "第一课--试点效果计划",
+        "第二课--公开-case-02-的方法选择",
+        "第三课--索引与个人答辩"
+      ]
+    },
+    {
+      "path": "04_练习与评价/A10_综合交付_学员页.md",
+      "version": "baseline",
+      "bytes": 2339,
+      "sha256": "6643203bea55600540ac97f72f5265329ac318d849aaaceda150b098bcbe3b66",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a10-综合交付--学员页",
+        "第一课--试点效果观察",
+        "第二课--公开-case-02-的短练习",
+        "第三课--一页索引与答辩记录"
+      ]
+    },
+    {
+      "path": "06_AI辅助/01_使用规则.md",
+      "version": "baseline",
+      "bytes": 2004,
+      "sha256": "dbd4045e6f8a21f80af6cef652f070676297204666205d74e1f65f34036bd589",
+      "action": "pending-review",
+      "heading_anchors": [
+        "ai辅助需求工作的使用规则",
+        "输入与输出的最小约定",
+        "人工检查什么",
+        "一次课堂练习",
+        "ai产品需求的额外问题"
+      ]
+    },
+    {
+      "path": "06_AI辅助/02_任务提示词.md",
+      "version": "baseline",
+      "bytes": 3284,
+      "sha256": "1d3e59cdeb8c499a2462459626d9440ccfaee184c01c90688d4f0a1a7acfb9fd",
+      "action": "pending-review",
+      "heading_anchors": [
+        "可复用的ai任务提示词",
+        "p01-整理证据保留不确定性",
+        "p02-生成下一轮追问",
+        "p03-检查业务模型冲突",
+        "p04-评审需求表达",
+        "p05-起草验收场景",
+        "p06-分析变更影响"
+      ]
+    },
+    {
+      "path": "07_参考资料/01_来源登记.md",
+      "version": "baseline",
+      "bytes": 3842,
+      "sha256": "6627df48c74909e5c9e065e6c2c1222487c07833fe0ea25fda952cba2df2411a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "来源登记与使用边界",
+        "来源等级不是结论等级",
+        "版本与访问记录",
+        "原创与引用"
+      ]
+    },
+    {
+      "path": "07_参考资料/02_术语表.md",
+      "version": "baseline",
+      "bytes": 2734,
+      "sha256": "70017fa4bb320a90868995491058946053212150211d9666f17123ff347b19c5",
+      "action": "pending-review",
+      "heading_anchors": [
+        "课程术语表"
+      ]
+    },
+    {
+      "path": "07_参考资料/03_方法选择.md",
+      "version": "baseline",
+      "bytes": 2286,
+      "sha256": "a8a1584bde9b7cb6d780f85dec2973e6f837951f173c8f9b04dd1cb0d7084ad5",
+      "action": "pending-review",
+      "heading_anchors": [
+        "方法选择先看问题再选工具",
+        "裁剪原则"
+      ]
+    },
+    {
+      "path": "09_样课/HTML试讲材料/HTML试讲材料设计规范.md",
+      "version": "baseline",
+      "bytes": 5240,
+      "sha256": "e3225f3de6eb83333ece488b21e9818759e800c0ae197e79b9066308ee3145e2",
+      "action": "pending-review",
+      "heading_anchors": [
+        "html-试讲材料设计规范与制作计划",
+        "1-从定稿讲稿出发",
+        "2-版式与交互约定",
+        "3-定稿后的制作顺序",
+        "4-试讲前逐项核对"
+      ]
+    },
+    {
+      "path": "09_样课/HTML试讲材料/S01-拆解招聘诉求.html",
+      "version": "baseline",
+      "bytes": 27358,
+      "sha256": "12824d9f29160081d18850217e99257059d61e57178d7754d474256b86838147",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/S02-判读简历证据.html",
+      "version": "baseline",
+      "bytes": 28485,
+      "sha256": "8f42535b1746ad82a82d47c086168678a9e927778fa2694110aab39884d8a4b2",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/S03-验收筛查性能.html",
+      "version": "baseline",
+      "bytes": 29686,
+      "sha256": "b16e9b978d552a8792cc52a0fb23109443a18898b9f8d71d2408a1308e676f2a",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/requirement-engineering-demo.html",
+      "version": "baseline",
+      "bytes": 24199,
+      "sha256": "68fb10c760bc1e314834992ef620d51de6d4c6b5b998ba0f73ef0c63b6703310",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M01/L01.02.html",
+      "version": "baseline",
+      "bytes": 26799,
+      "sha256": "713138ae3410a045b990ae3d2481d2add12714c475135c40757da51d59b47872",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M01/L01.03.html",
+      "version": "baseline",
+      "bytes": 26510,
+      "sha256": "26cf2141dc0b340838d05933a43db889b3f3c9b12a9fe9f446bbc49ae55ea4e5",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M02/L02.01.html",
+      "version": "baseline",
+      "bytes": 26467,
+      "sha256": "cad474134647ad5e17af1f15d1bfad8b706dc05f2d463a94545d0755253d95e5",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M02/L02.02.html",
+      "version": "baseline",
+      "bytes": 26948,
+      "sha256": "7a4fa2fd3c46d062c336228180342e411afffd58ccd0d680a7cabd9a2001f1f0",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M02/L02.03.html",
+      "version": "baseline",
+      "bytes": 27106,
+      "sha256": "6e8405520af52d2706b53fecec786ff830768154398d86ea105197ce8759a032",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M03/L03.01.html",
+      "version": "baseline",
+      "bytes": 26596,
+      "sha256": "e3382c37342b9b7edc859573d7885318e509b91574cc5bab6ce9b16cc7d2693c",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M03/L03.03.html",
+      "version": "baseline",
+      "bytes": 27100,
+      "sha256": "bfc336ced013f2302c3a65e6524e35b7eecb5411c2aa7a17f8e231d1f3a31108",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M04/L04.01.html",
+      "version": "baseline",
+      "bytes": 26970,
+      "sha256": "b6b78b0c58569ef5ea20c6dd24670392d501ece356ddfda95c69761569467832",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M04/L04.02.html",
+      "version": "baseline",
+      "bytes": 27185,
+      "sha256": "28f89305f5af5ffb854185cb828ebd13bb24f2ab0c4530370a24a34a02003f49",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M04/L04.03.html",
+      "version": "baseline",
+      "bytes": 27478,
+      "sha256": "c222ac58b0c878780cd0f1b290c41fc5832de8ce86fbccb2002d08bad284e186",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M05/L05.01.html",
+      "version": "baseline",
+      "bytes": 26627,
+      "sha256": "666e194d8de4efc4fe5d060e270c4c0f4dae3520ae19880cca02dbfe0e7f9be7",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M05/L05.02.html",
+      "version": "baseline",
+      "bytes": 26657,
+      "sha256": "78832b85d6f4d18c7099421f78bc81f29a711fbda1bae6329bc6f40a88ce560b",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M05/L05.03.html",
+      "version": "baseline",
+      "bytes": 26877,
+      "sha256": "fd2e537b9efd7a9f53adffcba47647bb80e63a54444925552aaed06a4450d63e",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M06/L06.01.html",
+      "version": "baseline",
+      "bytes": 26687,
+      "sha256": "3964f083b23b40b808b8ef3abaa6c1eedf5b8239c3138cfe37778afa1afb1af6",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M06/L06.02.html",
+      "version": "baseline",
+      "bytes": 26760,
+      "sha256": "4f341060d757cf23c102aa0cfad5851d7879940267d5bb3ca396ab60fdf30234",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M06/L06.03.html",
+      "version": "baseline",
+      "bytes": 26998,
+      "sha256": "fd45eed70e8b0edcb76634fd2e070c2610ed9f1bcdf0212b556dd44143c5cb3c",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M07/L07.02.html",
+      "version": "baseline",
+      "bytes": 26991,
+      "sha256": "aef99e1b37e5f0f54d4315ea27d2691a191d97a4eadb843f9130030122bfd2e8",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M07/L07.03.html",
+      "version": "baseline",
+      "bytes": 27133,
+      "sha256": "cbf2addbf6672f18536762a0017e5da9ec731ee13726e1dd5f5c5766e2c3442a",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M08/L08.01.html",
+      "version": "baseline",
+      "bytes": 26765,
+      "sha256": "e990250c8e7c031a06bb44d2e28746fbcf7538d38736138393056acfaec8423d",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M08/L08.02.html",
+      "version": "baseline",
+      "bytes": 26792,
+      "sha256": "34d8f0fb8817866b794aefc323357e68e2210e4b3b03586801b255044c54964a",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M08/L08.03.html",
+      "version": "baseline",
+      "bytes": 27239,
+      "sha256": "0d4ac2e4c08100a3d5ac7d757c13339b1bdec2672866ae0be9cc3ae6f8e94912",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M09/L09.01.html",
+      "version": "baseline",
+      "bytes": 26305,
+      "sha256": "326f4c18829fccbb0ee8c219985aaffd3e755ad17bf13015a42a8805bb81f4c9",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M09/L09.02.html",
+      "version": "baseline",
+      "bytes": 26428,
+      "sha256": "4eaa34c71b9d980a403fb0d47fd4a3acf162abedfc9cfd289af090096361db2d",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M09/L09.03.html",
+      "version": "baseline",
+      "bytes": 26503,
+      "sha256": "6ac30b40a42a292af8db974e96b9f6742713d0a6a74ec23025ff3ac11a30a16d",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M10/L10.01.html",
+      "version": "baseline",
+      "bytes": 26672,
+      "sha256": "ee40617f97ae47820be9f30b86ef8cdf5b4c649ebdba66d9633dae9c079ce6b7",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M10/L10.02.html",
+      "version": "baseline",
+      "bytes": 26661,
+      "sha256": "65bfb680913d8025662ed16960587fe17e1be1c2e84a713858c6b978f0b563bd",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/M10/L10.03.html",
+      "version": "baseline",
+      "bytes": 26837,
+      "sha256": "aaf18f0ff4e23cb86ea852240a300098740d800dbba82c50ce493333a92d3ed9",
+      "action": "pending-review"
+    },
+    {
+      "path": "09_样课/HTML试讲材料/全课程/README.md",
+      "version": "baseline",
+      "bytes": 6754,
+      "sha256": "9fe24b73e77363185109a612788a8297e46040fe8a20b3717582fa155a04eb45",
+      "action": "pending-review",
+      "heading_anchors": [
+        "需求工程--全课程-html-试讲课件",
+        "投屏准备",
+        "m01-需求本质与层次",
+        "m02-目标范围与干系人",
+        "m03-获取证据与不确定性",
+        "m04-业务建模与规则",
+        "m05-方案比较与优先级",
+        "m06-功能需求表达",
+        "m07-质量数据与过渡",
+        "m08-需求确认与验收",
+        "m09-追踪基线与变更",
+        "m10-效果评价与迁移"
+      ]
+    },
+    {
+      "path": "09_样课/HTML试讲材料/课件使用与逐页安排.md",
+      "version": "baseline",
+      "bytes": 6884,
+      "sha256": "f9ea37c2b0614c2432bbe8abd65ee354138d240f87074014ab0b6a0b45832494",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手--html-课件使用与逐页安排",
+        "打开和分发",
+        "s01-拆解招聘诉求--l0101",
+        "s02-判读简历证据--l0302",
+        "s03-验收筛查性能--l0701"
+      ]
+    },
+    {
+      "path": "09_样课/README.md",
+      "version": "baseline",
+      "bytes": 2059,
+      "sha256": "889db23e2038ebeb7111caf2d88d8b02ecfd5735dc27de2d7cc64ec159962842",
+      "action": "pending-review",
+      "heading_anchors": [
+        "三节样课",
+        "html-试讲材料"
+      ]
+    },
+    {
+      "path": "09_样课/S01_一句导出诉求的拆解.md",
+      "version": "baseline",
+      "bytes": 267,
+      "sha256": "abd3947b0426afe3f9c10ffcf60195a576b4e8ea4340115c20e3d62cb66b8803",
+      "action": "pending-review",
+      "heading_anchors": [
+        "s01-从一句自动刷简历的诉求开始"
+      ]
+    },
+    {
+      "path": "09_样课/S02_三份材料的证据核对.md",
+      "version": "baseline",
+      "bytes": 196,
+      "sha256": "d626326dbb5cd9371aaada9686bc6a0ee7b4bd9c0f4349bda38c41b809844e81",
+      "action": "pending-review",
+      "heading_anchors": [
+        "s02-三份材料的证据核对"
+      ]
+    },
+    {
+      "path": "09_样课/S03_把快一点写清楚.md",
+      "version": "baseline",
+      "bytes": 217,
+      "sha256": "cfc9155f636284ed74ca4d7787720457e553b80310a0989a730fa40683c17fa7",
+      "action": "pending-review",
+      "heading_anchors": [
+        "s03-把快一点写成可讨论可验证的要求"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M01/L01.01_一句诉求里有几层意思.md",
+      "version": "baseline",
+      "bytes": 4702,
+      "sha256": "411378b80af8482a0775fd0df7e57f78f3bfd68406cd302c0d1f37577a442030",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0101-一句诉求里有几层意思",
+        "00000300-听完原话先写自己的判断",
+        "03001300-拆开目标需要能力和约束",
+        "13002000-完成-a01-并互查",
+        "20002500-讲评与离场检查"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M01/L01.02_从业务目标走到系统要求.md",
+      "version": "baseline",
+      "bytes": 7353,
+      "sha256": "7fda781fb47643a389e1046ababa14912b8e2ee8cb0bd4a5d0f176014c5eaf51",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0102-从业务目标走到系统要求",
+        "招聘助手课堂示例",
+        "00000300-给一句需求接上前因后果",
+        "03001300-用四类需求写出一条能解释的关系",
+        "13002000-在-a01-上补一条关系",
+        "20002500-看两种写法收一条证据"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M01/L01.03_需求分析中的事实与判断.md",
+      "version": "baseline",
+      "bytes": 7188,
+      "sha256": "491939f8f7a744d140ead0e16ab5bfa5d0ce809e212728edfbeb4b4b5da58be3",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0103-需求分析中的事实与判断",
+        "招聘助手课堂示例",
+        "00000300-两个方案都能导出",
+        "03001300-标出每种做法成立的条件",
+        "13002000-完成-a01-最后一版",
+        "20002500-讲评与交接"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M02/L02.01_把问题写到可以开始调查.md",
+      "version": "baseline",
+      "bytes": 5200,
+      "sha256": "7a051901a9d1ac93adfe5834b99e71fb5f76e11184290062a59fdf8985d98476",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0201-把问题写到可以开始调查",
+        "招聘助手课堂示例",
+        "00000300-先看一句项目描述",
+        "03001300-把观察写进问题",
+        "13002000-写-a02-第一段",
+        "20002500-读完以后下一步能查什么"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M02/L02.02_找到真正需要参与决策的人.md",
+      "version": "baseline",
+      "bytes": 5335,
+      "sha256": "d65604624a05d44710b2fa0b445cff5e7ae43f6ccc0d82a6b14fe924f225dff2",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0202-找到真正需要参与决策的人",
+        "招聘助手课堂示例",
+        "00000300-根据工作找人",
+        "03001300-把关注证据与决定分开",
+        "13002000-为一次协商准备角色表",
+        "20002500-用一条冲突检查谁缺席"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M02/L02.03_界定范围和成功标准.md",
+      "version": "baseline",
+      "bytes": 5073,
+      "sha256": "709106a02eb841cef6206198d3cac363e4f47344cac4018b2e8094c95ab2c86f",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0203-界定范围和成功标准",
+        "招聘助手课堂示例",
+        "00000300-看一次范围是怎样变大的",
+        "03001300-画边界写一条可测的目标",
+        "13002000-完成范围和目标栏",
+        "20002500-交一份可继续调查的简报"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M03/L03.01_访谈怎样问到具体经历.md",
+      "version": "baseline",
+      "bytes": 5500,
+      "sha256": "64b9b4e902e3607051ca4e01e81cdf66f91597f5b5b5b13f7618281e20f9d283",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0301-访谈怎样问到具体经历",
+        "招聘助手课堂示例",
+        "00000300-一句会把答案带歪的问题",
+        "03001300-沿一次事件追问",
+        "13002000-两个人各问一次",
+        "20002500-听懂和记懂是两件事"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M03/L03.02_观察记录和数据怎样互相校验.md",
+      "version": "baseline",
+      "bytes": 3647,
+      "sha256": "955ad91841f43afe75ac41f79792cec1e19d45dfd9e418b4d97f09e73d8528f9",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0302-观察记录和数据怎样互相校验",
+        "00000300-给一句带百分比的话找出处",
+        "03001300-按结论回查材料",
+        "13002000-写三条可回查的台账",
+        "20002500-讲评与离场检查"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M03/L03.03_如何处理暂时不知道的事情.md",
+      "version": "baseline",
+      "bytes": 5545,
+      "sha256": "2f97af4a9282ebb5dd15653a356a0177715104bef661403a5399ae923aef1604",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0303-如何处理暂时不知道的事情",
+        "招聘助手课堂示例",
+        "00000300-先写下眼前的决定",
+        "03001300-优先核查会改变决定的信息",
+        "13002000-改-a02-和-a03-各一处",
+        "20002500-把待确认变成下一步"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M04/L04.01_用流程看见交接与返工.md",
+      "version": "baseline",
+      "bytes": 5029,
+      "sha256": "852404352f41555495bba8f55c27bd53bd74598be7ca7755493d0a35b3d54b9c",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0401-用流程看见交接与返工",
+        "招聘助手课堂示例",
+        "00000300-找到流程里被省掉的一步",
+        "03001300-把现状和目标分别画出来",
+        "13002000-画一条交接与一条异常",
+        "20002500-用图回答一个具体问题"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M04/L04.02_状态数据与规则怎样互相约束.md",
+      "version": "baseline",
+      "bytes": 4989,
+      "sha256": "ff8cac06603a5775c1211fcc1fd7d542f649ceea031e7e842e3c216bda1dc3f4",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0402-状态数据与规则怎样互相约束",
+        "招聘助手课堂示例",
+        "00000300-维修做完后工单算关闭了吗",
+        "03001300-把事件状态和字段写在同一行",
+        "13002000-完成最小模型",
+        "20002500-用一条不合法操作讲评"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M04/L04.03_模型如何帮助发现遗漏.md",
+      "version": "baseline",
+      "bytes": 4896,
+      "sha256": "e4569bdae42285cf373d4aece775e51471a78de74a3b8fe03371b1967bda4480",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0403-模型如何帮助发现遗漏",
+        "招聘助手课堂示例",
+        "00000300-同一个月份为什么答案会变",
+        "03001300-从申请时点推到快照结果",
+        "13002000-走完同一张工单",
+        "20002500-把遗漏移交给方案讨论"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M05/L05.01_同一目标可以怎样实现.md",
+      "version": "baseline",
+      "bytes": 4858,
+      "sha256": "2b7f91037d76df95ef453bf33c14045168824c836eb5ea192901273d0c121de7",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0501-同一目标可以怎样实现",
+        "招聘助手课堂示例",
+        "00000300-导出以后这一格依旧是空的",
+        "03001300-在共同目标下比较选项",
+        "13002000-给两种方案用同一把尺",
+        "20002500-讲评代价和残留工作"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M05/L05.02_优先级怎样从意见变成决策.md",
+      "version": "baseline",
+      "bytes": 4844,
+      "sha256": "760ff73a367fe72317bafea7c88db404d2e81aebf268813cc3bee92ce1faa7e1",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0502-优先级怎样从意见变成决策",
+        "招聘助手课堂示例",
+        "00000300-先看一张分数表",
+        "03001300-先过约束再讲取舍",
+        "13002000-写一份带理由的排序",
+        "20002500-给排序加一个可以改变的条件"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M05/L05.03_把范围切成能验证的首版.md",
+      "version": "baseline",
+      "bytes": 4984,
+      "sha256": "814d002862c412b43baa6019db131958a0b92d16b0b9a2f36847fe40cb96acb7",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0503-把范围切成能验证的首版",
+        "招聘助手课堂示例",
+        "00000300-一张表能下载工作就走完了吗",
+        "03001300-沿一项任务划范围和试点停止条件",
+        "13002000-划完首版写下一步怎么验",
+        "20002500-交一份能讨论的范围决策"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M06/L06.01_选择合适的表达粒度.md",
+      "version": "baseline",
+      "bytes": 4925,
+      "sha256": "ae6355ed859c10d64d66fdc280edbaeba51f6d9785e1c98fa7ecd87b9c940741",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0601-选择合适的表达粒度",
+        "招聘助手课堂示例",
+        "00000300-一句话够谁用",
+        "03001300-拿一项任务试四种写法",
+        "13002000-选形式说明使用者",
+        "20002500-找到还需要细化的地方"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M06/L06.02_把正常路径和异常写清楚.md",
+      "version": "baseline",
+      "bytes": 4904,
+      "sha256": "9982345a368ca4fe8421a0ab69d7be0aadea9509dbbb0e16e4374056d0ecdb2e",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0602-把正常路径和异常写清楚",
+        "招聘助手课堂示例",
+        "00000300-两个没有文件的页面",
+        "03001300-从一次申请推到几个结果",
+        "13002000-给规格补三个分支",
+        "20002500-用另一个人的解释查遗漏"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M06/L06.03_让需求能被共同评审.md",
+      "version": "baseline",
+      "bytes": 4914,
+      "sha256": "36f471fdf0414f5e135aa672a8c88d64fef8e651087b99955f092e5d3e2646eb",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0603-让需求能被共同评审",
+        "招聘助手课堂示例",
+        "00000300-一个词两种实现",
+        "03001300-给条目加出处再做盲读",
+        "13002000-交换草稿不做口头解释",
+        "20002500-用问题记录结束评审"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M07/L07.01_把快稳好用变成条件.md",
+      "version": "baseline",
+      "bytes": 3779,
+      "sha256": "5d159c12d6903771e6b9b5c58b2f1afc3883d37d3c82efca860304bcc5162350",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0701-把快稳好用变成条件",
+        "00000300-两秒从哪里算起",
+        "03001300-把形容词拆成可以测的条件",
+        "13002000-写一个能交给别人测的要求",
+        "20002500-把系统速度和-hr-收益分开"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M07/L07.02_数据权限和接口也是业务需求.md",
+      "version": "baseline",
+      "bytes": 4999,
+      "sha256": "4dfb6056b69ef789774f312652040020e564571560abae616cd571b181ed0697",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0702-数据权限和接口也是业务需求",
+        "招聘助手课堂示例",
+        "00000300-一格空白为什么要写需求",
+        "03001300-从字段字典推到接口和授权",
+        "13002000-做两行字典和两项保护判断",
+        "20002500-用两个异常检查表能不能用"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M07/L07.03_上线前有哪些临时但必要的要求.md",
+      "version": "baseline",
+      "bytes": 4696,
+      "sha256": "1b1845e8dde6647bc195a00b0f36b6d181fdd5a739bba506bef0dc7a08a41b0c",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0703-上线前有哪些临时但必要的要求",
+        "招聘助手课堂示例",
+        "00000300-功能做出来周一谁能用",
+        "03001300-列依赖切换检查和回退",
+        "13002000-写一张切换前能用的清单",
+        "20002500-给未决项一个可执行去向"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M08/L08.01_检查写得对也检查需不需要.md",
+      "version": "baseline",
+      "bytes": 4958,
+      "sha256": "b50931960db3e137b72634891635660872a43a34663b84f33fd0fb14b3547eea",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0801-检查写得对也检查需不需要",
+        "招聘助手课堂示例",
+        "00000300-文件出来了谁可以说通过",
+        "03001300-用同一条需求做三次检查",
+        "13002000-写三行有答案来源的计划",
+        "20002500-给一条通过记录加上边界"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M08/L08.02_用实例写出可观察的验收条件.md",
+      "version": "baseline",
+      "bytes": 4885,
+      "sha256": "54182367b538af545eb84e27f6543429ede1cc1c72581c3c103b35d26f3954b9",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0802-用实例写出可观察的验收条件",
+        "招聘助手课堂示例",
+        "00000300-权限正确怎样看出来",
+        "03001300-给变化加上发生时点",
+        "13002000-写前提事件和可见结果",
+        "20002500-让两个人不用商量也能测"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M08/L08.03_组织一次有结论的联合评审.md",
+      "version": "baseline",
+      "bytes": 4863,
+      "sha256": "c4b63191c7bd93628dde74ce224aadc3adb4cba2d3444d9a1332d31605bc4440",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0803-组织一次有结论的联合评审",
+        "招聘助手课堂示例",
+        "00000300-整体通过之后怎么办",
+        "03001300-先走实例再定问题去向",
+        "13002000-演一轮短评审",
+        "20002500-把未关闭问题留给下一次决定"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M09/L09.01_让需求的来龙去脉可查.md",
+      "version": "baseline",
+      "bytes": 4829,
+      "sha256": "6c818e3b41e68ac96b6583f160e34aa8de1a6a6bcdeb613653cd598564b159ac",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0901-让需求的来龙去脉可查",
+        "招聘助手课堂示例",
+        "00000300-从一条验收往回找",
+        "03001300-用两条路径说明关系",
+        "13002000-一个顺查一个倒查",
+        "20002500-用关系解释一次复核"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M09/L09.02_变更影响如何分析.md",
+      "version": "baseline",
+      "bytes": 4784,
+      "sha256": "7cea9dbe119ef554fe2993554402c6c8a7774a195c8a36a920a037568749d457",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0902-变更影响如何分析",
+        "招聘助手课堂示例",
+        "00000300-顺手改变了什么",
+        "03001300-从差异追到影响",
+        "13002000-写一页变更分析",
+        "20002500-给保留与暂缓各写一句依据"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M09/L09.03_基线和版本怎样支持协作.md",
+      "version": "baseline",
+      "bytes": 4773,
+      "sha256": "cd9bd160dd64e1172eea21751cc2ca8a485b63f6416e18719e761cb1c8794dcd",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0903-基线和版本怎样支持协作",
+        "招聘助手课堂示例",
+        "00000300-已经确认确认了哪一步",
+        "03001300-保存一个能回去查的版本",
+        "13002000-给状态变化写证据",
+        "20002500-用两条记录区分决定"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M10/L10.01_做完以后怎样知道有用.md",
+      "version": "baseline",
+      "bytes": 4789,
+      "sha256": "4f765c84b7389bc4a6a7f97430501f4e1f48fae09a93bfd3e3e42d0e44ecfd46",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l1001-做完以后怎样知道有用",
+        "招聘助手课堂示例",
+        "00000300-下载变多了说明什么",
+        "03001300-分开看功能使用和结果",
+        "13002000-写一张可以照着观察的表",
+        "20002500-用结果决定下一步"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M10/L10.02_把方法迁移到陌生业务.md",
+      "version": "baseline",
+      "bytes": 4824,
+      "sha256": "7f80babe5c750e50b35191e4e99a5be2d458cc52824ee080f5c968b3e5b1127f",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l1002-把方法迁移到陌生业务",
+        "招聘助手课堂示例",
+        "00000300-换一个业务先别换名词",
+        "03001300-找到这个业务独有的约束",
+        "13002000-七分钟选择方法",
+        "20002500-写下移用方法时改了什么"
+      ]
+    },
+    {
+      "path": "10_完整讲稿/M10/L10.03_交付一个经得起追问的需求包.md",
+      "version": "baseline",
+      "bytes": 4977,
+      "sha256": "9496fd663220ddc1aef016bde8c88ba9ae2984e66ace9efbcd7d8a449db0f687",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l1003-交付一个经得起追问的需求包",
+        "招聘助手课堂示例",
+        "00000300-给一个刚接手的人看",
+        "03001300-用一条证据链和一项反例演示",
+        "13002000-两人走一次交付",
+        "20002500-核对结课材料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/README.md",
+      "version": "candidate",
+      "bytes": 2599,
+      "sha256": "0ad65c07e702d103286cca48df4880047a5303be8bbb91abbdfa00f318328cad",
+      "action": "pending-review",
+      "heading_anchors": [
+        "需求工程课程--文稿优化候选版-v11",
+        "从这里读",
+        "单独同步与使用",
+        "当前进度"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/讲师备课/需求工程课程_独立计分迁移题候选_讲师用.md",
+      "version": "candidate",
+      "bytes": 8376,
+      "sha256": "8ffc1d9f08dc2c069cc9417ef9d459f612bf7b7374a99837338f5d2b23360ee3",
+      "action": "pending-review",
+      "heading_anchors": [
+        "需求工程课程--独立计分迁移题候选",
+        "主卷--共享设备借用",
+        "第-0-分钟发给学员",
+        "第-60-分钟变更卡",
+        "讲师评分锚点",
+        "备用卷--社区服务排班",
+        "第-0-分钟发给学员-1",
+        "第-60-分钟变更卡-1",
+        "讲师评分锚点-1",
+        "试做和评分记录"
+      ],
+      "numeric_facts": [
+        "0",
+        "0",
+        "00",
+        "00",
+        "00",
+        "01",
+        "01",
+        "01",
+        "01",
+        "02",
+        "02",
+        "02",
+        "02",
+        "02",
+        "03",
+        "03",
+        "03",
+        "03",
+        "04",
+        "04",
+        "04",
+        "05",
+        "05",
+        "05",
+        "06",
+        "09",
+        "09",
+        "1",
+        "10",
+        "10",
+        "100",
+        "11",
+        "11",
+        "12",
+        "2",
+        "2",
+        "2",
+        "3",
+        "3",
+        "3",
+        "3",
+        "30",
+        "30",
+        "30%",
+        "4",
+        "5",
+        "6",
+        "60",
+        "60",
+        "60",
+        "60",
+        "7",
+        "8",
+        "90"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/.obsidian/app.json",
+      "version": "candidate",
+      "bytes": 56,
+      "sha256": "169e126a1d0359564a7ce8f1a79de5694923aeb93b3f49ec9670c071284c16d9",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/00_课程设计/01_课程总设计.md",
+      "version": "candidate",
+      "bytes": 6571,
+      "sha256": "fc97c7df5b07b94fa490960de5faade7c01748caacba60d7c9cf26ceb58c1f63",
+      "action": "pending-review",
+      "heading_anchors": [
+        "需求分析与需求开发面向产品与业务人员的工程实践",
+        "1-课程要解决的工作问题",
+        "2-设计选择及其理由",
+        "3-三个设计要求如何落到成果",
+        "4-学完后必须能完成什么",
+        "5-课程结构工作量与依赖",
+        "6-内容边界",
+        "7-本次交付的完成定义",
+        "8-维护责任与未决事项"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/00_课程设计/02_能力与评价矩阵.md",
+      "version": "candidate",
+      "bytes": 3133,
+      "sha256": "7ef532d7ba2853d02e3f12e9bc98e9db6d61ffcc5b88f8cf4743130b73ebc3d8",
+      "action": "pending-review",
+      "heading_anchors": [
+        "能力与评价矩阵",
+        "对齐规则",
+        "评价证据如何使用"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/00_课程设计/03_课程地图.md",
+      "version": "candidate",
+      "bytes": 4022,
+      "sha256": "e7669bcf43722dbe4c45900726eec131d5f4a56897d5ea10f9497a3d641b3963",
+      "action": "pending-review",
+      "heading_anchors": [
+        "课程地图与导航",
+        "读法",
+        "与初版的变化"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/00_课程设计/04_教学与试点方案.md",
+      "version": "candidate",
+      "bytes": 5192,
+      "sha256": "66d286bb7df6b465af2bf23fdda50683e9e9a7987d9434120e52c0252c1ce65d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "教学组织与试点方案",
+        "8周建议安排",
+        "课堂与综合作业的案例衔接",
+        "工作坊怎样开展",
+        "如何试点而不是宣称有效",
+        "反馈怎样进入下一版"
+      ],
+      "numeric_facts": [
+        "1",
+        "1",
+        "1",
+        "1.25",
+        "1.25",
+        "1.25",
+        "1.25",
+        "1.25",
+        "1.25",
+        "1.5",
+        "1.5",
+        "1.5",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "12.5",
+        "15",
+        "15",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2.5",
+        "2.5",
+        "2.5",
+        "20",
+        "20",
+        "20",
+        "3",
+        "30",
+        "30",
+        "33.5",
+        "4",
+        "4",
+        "5",
+        "5",
+        "6",
+        "6",
+        "6",
+        "6",
+        "60",
+        "7",
+        "8",
+        "8",
+        "8",
+        "90",
+        "90",
+        "90",
+        "90",
+        "90",
+        "90",
+        "90",
+        "90"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K01_需求本质与层次.md",
+      "version": "candidate",
+      "bytes": 2342,
+      "sha256": "0ca8c636fea79e855508bab4c1aa4a70193e70f7ee4ddadd7190e1872aeae727",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k01-需求本质与层次",
+        "为什么功能清单不够",
+        "一个可操作的拆解办法",
+        "如何判断分析进了一步",
+        "误用与练习",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K02_目标范围与干系人.md",
+      "version": "candidate",
+      "bytes": 2430,
+      "sha256": "26454592a105bd9a3a0745a12ff229ba4190c28cdb866d2dfb6072197a6d6795",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k02-目标范围与干系人",
+        "先定义变化再分配功能",
+        "范围有三种边界",
+        "干系人不是通讯录",
+        "成功标准需要测量责任",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K03_获取证据与不确定性.md",
+      "version": "candidate",
+      "bytes": 2468,
+      "sha256": "914b2a43d7cab92c7204b40f03eba8c4e9d646626f6a2447bc5e711e5b911519",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k03-获取证据与不确定性",
+        "先问发生过什么",
+        "证据台账至少保留什么",
+        "样本与反证",
+        "验证计划以决策为终点",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K04_业务建模与规则.md",
+      "version": "candidate",
+      "bytes": 2381,
+      "sha256": "a41708662057d9b4cbbd9a589de04605463b2394feb9a64caa98c76a422f733b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k04-业务建模与规则",
+        "模型各自回答不同问题",
+        "从一个实例开始",
+        "规则应可以检验",
+        "模型质量的实际标准",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K05_方案比较与优先级.md",
+      "version": "candidate",
+      "bytes": 2355,
+      "sha256": "a6261c0605ca08ec542284652971b6ded1e21cc9f457a56cb9cb39cccafe4a28",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k05-方案比较与优先级",
+        "先确保比较的是同一个问题",
+        "分开处理必要条件与偏好",
+        "如何切首版",
+        "练习",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K06_功能需求表达.md",
+      "version": "candidate",
+      "bytes": 2354,
+      "sha256": "766a69531b7da03ec46db1062e68b7ec3743b9a6f964776f5777eaf1e9fef07d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k06-功能需求表达",
+        "表达的目的是形成共同约定",
+        "粒度怎样判断",
+        "正常路径之外",
+        "一次有效的互审",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K07_质量数据与过渡.md",
+      "version": "candidate",
+      "bytes": 2463,
+      "sha256": "47c3636fc1604d0ba2bb3667ec39dbea9bc07a61a7f8db3b4f8fc337adabf65b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k07-质量数据与过渡",
+        "功能存在不代表功能可用",
+        "数据是业务约定的一部分",
+        "权限和外部依赖",
+        "过渡要求",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K08_需求确认与验收.md",
+      "version": "candidate",
+      "bytes": 2340,
+      "sha256": "408ec908321b1442ce7aec00c53f115b9acf7fa0c7c673020d10101bd73ef994",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k08-需求确认与验收",
+        "三个容易混在一起的问题",
+        "用实例暴露理解差异",
+        "场景也有边界",
+        "评审需要留下决定",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K09_追踪基线与变更.md",
+      "version": "candidate",
+      "bytes": 2218,
+      "sha256": "36f0f236c18b54fe6e609aafdd9cc05aee2edf1bc9fd9f5311990e1dfe0eab0e",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k09-追踪基线与变更",
+        "追踪是为了回答变化的问题",
+        "状态与版本不要混用",
+        "分析一次变更",
+        "管理强度随风险调整",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K10_效果评价与迁移.md",
+      "version": "candidate",
+      "bytes": 2375,
+      "sha256": "da8c6e7a9f8a19b9324225e7563a02841fe32f6b0977e143036fe413e0a276c0",
+      "action": "pending-review",
+      "heading_anchors": [
+        "k10-效果评价与迁移",
+        "把交付和效果分开记录",
+        "小试点适合发现什么",
+        "何时继续调整或停止",
+        "迁移能力如何证明",
+        "关联资料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/02_课程模块/M01_需求本质与层次.md",
+      "version": "candidate",
+      "bytes": 2439,
+      "sha256": "ceeb903dd85599779fc8e309e18265cd6e38146db56d3410fb0854cac455f81b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m01-需求本质与层次"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/02_课程模块/M02_目标范围与干系人.md",
+      "version": "candidate",
+      "bytes": 2276,
+      "sha256": "7120c5fb5fb5c9511fb66e77aab0467743ce1d7db261bbc7ad8cf2a33efd1e05",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m02-目标范围与干系人"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/02_课程模块/M03_获取证据与不确定性.md",
+      "version": "candidate",
+      "bytes": 2255,
+      "sha256": "c84df883872d6806371a26bc13374079646ab8cd5a3e5bc6a460908f3cd33772",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m03-获取证据与不确定性"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/02_课程模块/M04_业务建模与规则.md",
+      "version": "candidate",
+      "bytes": 2310,
+      "sha256": "c633081d7900eed8d5c72f50be5f408fcb486a8d985f19e60dd29538adb88052",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m04-业务建模与规则"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/02_课程模块/M05_方案比较与优先级.md",
+      "version": "candidate",
+      "bytes": 2298,
+      "sha256": "95d4bb1c488fdd9ff5aa6ef08dea665cf09c51abb236415e83ff7e99c9106169",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m05-方案比较与优先级"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/02_课程模块/M06_功能需求表达.md",
+      "version": "candidate",
+      "bytes": 2230,
+      "sha256": "e75786d23c75aa28f870ad273c7a4f562b2cd10ab566d55f9e34a45625d8f09d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m06-功能需求表达"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/02_课程模块/M07_质量数据与过渡.md",
+      "version": "candidate",
+      "bytes": 2398,
+      "sha256": "e914c9147b73c49385a668ca6ac41b5a24e21ecd4a37dfe5037406d348c33b86",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m07-质量数据与过渡"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/02_课程模块/M08_需求确认与验收.md",
+      "version": "candidate",
+      "bytes": 2318,
+      "sha256": "7142d834697a33b2d9ac5f668a3b0804833766b2afa6ad3669b2443d4bf80ded",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m08-需求确认与验收"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/02_课程模块/M09_追踪基线与变更.md",
+      "version": "candidate",
+      "bytes": 2195,
+      "sha256": "3666751ee9b072aa50435858f652cea97a115437146096b1ffba6be84fd9b403",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m09-追踪基线与变更"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/02_课程模块/M10_效果评价与迁移.md",
+      "version": "candidate",
+      "bytes": 2309,
+      "sha256": "c17f1fc3f9ae1d75f50833d51c163f6cc7003cc5332d952056b18a250cf35f28",
+      "action": "pending-review",
+      "heading_anchors": [
+        "m10-效果评价与迁移"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/00_案例说明.md",
+      "version": "candidate",
+      "bytes": 2810,
+      "sha256": "afc1ce03e880ebbeee9e162737097493609acdd879fe2bbd1653e5328d431ad5",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-01-星桥设备服务的工单对账准备",
+        "角色",
+        "分批释放材料",
+        "编号与阅读顺序"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/01_原始材料.md",
+      "version": "candidate",
+      "bytes": 3221,
+      "sha256": "cefb1bfa3e41b6875b63e7cba770f4702dfc0e7fa971e920aa1d5b70f2e2b1ba",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-01-原始材料",
+        "e01-财务经办的开场说法",
+        "e02-一次核对准备的观察记录",
+        "e03-园区授权规则材料",
+        "e04-维修班组的说明",
+        "e05-小批量记录检查",
+        "e06-后续补充的事件",
+        "h01h03-待验证假设"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/02_分析与建模参考.md",
+      "version": "candidate",
+      "bytes": 3961,
+      "sha256": "651d3aa267dcb3f8a070245c31d6e9c30768bbe5a161e939c84b83f82b60330d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-01-参考分析与业务模型",
+        "问题与目标",
+        "方案比较与教学决策",
+        "模拟协商后的规则",
+        "工单状态",
+        "数据与历史的解释",
+        "最小追踪链"
+      ],
+      "numeric_facts": [
+        "00",
+        "00",
+        "00",
+        "00",
+        "1",
+        "1",
+        "10",
+        "10",
+        "11",
+        "2",
+        "3",
+        "31"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/03_需求规格与验收参考.md",
+      "version": "candidate",
+      "bytes": 5690,
+      "sha256": "e911b4c11e3fe5f7c7385c73a96940b17fc4cc9e48cad98c0c29c8a98b7ad7ec",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-01-需求规格与验收参考",
+        "需求条目",
+        "字段字典",
+        "验收场景",
+        "候选质量与运行要求",
+        "上线依赖"
+      ],
+      "numeric_facts": [
+        "0",
+        "0",
+        "0",
+        "0.1",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "00",
+        "08",
+        "08",
+        "1",
+        "1",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10,000",
+        "100",
+        "11",
+        "11",
+        "3",
+        "30",
+        "95%"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/04_变更与效果验证.md",
+      "version": "candidate",
+      "bytes": 3126,
+      "sha256": "87cc09384007fbbda7bb05c077495d259608d179f038d41dce42096a6ee1640f",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-01-变更与效果验证",
+        "cr-01-变更注入",
+        "goal-01效果验证计划",
+        "结果如何改变下一步"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/05_迁移案例.md",
+      "version": "candidate",
+      "bytes": 2146,
+      "sha256": "de9e67fdee4634b936d50459c900c7887c7dd8ea73b04acb9d44f83ec289bfa3",
+      "action": "pending-review",
+      "heading_anchors": [
+        "迁移案例把方法带出工单系统",
+        "mig-01-共享会议室预约",
+        "mig-02-ai制度问答助手",
+        "mig-03-个人资料整理工具"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/00_案例说明.md",
+      "version": "candidate",
+      "bytes": 2689,
+      "sha256": "429772473536f48f2a61b1fda936dac1f09e0f38b20d24c01b816d242e014467",
+      "action": "pending-review",
+      "heading_anchors": [
+        "case-02-招聘助手",
+        "业务线索",
+        "试讲材料怎么用"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/01_模拟材料.md",
+      "version": "candidate",
+      "bytes": 4077,
+      "sha256": "9fb12f959c5e42cf6a0b7720e422479650a82f182565c5e08cdf62bfa3e43593",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手--模拟材料",
+        "r-e01-一位招聘-hr-的开场说法",
+        "r-e02-一次初筛观察",
+        "r-e03-教学授权与结果规则",
+        "r-e04-用人经理的口径",
+        "r-e05-一批记录中的方便样本",
+        "r-e06-jd-更新后的复核记录",
+        "r-req01-练习用功能候选",
+        "r-q01-练习用性能候选"
+      ],
+      "numeric_facts": [
+        "1",
+        "10",
+        "100",
+        "2",
+        "20",
+        "3",
+        "30",
+        "30",
+        "30",
+        "60",
+        "60",
+        "60",
+        "94",
+        "95%"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/02_试讲学员页.md",
+      "version": "candidate",
+      "bytes": 1769,
+      "sha256": "ea8f01610e08bea147df13730a84e0529081381da9a65f13499e06ae16e6a176",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手--三节试讲学员页",
+        "a01--从一句自动刷简历的诉求开始",
+        "a03--三份材料各支持哪一句话",
+        "a07--把打分要快写成可测的要求"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/03_讲评参考.md",
+      "version": "candidate",
+      "bytes": 2649,
+      "sha256": "9631bbee4199392ea82ad12a600f72b9b5422516c534c9075fa07232f90425a0",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手--三节试讲讲评参考",
+        "a01--目标角色需要能力与约束",
+        "a03--样本分母与来源依赖",
+        "a07--分母终点与业务收益"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/04_全课程示例与接力任务.md",
+      "version": "candidate",
+      "bytes": 4486,
+      "sha256": "cb6e861cce6d324b4a47363ebc0590dff1027a0592f34a48998b92bbba09b259",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手--全课程示例与接力任务",
+        "走读用的实例",
+        "一条推荐结果如何被复核",
+        "一条要求和三项验证"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/05_全课学员作答页.md",
+      "version": "candidate",
+      "bytes": 12527,
+      "sha256": "0ae9fa024440b67fa05a6dc756e7e273a59910a397774d831bff9e9cd2877886",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手学员作答页",
+        "l0101",
+        "l0102",
+        "l0103",
+        "l0201",
+        "l0202",
+        "l0203",
+        "l0301",
+        "l0302",
+        "l0303",
+        "l0401",
+        "l0402",
+        "l0403",
+        "l0501",
+        "l0502",
+        "l0503",
+        "l0601",
+        "l0602",
+        "l0603",
+        "l0701",
+        "l0702",
+        "l0703",
+        "l0801",
+        "l0802",
+        "l0803",
+        "l0901",
+        "l0902",
+        "l0903",
+        "l1001",
+        "l1002",
+        "l1003"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/06_全课讲评与反馈样件.md",
+      "version": "candidate",
+      "bytes": 10316,
+      "sha256": "98ce2c3a4ab607a979500ab0fa48c87d9bced79940b06735279c89ef1e84b3d8",
+      "action": "pending-review",
+      "heading_anchors": [
+        "招聘助手逐课讲评",
+        "l0101",
+        "l0102",
+        "l0103",
+        "l0201",
+        "l0202",
+        "l0203",
+        "l0301",
+        "l0302",
+        "l0303",
+        "l0401",
+        "l0402",
+        "l0403",
+        "l0501",
+        "l0502",
+        "l0503",
+        "l0601",
+        "l0602",
+        "l0603",
+        "l0701",
+        "l0702",
+        "l0703",
+        "l0801",
+        "l0802",
+        "l0803",
+        "l0901",
+        "l0902",
+        "l0903",
+        "l1001",
+        "l1002",
+        "l1003",
+        "三份容易被忽略的练习稿"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/07_访谈角色卡.md",
+      "version": "candidate",
+      "bytes": 708,
+      "sha256": "1e9fba7188a752988c34da5b6f93277e9bcc7189293fd2e4f602a661e8ab5b91",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0301-模拟访谈角色卡"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/01_阶段任务.md",
+      "version": "candidate",
+      "bytes": 4091,
+      "sha256": "c2a2a407b78946176ebbd0a3418f413251d9b538020164694aef45d28387582e",
+      "action": "pending-review",
+      "heading_anchors": [
+        "阶段任务与通过条件",
+        "阶段门",
+        "修订机制"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/02_评分量规.md",
+      "version": "candidate",
+      "bytes": 3836,
+      "sha256": "a2e0f47077f85cbab8ef64cba648a207f9fea40de7cbb8d2406051c2b7623c5b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "评分量规与评分校准",
+        "维度与分值",
+        "通过条件",
+        "如何给分",
+        "试点评价"
+      ],
+      "numeric_facts": [
+        "0",
+        "1",
+        "10",
+        "10",
+        "10",
+        "100",
+        "100",
+        "15",
+        "15",
+        "15",
+        "2",
+        "2",
+        "2",
+        "2",
+        "20",
+        "3",
+        "3",
+        "3",
+        "30%",
+        "40%",
+        "5",
+        "70%",
+        "75",
+        "75"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/03_诊断与结课任务.md",
+      "version": "candidate",
+      "bytes": 4545,
+      "sha256": "c77672ae1571f8bed4f9bb2f202880ee6b39da36f992004700e2654b24d64650",
+      "action": "pending-review",
+      "heading_anchors": [
+        "诊断综合与迁移任务",
+        "课前诊断20分钟不计总评",
+        "综合任务case-01需求包",
+        "公开迁移练习mig-01-会议室预约",
+        "结课计分迁移首次释放的等难变式90分钟",
+        "参考分析的使用"
+      ],
+      "numeric_facts": [
+        "00",
+        "00",
+        "00",
+        "00",
+        "08",
+        "09",
+        "18",
+        "2",
+        "20",
+        "20",
+        "25",
+        "30",
+        "30",
+        "30%",
+        "5",
+        "60",
+        "60",
+        "8",
+        "8",
+        "90",
+        "90",
+        "90"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/04_参考答案与讲师指南.md",
+      "version": "candidate",
+      "bytes": 2706,
+      "sha256": "b0b2c84f0ead26efeb9bdb0cc9d7cdc67cc22a772281f0a3e0521e57a4c52286",
+      "action": "pending-review",
+      "heading_anchors": [
+        "参考答案与讲师指南",
+        "诊断任务的合理回答",
+        "主案例的关键判分点",
+        "会议室题的分析边界",
+        "反馈语言",
+        "学术与职业边界"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A01_需求层次图_参考样件.md",
+      "version": "candidate",
+      "bytes": 4497,
+      "sha256": "b803dfcce81df0fd6474d0d77c4ba6011ab43db2c8878478f3ec53e103990f5c",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a01-需求层次图--参考样件与讲评",
+        "第一课--保留原话与修订",
+        "第二课--写出关联及其限度",
+        "第三课--写出一条能被推翻的决定",
+        "常见答案怎么反馈"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A01_需求层次图_学员页.md",
+      "version": "candidate",
+      "bytes": 3252,
+      "sha256": "ad54acd0cf6838766b0edf7e528ffdabb2518a7bfeeddb1988a9d7f5d36fcda5",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a01-需求层次图--学员页",
+        "材料卡-e01--财务经办的开场说法",
+        "材料卡-e03--园区授权规则",
+        "第一课--写出初判并修订",
+        "第二课--把条目连起来",
+        "第三课--比较方案并说明何时改判",
+        "提交前自查"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A02_问题简报_参考样件.md",
+      "version": "candidate",
+      "bytes": 4058,
+      "sha256": "ebc71a6eadced6a586b54122ce0405430e9f75dac6816d71cd2733809c1680c0",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a02-问题简报--参考样件与讲评",
+        "第一课--问题说明",
+        "第二课--参与者与决策",
+        "第三课--范围与成功标准"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A02_问题简报_学员页.md",
+      "version": "candidate",
+      "bytes": 2609,
+      "sha256": "2aefbd61fda7fb39f9d5ca502083d74f6ab791f46d244f31a88126650c4a53af",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a02-问题简报--学员页",
+        "第一课--写一段能调查的问题",
+        "第二课--找到要参加决定的人",
+        "第三课--划边界并定义观察办法",
+        "m03-后修订"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A03_证据台账_参考样件.md",
+      "version": "candidate",
+      "bytes": 4640,
+      "sha256": "e6b29eb7abf021752cab5a22db6764077c574a509b2d65998623b42d4933402d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a03-证据台账--参考样件与讲评",
+        "第一课--一次可核查的访谈",
+        "第二课--台账示例",
+        "第三课--验证优先级和-a02-修订",
+        "g1-讲评"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A03_证据台账_学员页.md",
+      "version": "candidate",
+      "bytes": 3575,
+      "sha256": "28694ccc03cd2589b6ffdb86d5a1d6b09ea60b62696be37d95d1089b155964a2",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a03-证据台账--学员页",
+        "第一课--从最近一次问起",
+        "第二课--对照三份材料",
+        "第三课--保留初判再修订",
+        "交给-w1-与-g1-的材料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A04_业务模型_参考样件.md",
+      "version": "candidate",
+      "bytes": 4005,
+      "sha256": "b34b131998f65e1fbdaebf380b611f94cedc0d1f7f76809f91e7ff3c5cdd229f",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a04-业务模型--参考样件与讲评",
+        "第一课--补上缺号交接",
+        "第二课--状态与字段",
+        "第三课--走读-wo-106"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A04_业务模型_学员页.md",
+      "version": "candidate",
+      "bytes": 3061,
+      "sha256": "c13fa892908da3281bd09baf14af6b791b973b39cd83648c942eaf690b526202",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a04-业务模型--学员页",
+        "第一课--现状和目标各画一遍",
+        "第二课--练习规则卡",
+        "第三课--让同一工单穿过三种模型"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A05_范围决策_参考样件.md",
+      "version": "candidate",
+      "bytes": 3978,
+      "sha256": "4dd18e887509ef7fd91d84e8892a212ea349cfb0de7aa3efb051d33908a520a4",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a05-范围决策--参考样件与讲评",
+        "第一课--同目标下的方案比较",
+        "第二课--顺序与复议",
+        "第三课--首版与验证"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A05_范围决策_学员页.md",
+      "version": "candidate",
+      "bytes": 2219,
+      "sha256": "f7adb35735fef4a602973fce5073d9d288d725eb8f9f5849125750dee798c413",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a05-范围决策--学员页",
+        "第一课--比较两种完整做法",
+        "第二课--先查约束再排优先级",
+        "第三课--划范围和验证办法"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A06_功能需求包_参考样件.md",
+      "version": "candidate",
+      "bytes": 3129,
+      "sha256": "c67a1fc4122f65f42bb41bf1726518ff155e487da33b44306341a0e83403140b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a06-功能需求包--参考样件与讲评",
+        "第一课--形式与粒度",
+        "第二课--功能条目",
+        "第三课--盲读反馈及版本记录"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A06_功能需求包_学员页.md",
+      "version": "candidate",
+      "bytes": 2064,
+      "sha256": "c51890973c65a32cb2b8d8b91124c72187ca82cba116e18192f8bbb8dae174aa",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a06-功能需求包--学员页",
+        "第一课--为不同读者选表达",
+        "第二课--写清具体行为",
+        "第三课--让没看过的人读一遍"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A07_质量与依赖_参考样件.md",
+      "version": "candidate",
+      "bytes": 3443,
+      "sha256": "5dbf51f703368307e93724e71d4c47d6102209d006bf9c12b3cae9ca96ddb1f0",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a07-质量与依赖--参考样件与讲评",
+        "第一课--观察时限达标率",
+        "第二课--字段与接口",
+        "第三课--上线前准备和回退"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A07_质量与依赖_学员页.md",
+      "version": "candidate",
+      "bytes": 1906,
+      "sha256": "3982f0835feda4a8ffb962f24a9bc58836ceaa3dfd78148afd44cc67e314178a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a07-质量与依赖--学员页",
+        "第一课--质量要求怎样测",
+        "第二课--字段访问和接口",
+        "第三课--切换及回退"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A08_评审验收包_参考样件.md",
+      "version": "candidate",
+      "bytes": 4210,
+      "sha256": "c483a1f3fe0f9e3c09bdb02b29cdc79959fe86c8593a25902fb02996389f3ebb",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a08-评审验收包--参考样件与讲评",
+        "第一课--三类检查",
+        "第二课--验收场景表",
+        "第三课--联合评审记录"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A08_评审验收包_学员页.md",
+      "version": "candidate",
+      "bytes": 1892,
+      "sha256": "aff68a96853145402ff26ff2b8e5e3aa2efbcf7b64ba6c5d9e74e736f7c6485a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a08-评审验收包--学员页",
+        "第一课--先说清检查的对象",
+        "第二课--写可复现的例子",
+        "第三课--给评审一个明确结论"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A09_变更影响_参考样件.md",
+      "version": "candidate",
+      "bytes": 4025,
+      "sha256": "0ee36aa1dd0ae2648a745be7862c0982bc4c988d8eb8dd90fb121fc3d6daa23a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a09-变更影响--参考样件与讲评",
+        "第一课--顺着和倒着追",
+        "第二课--cr-01-差异与回归",
+        "第三课--版本状态与决定"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A09_变更影响_学员页.md",
+      "version": "candidate",
+      "bytes": 2083,
+      "sha256": "cc9f4e0d354094112a7b414566ba01da116b7794d7545f188cba433adea341b1",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a09-变更影响--学员页",
+        "第一课--顺查和倒查",
+        "第二课--变更卡与影响",
+        "第三课--给状态变化留记录"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A10_综合交付_参考样件.md",
+      "version": "candidate",
+      "bytes": 4107,
+      "sha256": "563f74e75bb23659f4629022a5cfc2a104aaacee7dab0fb80552ff83ba7243a3",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a10-综合交付--参考样件与讲评",
+        "第一课--试点效果计划",
+        "第二课--公开-mig-01-的方法选择",
+        "第三课--索引与个人答辩"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A10_综合交付_学员页.md",
+      "version": "candidate",
+      "bytes": 2338,
+      "sha256": "b25749e283cebbb682e9b9d38ef701661808c8d71879cf32c6ad206689ca346b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "a10-综合交付--学员页",
+        "第一课--试点效果观察",
+        "第二课--公开-mig-01-的短练习",
+        "第三课--一页索引与答辩记录"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/05_工作模板/T01_问题定义与角色.md",
+      "version": "candidate",
+      "bytes": 918,
+      "sha256": "518dbacab3203c0942a90e10f242c21bbc13e56ab89142d8c2f3596900ac4299",
+      "action": "pending-review",
+      "heading_anchors": [
+        "t01-问题定义与角色",
+        "问题简报"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/05_工作模板/T02_访谈与证据.md",
+      "version": "candidate",
+      "bytes": 1036,
+      "sha256": "39d71d9a702cbf3dbab08e4d5a53445c572860f32bb0dcd384aef0b30100a85d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "t02-访谈与证据",
+        "访谈提纲"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/05_工作模板/T03_业务模型与规则.md",
+      "version": "candidate",
+      "bytes": 1062,
+      "sha256": "483fec7160210029e1f69e57c411f47cd43868584a3cfcb6bf600cde43989fdf",
+      "action": "pending-review",
+      "heading_anchors": [
+        "t03-业务模型与规则",
+        "模型边界"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/05_工作模板/T04_方案与范围.md",
+      "version": "candidate",
+      "bytes": 910,
+      "sha256": "1906a45cf7259810bfa25630ce598271e5d42f46221a481014562c594526e37a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "t04-方案与范围",
+        "可比方案",
+        "决策记录"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/05_工作模板/T05_需求条目.md",
+      "version": "candidate",
+      "bytes": 934,
+      "sha256": "6ad0de0b702c15150330ed1d110d28fdbabfc3edc3499e87532a11787c072ec2",
+      "action": "pending-review",
+      "heading_anchors": [
+        "t05-需求条目",
+        "req-编号-行为名称"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/05_工作模板/T06_质量与依赖.md",
+      "version": "candidate",
+      "bytes": 979,
+      "sha256": "e1da9f54306959f66f5a3d29fb297666303a60db700cff30f8a5f78118ec1949",
+      "action": "pending-review",
+      "heading_anchors": [
+        "t06-质量与依赖"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/05_工作模板/T07_评审与验收.md",
+      "version": "candidate",
+      "bytes": 1077,
+      "sha256": "fef295337c8ae1a9b2f3b7b7297485cc953542fd6f76061235dd4239a15fc270",
+      "action": "pending-review",
+      "heading_anchors": [
+        "t07-评审与验收"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/05_工作模板/T08_追踪变更与效果.md",
+      "version": "candidate",
+      "bytes": 1088,
+      "sha256": "16126e3cfb1e4235088abd879f9c858513712d1b5812a59ff79193be412ae21d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "t08-追踪变更与效果",
+        "变更申请",
+        "效果验证"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/06_AI辅助/01_使用规则.md",
+      "version": "candidate",
+      "bytes": 2004,
+      "sha256": "dbd4045e6f8a21f80af6cef652f070676297204666205d74e1f65f34036bd589",
+      "action": "pending-review",
+      "heading_anchors": [
+        "ai辅助需求工作的使用规则",
+        "输入与输出的最小约定",
+        "人工检查什么",
+        "一次课堂练习",
+        "ai产品需求的额外问题"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/06_AI辅助/02_任务提示词.md",
+      "version": "candidate",
+      "bytes": 3284,
+      "sha256": "1d3e59cdeb8c499a2462459626d9440ccfaee184c01c90688d4f0a1a7acfb9fd",
+      "action": "pending-review",
+      "heading_anchors": [
+        "可复用的ai任务提示词",
+        "p01-整理证据保留不确定性",
+        "p02-生成下一轮追问",
+        "p03-检查业务模型冲突",
+        "p04-评审需求表达",
+        "p05-起草验收场景",
+        "p06-分析变更影响"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/07_参考资料/01_来源登记.md",
+      "version": "candidate",
+      "bytes": 3842,
+      "sha256": "6627df48c74909e5c9e065e6c2c1222487c07833fe0ea25fda952cba2df2411a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "来源登记与使用边界",
+        "来源等级不是结论等级",
+        "版本与访问记录",
+        "原创与引用"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/07_参考资料/02_术语表.md",
+      "version": "candidate",
+      "bytes": 2734,
+      "sha256": "70017fa4bb320a90868995491058946053212150211d9666f17123ff347b19c5",
+      "action": "pending-review",
+      "heading_anchors": [
+        "课程术语表"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/07_参考资料/03_方法选择.md",
+      "version": "candidate",
+      "bytes": 2286,
+      "sha256": "a8a1584bde9b7cb6d780f85dec2973e6f837951f173c8f9b04dd1cb0d7084ad5",
+      "action": "pending-review",
+      "heading_anchors": [
+        "方法选择先看问题再选工具",
+        "裁剪原则"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/08_项目维护/01_内容规范与路线图.md",
+      "version": "candidate",
+      "bytes": 3481,
+      "sha256": "e1dbfed391e542897874f6bdf572bff2bc83c21d46a2184945a4bc20984c2e9b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "内容规范与课程生产路线图",
+        "知识库结构",
+        "内容完成标准",
+        "状态与版本",
+        "生产路线图",
+        "变更流程"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/08_项目维护/02_内容追踪表.csv",
+      "version": "candidate",
+      "bytes": 8720,
+      "sha256": "3c6d3a9fddfaf616e64641d6f77ab9098fc99a0c12391a04a76e6553ef4b7aec",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/08_项目维护/03_验证记录.md",
+      "version": "candidate",
+      "bytes": 7994,
+      "sha256": "0f083098ad53c2dc150cfa74614707a0c3274472f81a84a79280766a7c150bfc",
+      "action": "pending-review",
+      "heading_anchors": [
+        "知识库v10验证记录",
+        "检查范围",
+        "结果记录",
+        "不在本次验证范围",
+        "m01-教材编写走查--2026-11-16",
+        "m02m03-教材编写走查--2026-11-16",
+        "m04m05-教材编写走查--2026-11-16",
+        "m06m08-教材编写走查--2026-11-16",
+        "m09m10-与全课教材走查--2026-11-16",
+        "2026-11-18--v11-draft-文稿与投屏案头验证"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/08_项目维护/04_本次建设计划.md",
+      "version": "candidate",
+      "bytes": 1971,
+      "sha256": "1f39388fbb9f2aef8138194655566e99979621747719857afec1ca62de024e64",
+      "action": "pending-review",
+      "heading_anchors": [
+        "需求工程知识库建设计划",
+        "目标与依据",
+        "工作步骤与验收",
+        "复核重点",
+        "设计判断"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/08_项目维护/05_试讲与开课计划.md",
+      "version": "candidate",
+      "bytes": 4443,
+      "sha256": "132a3c5938abc9ff8e0112770ddb2459e92e7733afdd4cfde5719be33fe4d67e",
+      "action": "pending-review",
+      "heading_anchors": [
+        "需求工程课程试讲与开课计划",
+        "第-1-周先派三件事",
+        "两次决定分别看什么"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/08_项目维护/06_逐课编辑问题与处置.md",
+      "version": "candidate",
+      "bytes": 12089,
+      "sha256": "24e1106c12d5b7b80e84f0b37eb2d86d7396b62fc2990f2cbecec0b6e1b549ad",
+      "action": "pending-review",
+      "heading_anchors": [
+        "逐课编辑问题与处置"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/08_项目维护/07_讲稿与投屏对照.md",
+      "version": "candidate",
+      "bytes": 8942,
+      "sha256": "4f4d1be653ccf5ad5e7b1bd353d1ec7a507db28c5592d57a163e858663667c60",
+      "action": "pending-review",
+      "heading_anchors": [
+        "30-课讲稿与投屏对照"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/08_项目维护/08_表达约定与样稿对照.md",
+      "version": "candidate",
+      "bytes": 2016,
+      "sha256": "dfcf7a66fce5e9b7e2bf4cc072e5e14f95d2c6cf167f6097bcb05364dc620db7",
+      "action": "pending-review",
+      "heading_anchors": [
+        "讲稿表达约定与三段样稿对照"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/08_项目维护/09_试讲观察与记录表.md",
+      "version": "candidate",
+      "bytes": 1126,
+      "sha256": "6ae574a676ed3b80463985ccd45d5352196393383d03f9c461461f27ea99712d",
+      "action": "pending-review",
+      "heading_anchors": [
+        "三节试讲观察与记录表"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/HTML试讲材料设计规范.md",
+      "version": "candidate",
+      "bytes": 5263,
+      "sha256": "e341fd539ab40cbaf7c83b46b65abb779c27ddcb2e41f401efa40d7a0af37906",
+      "action": "pending-review",
+      "heading_anchors": [
+        "html-试讲材料设计规范与制作计划",
+        "1-从定稿讲稿出发",
+        "2-版式与交互约定",
+        "3-讲稿与现有课件的同步顺序",
+        "4-试讲前逐项核对"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/S01-拆解招聘诉求.html",
+      "version": "candidate",
+      "bytes": 26715,
+      "sha256": "3f1b75f60c44c0c23bc01127169e800a926641a4fa481cf32d1af13fa210abe1",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/S02-判读简历证据.html",
+      "version": "candidate",
+      "bytes": 27975,
+      "sha256": "e420652f45f7878b533a52280e468d43d71d6b438ea4e2809b5b26242a61b65a",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/S03-验收筛查性能.html",
+      "version": "candidate",
+      "bytes": 29020,
+      "sha256": "5c379812d8c3b0b5fc69fb6a18d9954f85bdbcf6b3160545570739388e4d56f6",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/requirement-engineering-demo.html",
+      "version": "candidate",
+      "bytes": 24199,
+      "sha256": "68fb10c760bc1e314834992ef620d51de6d4c6b5b998ba0f73ef0c63b6703310",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M01/L01.02.html",
+      "version": "candidate",
+      "bytes": 26207,
+      "sha256": "ed85dfdb5356299b8bb0d55a0c506c4a808ee4495e92fc991f7d71d68ce3d7ea",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M01/L01.03.html",
+      "version": "candidate",
+      "bytes": 25940,
+      "sha256": "18d11cbf847c8ddffb67cc4c4116f7c21fdb08c82c3a0bc320bbe2c5147e8e9a",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M02/L02.01.html",
+      "version": "candidate",
+      "bytes": 26025,
+      "sha256": "8fe7a251e20d314042409a5c832112f1d59f9323c5545e475b28b1218ee10ca0",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M02/L02.02.html",
+      "version": "candidate",
+      "bytes": 26417,
+      "sha256": "1686ef693a7c880573df31b0a82cfeb0e5d4c2c9d51af843134554ca7dfca46d",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M02/L02.03.html",
+      "version": "candidate",
+      "bytes": 26546,
+      "sha256": "312965592a3c4307bd59d04b9ea31c0128338a944d8e96c2309e87502353f89f",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M03/L03.01.html",
+      "version": "candidate",
+      "bytes": 26169,
+      "sha256": "3fb2c76568e23fbb34566a42580f33f87876cc7a5b73bbaed3aa150e860ddafd",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M03/L03.03.html",
+      "version": "candidate",
+      "bytes": 26501,
+      "sha256": "9ea51ee5e5a07069157c9b7a4edc9d289d1db781821a802d1a22cee2e5f94f88",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M04/L04.01.html",
+      "version": "candidate",
+      "bytes": 26387,
+      "sha256": "6c5b9476fbf39e63a35fe6300fc1591df9e2db6c3c018474718a6df36b122083",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M04/L04.02.html",
+      "version": "candidate",
+      "bytes": 26594,
+      "sha256": "ec65b9ccc3e0b85f3cd434027948c1cb2eb78c0e1b7d74c8dff245d59e015809",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M04/L04.03.html",
+      "version": "candidate",
+      "bytes": 26798,
+      "sha256": "5d80cb7a6cc522f289c39620c3dfee11c44b1d254b63dcf2059829c4791e85a5",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M05/L05.01.html",
+      "version": "candidate",
+      "bytes": 26176,
+      "sha256": "6b9b6590130298dd30b72fd9bfbb3804400377f284012f346988ddd7bfec3efc",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M05/L05.02.html",
+      "version": "candidate",
+      "bytes": 25461,
+      "sha256": "5ad37b0e1c51c419c6cc79b47b36fa377840e971cc6fb9a3a368e52e7c44f71a",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M05/L05.03.html",
+      "version": "candidate",
+      "bytes": 26445,
+      "sha256": "63757d780b75b83f70c3c2dbc7e5523f003d5afc52f244dd3e7141e105d6ef6f",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M06/L06.01.html",
+      "version": "candidate",
+      "bytes": 26255,
+      "sha256": "d28f0db945d14374090e72c29b8d357ac54631cecb98db99a3a628269b75ef52",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M06/L06.02.html",
+      "version": "candidate",
+      "bytes": 26342,
+      "sha256": "2f4191f5f68f58b502fd9eb5912b4d720dfd3f3c43e1df1aa2e0508eb0d98aff",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M06/L06.03.html",
+      "version": "candidate",
+      "bytes": 26498,
+      "sha256": "4ad4611a3a889c111f9aa8323200cb53b0b8769f6fbce0e066a73b168caf80c2",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M07/L07.02.html",
+      "version": "candidate",
+      "bytes": 26356,
+      "sha256": "7972c1057bc5ebb0142bc52a3ae7341699633ff83994ac2055d999effeb55ec7",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M07/L07.03.html",
+      "version": "candidate",
+      "bytes": 26475,
+      "sha256": "2c72561686e1529cf1edfe0f0a144ed6643493cb5cc4bb3cf3dca6dd90cef2e8",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M08/L08.01.html",
+      "version": "candidate",
+      "bytes": 26191,
+      "sha256": "240dac7bc54f0731852d324a9abe0f2ac3bfee26ab5cdd76db439db2f565d00b",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M08/L08.02.html",
+      "version": "candidate",
+      "bytes": 26169,
+      "sha256": "fd6bf0eaa06bf2bbc3cd5d21860fbe7c441cc9ea1f994f0feb309ba4eea659c5",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M08/L08.03.html",
+      "version": "candidate",
+      "bytes": 26481,
+      "sha256": "14d1d8b1f9d74fbc177700208e24b02859fae81273ccddaeb1a6afbd94e23c79",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M09/L09.01.html",
+      "version": "candidate",
+      "bytes": 25900,
+      "sha256": "2936a3b071e4ce981387f5931acb16b9a8c6bec10f02743ac9b35216a60d995c",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M09/L09.02.html",
+      "version": "candidate",
+      "bytes": 25999,
+      "sha256": "e594f21f99944e4b0f11256b94a783fb1ee46bb6e00b496fce4d557c7d410f73",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M09/L09.03.html",
+      "version": "candidate",
+      "bytes": 26110,
+      "sha256": "769c7b2a0029b530202445faf3d4eba471ad8dfd20ec3db2f607d2ec47685de4",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M10/L10.01.html",
+      "version": "candidate",
+      "bytes": 26297,
+      "sha256": "bc15fb63383a2e57dd0129977bcd88ce3ba2af753b53b16af7820d0f870ff16b",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M10/L10.02.html",
+      "version": "candidate",
+      "bytes": 24433,
+      "sha256": "9e2b99422b0555332ee2f49210c38fa859c0cc4c7c24fb4d4f10dd71fea4b0df",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/M10/L10.03.html",
+      "version": "candidate",
+      "bytes": 26352,
+      "sha256": "d8311d33c7fa1557ae56474c37ad6209d605bb59ed4fd30dab99a25be94d3c68",
+      "action": "pending-review"
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/全课程/README.md",
+      "version": "candidate",
+      "bytes": 6724,
+      "sha256": "748729cc2594d5bcade926c1e6301f3aa033e46d6e71a4dfa9d4203dd1f16fa2",
+      "action": "pending-review",
+      "heading_anchors": [
+        "需求工程--全课程-html-试讲课件",
+        "投屏准备",
+        "m01-需求本质与层次",
+        "m02-目标范围与干系人",
+        "m03-获取证据与不确定性",
+        "m04-业务建模与规则",
+        "m05-方案比较与优先级",
+        "m06-功能需求表达",
+        "m07-质量数据与过渡",
+        "m08-需求确认与验收",
+        "m09-追踪基线与变更",
+        "m10-效果评价与迁移"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/课件使用与逐页安排.md",
+      "version": "candidate",
+      "bytes": 3681,
+      "sha256": "116703354fd857d4756f4032fd901ec52b43ae7b70c215ae4ae1389617d8a395",
+      "action": "pending-review",
+      "heading_anchors": [
+        "三节样课投屏与逐页安排",
+        "s01--l0101-一句诉求里有几层意思",
+        "s02--l0302-观察记录和数据怎样互相校验",
+        "s03--l0701-把快稳好用变成条件"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/README.md",
+      "version": "candidate",
+      "bytes": 2074,
+      "sha256": "4c0ac43547a9038bf42603173b952b515aafc48c3e3f71525ec9eaec86dadcaa",
+      "action": "pending-review",
+      "heading_anchors": [
+        "三节样课",
+        "html-试讲材料"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/S01_一句导出诉求的拆解.md",
+      "version": "candidate",
+      "bytes": 267,
+      "sha256": "abd3947b0426afe3f9c10ffcf60195a576b4e8ea4340115c20e3d62cb66b8803",
+      "action": "pending-review",
+      "heading_anchors": [
+        "s01-从一句自动刷简历的诉求开始"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/S02_三份材料的证据核对.md",
+      "version": "candidate",
+      "bytes": 196,
+      "sha256": "d626326dbb5cd9371aaada9686bc6a0ee7b4bd9c0f4349bda38c41b809844e81",
+      "action": "pending-review",
+      "heading_anchors": [
+        "s02-三份材料的证据核对"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/09_样课/S03_把快一点写清楚.md",
+      "version": "candidate",
+      "bytes": 217,
+      "sha256": "cfc9155f636284ed74ca4d7787720457e553b80310a0989a730fa40683c17fa7",
+      "action": "pending-review",
+      "heading_anchors": [
+        "s03-把快一点写成可讨论可验证的要求"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M01/L01.01_一句诉求里有几层意思.md",
+      "version": "candidate",
+      "bytes": 4315,
+      "sha256": "13d2ae7e1a9f479b0bed8fb9a05fd76c568fbd8e787152de03f6a60d70c863cd",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0101-一句诉求里有几层意思",
+        "00000300　一句诉求里-有几层意思",
+        "03000500　她说过什么我们加了什么",
+        "05000900　目标需要能力和约束",
+        "09001300　一条授权规则会改掉哪一行",
+        "13002000　把判断写清再请同伴追问",
+        "20002300　假如有人写低于-60-分自动淘汰",
+        "23002500　写两句带走一项待查问题",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M01/L01.02_从业务目标走到系统要求.md",
+      "version": "candidate",
+      "bytes": 3189,
+      "sha256": "ee1a0b230a8b35904c657a4871515861792dcd34191d19be4bfa5981c8c77976",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0102-从业务目标走到系统要求",
+        "00000300　从业务目标走到系统要求",
+        "03000800　每条关系都要解释为什么成立",
+        "08001300　有分数却仍需回到详情找证据",
+        "13002000　在-a01-上补两条能解释的关系",
+        "20002400　把功能收益和过渡条件分别写清",
+        "24002500　交出-a01-中最需验证的一条箭头找谁看什么什么结果会改变判断",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M01/L01.03_需求分析中的事实与判断.md",
+      "version": "candidate",
+      "bytes": 3031,
+      "sha256": "3363f8b82583d355abe1794ac2ca48989805ca77183616826e9860f8a87be02b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0103-需求分析中的事实与判断",
+        "00000300　需求分析中的事实与判断",
+        "03000700　把需要设计和证明分开",
+        "07001300　什么观察会让你改选",
+        "13002000　完成-a01-的暂定判断",
+        "20002400　让决定有条件让效果有检查",
+        "24002500　提交-a01并写一句下一次要请-hr-演示的具体工作",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M02/L02.01_把问题写到可以开始调查.md",
+      "version": "candidate",
+      "bytes": 2822,
+      "sha256": "077892f700b8086a0ae0fe788ef19e668160b06288a8fa8e135a4a98216076e7",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0201-把问题写到可以开始调查",
+        "00000300　把问题写到可以开始调查",
+        "03000800　问题写到可回查的动作",
+        "08001300　把一句效率低改成四行简报",
+        "13002000　写-a02-的现状段",
+        "20002400　一句话里保留观察的边界",
+        "24002500　提交修订前后各一句以及一条能开始调查的问题",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M02/L02.02_找到真正需要参与决策的人.md",
+      "version": "candidate",
+      "bytes": 2881,
+      "sha256": "506ef68615114e554dc4283dbe9620c81a6595f51fd00af08a53560a2158df52",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0202-找到真正需要参与决策的人",
+        "00000300　找到真正需要参与决策的人",
+        "03000800　谁知道谁执行谁能确认",
+        "08001300　一句待核对需要谁参与才能落地",
+        "13002000　给-a02-补一张角色小表",
+        "20002400　把拍板二字拆成具体决定",
+        "24002500　写下你为-a02-新增的一位角色以及没有他就不能确认的一件事",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M02/L02.03_界定范围和成功标准.md",
+      "version": "candidate",
+      "bytes": 2906,
+      "sha256": "4772881627d9197afa9e7a9711ad00617142cbc6b9976a9644d0d8979f354af1",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0203-界定范围和成功标准",
+        "00000300　界定范围和成功标准",
+        "03000800　先确定任务起止再讨论有用到什么程度",
+        "08001300　让一次试点的结果可以解释",
+        "13002000　完成-a02-的范围和指标栏",
+        "20002400　把成功标准写到能检查的位置",
+        "24002500　提交-a02-初版标出下一步最先要查的一个条件及提供证据的人",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M03/L03.01_访谈怎样问到具体经历.md",
+      "version": "candidate",
+      "bytes": 3534,
+      "sha256": "c6f17bd79deb3c3f6a86b0881466bd0ac9d66e16dbc3075707d9facf7c2b5ef7",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0301-访谈怎样问到具体经历",
+        "00000300　访谈怎样问到具体经历",
+        "03000900　沿着一次经历问下去",
+        "09001300　把原话与解释分列",
+        "13002000　交一条能继续查的访谈记录",
+        "20002400　问题问到了动作吗",
+        "24002500　提交你的最佳追问并写它准备核实哪个动作",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M03/L03.02_观察记录和数据怎样互相校验.md",
+      "version": "candidate",
+      "bytes": 3427,
+      "sha256": "e207b0028797688093870b0e1efaad484cc724106b69abc20fbaf5766165d13a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0302-观察记录和数据怎样互相校验",
+        "00000300　五份简历记录能说明什么",
+        "03000900　分母一变问题也变了",
+        "09001100　三份材料各支持哪一句话",
+        "11001300　cv-102-的空白出现在哪里",
+        "13002000　写三条可回查的证据台账",
+        "20002300　为结论写清证据的边界",
+        "23002500　交一条判断再交一个核查动作",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M03/L03.03_如何处理暂时不知道的事情.md",
+      "version": "candidate",
+      "bytes": 3049,
+      "sha256": "ca796420e01bd154f0bdb391a0309b268bb21ac5ca44a0d7c01c53b6d0c0c92a",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0303-如何处理暂时不知道的事情",
+        "00000300　如何处理暂时不知道的事情",
+        "03000800　优先查会改变决定的未知",
+        "08001300　先问旧结果依据哪版-jd",
+        "13002000　保留改判并给调查排顺序",
+        "20002400　把不知道写成下一步",
+        "24002500　交一条改判记录标明保留收窄或暂缓以及依据",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M04/L04.01_用流程看见交接与返工.md",
+      "version": "candidate",
+      "bytes": 2798,
+      "sha256": "5996c3df2af5e7cc839bcf7a2f08b15cc44128f62e4be87d05de6cc20b3eaed4",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0401-用流程看见交接与返工",
+        "00000300　用流程看见交接与返工",
+        "03000700　按责任画流程按材料定边界",
+        "07001300　一条主路两条不同的异常",
+        "13002000　画出可走读的-a04-流程",
+        "20002400　沿箭头能找到下一位吗",
+        "24002500　提交一条人工交接两条异常去向以及一个待确认点",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M04/L04.02_状态数据与规则怎样互相约束.md",
+      "version": "candidate",
+      "bytes": 2813,
+      "sha256": "89dc2f1bb67aeed97cee3b87eb5bcbb846cbee60661035f41390f4720687b450",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0402-状态数据与规则怎样互相约束",
+        "00000300　状态数据与规则怎样互相约束",
+        "03000800　状态先找对象再找事件",
+        "08001300　用-cv-104-分开事实与候选转换",
+        "13002000　填两类状态与一个版本字段",
+        "20002400　状态名不能替代业务判断",
+        "24002500　提交一个应拒绝的状态转换以及对应-jd-版本应写在哪里",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M04/L04.03_模型如何帮助发现遗漏.md",
+      "version": "candidate",
+      "bytes": 2726,
+      "sha256": "c95eaffb51dadf60cc51bc55674ddb1b252a27f0fe70da52d826efec36f8e69b",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0403-模型如何帮助发现遗漏",
+        "00000300　模型如何帮助发现遗漏",
+        "03000800　让一个实例穿过三份模型",
+        "08001300　cv-101-两条路径的演算",
+        "13002000　提交两次走读和一个冲突",
+        "20002400　模型一致用户才读得懂结果",
+        "24002500　交两行走读结果和一个必须由业务角色确认的版本问题",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M05/L05.01_同一目标可以怎样实现.md",
+      "version": "candidate",
+      "bytes": 2717,
+      "sha256": "118fe9ee7e8fcd4985e263be100db69c4d90efc5cc19164f9ffb5fa0fbe1a006",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0501-同一目标可以怎样实现",
+        "00000300　同一目标可以怎样实现",
+        "03000800　比较完整做法先统一任务",
+        "08001300　同一批初筛三种候选怎么比",
+        "13002000　给-a05-写三案比较",
+        "20002400　把方案名展开成实际工作",
+        "24002500　提交-a05-三案比较并标出一项可能改变选择的待核条件",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M05/L05.02_优先级怎样从意见变成决策.md",
+      "version": "candidate",
+      "bytes": 3220,
+      "sha256": "aefac84dc06e5e1bb53bb2754b334440cee76fa2090b097b5add088ef656fbf2",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0502-优先级怎样从意见变成决策",
+        "00000300　优先级怎样从意见变成决策",
+        "03000700　先过约束再排能取舍的工作",
+        "07001300　自动收集暂时排第几",
+        "13002000　给-a05-补上理由与复议条件",
+        "20002400　排序要留下可复查的判断",
+        "24002500　提交一项必要条件一条依赖和一项复议触发证据",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M05/L05.03_把范围切成能验证的首版.md",
+      "version": "candidate",
+      "bytes": 2712,
+      "sha256": "26fab15b974831536791b94f94b52d6611210e2f65edf104771d5958f93884d8",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0503-把范围切成能验证的首版",
+        "00000300　把范围切成能验证的首版",
+        "03000800　用完整任务定义最小范围",
+        "08001300　cv-201-的首版到哪里结束",
+        "13002000　完成-a05-的首版边界",
+        "20002400　首版小也要能解释结果",
+        "24002500　提交-a05三案比较暂选范围决定角色和复议条件",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M06/L06.01_选择合适的表达粒度.md",
+      "version": "candidate",
+      "bytes": 2654,
+      "sha256": "ecfd0c066277b92657fc6d498927560b772b7ed96783c94d6a1df339910131dc",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0601-选择合适的表达粒度",
+        "00000300　选择合适的表达粒度",
+        "03000800　让不同表达各回答一个问题",
+        "08001300　把-r-req01-拆到能复核",
+        "13002000　搭建-a06-的需求结构",
+        "20002400　粒度是否帮助读者判断",
+        "24002500　提交三种表达选择和一条可追踪的-r-req01-草稿",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M06/L06.02_把正常路径和异常写清楚.md",
+      "version": "candidate",
+      "bytes": 2681,
+      "sha256": "86c1cc350ce64a94343a811773262e5a79b5daa1429e5d5cc34c550b99960e75",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0602-把正常路径和异常写清楚",
+        "00000300　把正常路径和异常写清楚",
+        "03000700　把前提结果和下一步一起写",
+        "07001300　同一结果页四张场景卡",
+        "13002000　为-a06-补三条可区分的路径",
+        "20002400　用用户动作检查分支",
+        "24002500　提交-a06-的正常路径三条异常和一个待确认行为",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M06/L06.03_让需求能被共同评审.md",
+      "version": "candidate",
+      "bytes": 2711,
+      "sha256": "cb19bef3277b1c295b909d6a3e84a0a0118fe4895e6a4816bd5d8ed082277749",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0603-让需求能被共同评审",
+        "00000300　让需求能被共同评审",
+        "03000700　让读者凭文档独立推结果",
+        "07001300　cv-101-遇到-jd-v2-后怎样盲读",
+        "13002000　交换-a06不做口头补充",
+        "20002400　评审结论要能被下一位读者复查",
+        "24002500　提交-a06-更新版一项改动依据和一个仍待核实的问题",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M07/L07.01_把快稳好用变成条件.md",
+      "version": "candidate",
+      "bytes": 3798,
+      "sha256": "35cbfbf4773884c4198c5322040b7ed15e53e299feeb2ffac36bf3ecfbeb34ae",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0701-把快稳好用变成条件",
+        "00000300　把要快写成-可验收的要求",
+        "03000600　从哪儿计时测多少批",
+        "06000800　四组任务哪些该进分母",
+        "08001000　同一份台账两种比例",
+        "10001300　提交-50-份简历怎么处理",
+        "13002000　写一条别人能复现的质量要求",
+        "20002300　出分很快hr-还要翻回去吗",
+        "23002500　下次要观察哪项业务结果",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M07/L07.02_数据权限和接口也是业务需求.md",
+      "version": "candidate",
+      "bytes": 2770,
+      "sha256": "28fab9ca7d6557db75a5e3243f2dd99817c6b6a02c9dc087ee0e977baf041170",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0702-数据权限和接口也是业务需求",
+        "00000300　数据权限和接口也是业务需求",
+        "03000800　数据字典要能解释一次业务动作",
+        "08001300　同一岗位的四种数据情境",
+        "13002000　补齐-a07-的三类依赖",
+        "20002400　用异常检查字典是否能用",
+        "24002500　提交一个字段规则一条权限判断和一项待确认的接口行为",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M07/L07.03_上线前有哪些临时但必要的要求.md",
+      "version": "candidate",
+      "bytes": 2781,
+      "sha256": "505c1fad067269502d35d50df9a913d5d70de1d7152533aa9cbb6723c8768824",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0703-上线前有哪些临时但必要的要求",
+        "00000300　上线前有哪些临时但必要的要求",
+        "03000800　把准备运行和恢复分别写清",
+        "08001300　给手动指定的首版做准备",
+        "13002000　写一张能执行的试点清单",
+        "20002400　完成标准必须可以被检查",
+        "24002500　交两项准备一个未决阻断和一条完整的暂停替代恢复路径",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M08/L08.01_检查写得对也检查需不需要.md",
+      "version": "candidate",
+      "bytes": 2728,
+      "sha256": "fc4b2a3b8cdb2947e53559ae3c85aee279cdb1daee68c8b7949c85cca11f0d08",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0801-检查写得对也检查需不需要",
+        "00000300　检查写得对也检查需不需要",
+        "03000800　三类检查各回答一个问题",
+        "08001300　用-cv-201-找出理由的短板",
+        "13002000　为同一需求写三行检查计划",
+        "20002400　让通过结论带上证据范围",
+        "24002500　提交三类检查各一项并写出目前还不能宣布通过的那一项",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M08/L08.02_用实例写出可观察的验收条件.md",
+      "version": "candidate",
+      "bytes": 2747,
+      "sha256": "8f8ab643bbd044eeb8582cb875be7e04d05796df5e7639947d5249e8f753d2a3",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0802-用实例写出可观察的验收条件",
+        "00000300　用实例写出可观察的验收条件",
+        "03000700　让前提动作结果连起来",
+        "07001300　同一份简历的三组可复现实例",
+        "13002000　写三组给定操作期望",
+        "20002400　验收结果要能被另一个人核对",
+        "24002500　提交三条可复现场景并标出一项尚需确认的验收条件",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M08/L08.03_组织一次有结论的联合评审.md",
+      "version": "candidate",
+      "bytes": 2829,
+      "sha256": "3ca280563539093369060c9ff94b5f74ea91e88ae4428bc34361ab80666b7545",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0803-组织一次有结论的联合评审",
+        "00000300　组织一次有结论的联合评审",
+        "03000800　先走实例再决定问题去向",
+        "08001300　给两个问题各安排一个去向",
+        "13002000　演一轮七分钟短评审",
+        "20002400　检查结论能否指导下一步",
+        "24002500　提交-a08-的评审版本结论和一项复审范围附未决事项的责任与证据",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M09/L09.01_让需求的来龙去脉可查.md",
+      "version": "candidate",
+      "bytes": 2540,
+      "sha256": "55ffa09a6b92796e9dec8e9e3bcc24ed3d8258d7d763e317f510b47bfe68c8db",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0901-让需求的来龙去脉可查",
+        "00000300　让需求的来龙去脉可查",
+        "03000800　追踪关系要回答一个问题",
+        "08001300　一条理由的前后出处",
+        "13002000　给-a09-补两条可回查的关系",
+        "20002400　用连接解释为何复核",
+        "24002500　交一条完整链一项仍缺的关系和负责查找的角色",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M09/L09.02_变更影响如何分析.md",
+      "version": "candidate",
+      "bytes": 2646,
+      "sha256": "cc6c10327d4b6303388b6d8dad383fcd8b687f78959c85b080db5f33d7b8a0f5",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0902-变更影响如何分析",
+        "00000300　变更影响如何分析",
+        "03000800　先说明差异再估计工作",
+        "08001300　把一句-jd-修改展开成影响表",
+        "13002000　完成一页-jd-变更单",
+        "20002400　保留的是什么重做的是什么",
+        "24002500　交一项暂定决定两条重测路径和一项尚未确认的发布条件",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M09/L09.03_基线和版本怎样支持协作.md",
+      "version": "candidate",
+      "bytes": 2663,
+      "sha256": "8f140e207f1657a39b4c8fa8324bc32c64fd79d9755c49669154b352e1507bc5",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l0903-基线和版本怎样支持协作",
+        "00000300　基线和版本怎样支持协作",
+        "03000800　内容版本与工作状态各记一项",
+        "08001300　拟一张能区分新旧结果的基线表",
+        "13002000　把版本与状态写进-a09",
+        "20002400　能回到当时也能说明现在",
+        "24002500　交一条版本记录一项当前状态和下一次改变状态所需的证据",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M10/L10.01_做完以后怎样知道有用.md",
+      "version": "candidate",
+      "bytes": 2772,
+      "sha256": "658658d2ab95338f77e3889936bab86abe3fa7aa88eadc1b8f490ea9d29fdf3f",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l1001-做完以后怎样知道有用",
+        "00000300　做完以后怎样知道有用",
+        "03000800　把技术输出使用和工作效果分开",
+        "08001300　设计一个可比较的小规模观察",
+        "13002000　给-a10-写三层测量计划",
+        "20002400　报告发生了什么再解释为什么",
+        "24002500　交一项基线获取动作一项限制和一个会改变下一步的结果",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M10/L10.02_把方法迁移到陌生业务.md",
+      "version": "candidate",
+      "bytes": 2973,
+      "sha256": "7006ca17e9b4c89e7c045847d46348c92e9cb6ddec71c5f946a62ad4fde140c3",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l1002-把方法迁移到陌生业务",
+        "00000300　把方法迁移到陌生业务",
+        "03000800　为一个判断选一张表",
+        "08001300　访客预约怎样处理",
+        "13002000　用七分钟写一版短方案",
+        "20002400　规则变化影响了哪里",
+        "24002500　交一个迁移方法一个重验假设和一项不再沿用的招聘设置",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M10/L10.03_交付一个经得起追问的需求包.md",
+      "version": "candidate",
+      "bytes": 2795,
+      "sha256": "efd2909b8f33b67eff6e36d35615cf9b71e75778d6a4a143b860146a3c074550",
+      "action": "pending-review",
+      "heading_anchors": [
+        "l1003-交付一个经得起追问的需求包",
+        "00000300　交付一个经得起追问的需求包",
+        "03000800　用一条链交代决定与局限",
+        "08001300　用推荐理由走一遍交付",
+        "13002000　两人完成一轮短答与修订",
+        "20002400　交付证据不靠功能清单撑场",
+        "24002500　交可定位的索引一项可复核决定和一项仍需取得的证据",
+        "课堂提交"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/CHANGELOG.md",
+      "version": "candidate",
+      "bytes": 2069,
+      "sha256": "d738e6b1c61e922f1c7b30638af1fba044a39dc828205df35b8b26b0c06d016c",
+      "action": "pending-review",
+      "heading_anchors": [
+        "版本记录",
+        "v11-draft--2026-11-18",
+        "试讲案例更新--招聘助手--2026-11-16",
+        "教材制作--m09m10--2026-11-16",
+        "教材制作--m06m08--2026-11-16",
+        "教材制作--m04m05--2026-11-16",
+        "教材制作--m02m03--2026-11-16",
+        "教材制作--m01--2026-11-16",
+        "10--2026-11-16"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/课程知识库/README.md",
+      "version": "candidate",
+      "bytes": 6809,
+      "sha256": "5c4b27b0f130834c19d8b1d6fdde88aef3a1cbadb8b3cd5f5ab4a9bae18afa8f",
+      "action": "pending-review",
+      "heading_anchors": [
+        "requirement-better--需求工程课程知识库",
+        "从这里开始",
+        "本版交付与边界",
+        "为什么这样组织",
+        "知识导航",
+        "使用与维护"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/需求工程课程_你的待办与试讲计划.md",
+      "version": "candidate",
+      "bytes": 3579,
+      "sha256": "75f88297fac998498cfb007a20498ca4b2b737d4321a910b298f7331b3b067a0",
+      "action": "pending-review",
+      "heading_anchors": [
+        "需求工程课程--你的待办与试讲计划",
+        "现在有-10-分钟",
+        "有半小时再走一次",
+        "可以排试讲时",
+        "临近开班时做两项决定"
+      ]
+    },
+    {
+      "path": "11_文稿优化候选版_v1.1/需求工程课程_文稿优化与内容深化方案_v1.0.md",
+      "version": "candidate",
+      "bytes": 23706,
+      "sha256": "a5a8774794929648b11f24a4bf80f420a71695e928d7ac2da257706485d25f3f",
+      "action": "pending-review",
+      "heading_anchors": [
+        "需求工程课程文稿优化方案",
+        "从能照着讲到愿意听跟得上用得出",
+        "1-这段时间先推进什么",
+        "2-当前稿件的诊断",
+        "21-这次看了哪些材料",
+        "3-后续优化方向",
+        "4-十个模块分别往哪里做深",
+        "5-呼吸感与真人感怎样落到文字上",
+        "51-四种可直接使用的编辑动作",
+        "52-一段具体改写示范",
+        "53-判断过程的示意",
+        "6-制作批次与交付",
+        "7-没时间试讲时怎样检查进展",
+        "8-本轮验收标准与停止条件",
+        "9-配套材料怎样整理",
+        "10-下一轮最先完成的工作",
+        "资料依据"
+      ]
+    }
+  ]
+}

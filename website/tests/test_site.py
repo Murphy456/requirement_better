@@ -41,6 +41,40 @@ class Page(HTMLParser):
 
 
 class ReadingSite(unittest.TestCase):
+    def test_system_course_titles_open_thirty_complete_lessons(self):
+        index = Page(BUILD / 'course/index.html')
+        for module in range(1, 11):
+            for lesson in range(1, 4):
+                route = f'course/lessons/L{module:02}.{lesson:02}/index.html'
+                self.assertEqual(1, index.links.count(BASE + route.removesuffix('index.html')))
+                self.assertTrue((BUILD / route).exists())
+        lesson = Page(BUILD / 'course/lessons/L06.02/index.html')
+        text = ''.join(lesson.text)
+        self.assertIn('把正常路径和异常写清楚', text)
+        self.assertIn('方案与规格', text)
+        self.assertIn('旧申请留作失败记录', text)
+        self.assertIn('本课用到的材料', text)
+        self.assertIn('A-001',text)
+        evidence=Page(BUILD / 'course/lessons/L03.02/index.html')
+        self.assertIn('抽样复核销售日报',''.join(evidence.text))
+
+    def test_revised_lecture_keeps_its_distinct_retry_rule_and_direct_material_links(self):
+        page = Page(BUILD / 'course/revisions/L06.02/index.html')
+        text = ''.join(page.article_text)
+        self.assertIn('重试语义待确认', text)
+        self.assertNotIn('旧申请留作失败记录', text)
+        self.assertIn(BASE + 'course/lessons/L06.02/', page.links)
+        exercise = Page(BUILD / '11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A10_综合交付_学员页.html')
+        self.assertTrue(any('03_%E8%AF%8A%E6%96%AD%E4%B8%8E%E7%BB%93%E8%AF%BE%E4%BB%BB%E5%8A%A1.html#' in ref for ref in exercise.links))
+
+    def test_transfer_lesson_contains_the_actual_office_opening_hours(self):
+        for version in ['lessons','revisions']:
+            page=Page(BUILD / f'course/{version}/L10.02/index.html')
+            text=''.join(page.text)
+            self.assertIn('09:00—18:00',text)
+            self.assertIn('08:00—20:00',text)
+            self.assertIn('重要访客预约不得因未签到而自动释放',text)
+
     def test_home_lists_all_twelve_articles_and_stages_without_intro_hops(self):
         home = Page(BUILD / 'index.html')
         for number, stage in enumerate(['明确问题', '调查分析', '明确问题', '调查分析',
