@@ -1,6 +1,6 @@
 ---
 topic: G02
-version: "1.0"
+version: "1.1"
 status: unpublished-draft
 source: ../source.md
 reading: ../article.html
@@ -19,7 +19,7 @@ checks: ../验收记录.md
 
 ## 转述三遍，仍可能只有一个源
 
-一个 HR 的说法被纪要、周报和 AI 摘要反复引用，不能算成四份独立经历。
+一个 招聘专员 的说法被纪要、周报和 AI 摘要反复引用，不能算成四份独立经历。
 
 遇到冲突，先核对对象、任务、时点与状态定义；没有版本依据，就保留待核，不凭文件看起来正式来选真相。
 

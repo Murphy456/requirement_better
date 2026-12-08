@@ -22,8 +22,8 @@ module.exports = {
       logo: {alt: '', src: 'favicon.svg'},
       items: [
         {to: '/categories/', label: '领域分类', position: 'left'},
-        {to: '/topics/', label: '全部专题', position: 'left'},
-        {to: '/resources/', label: '案例与模板', position: 'left'},
+        {to: '/topics/', label: '全部文章', position: 'left'},
+        {to: '/resources/', label: '模板与图片', position: 'left'},
         {to: '/overview/', label: '课程概览', position: 'right'},
         {href: 'https://github.com/Murphy456/requirement_better', label: 'GitHub', position: 'right'},
       ],
@@ -32,11 +32,11 @@ module.exports = {
       style: 'light',
       links: [{title: '需求工程', items: [
         {label: '领域分类', to: '/categories/'},
-        {label: '全部专题', to: '/topics/'},
-        {label: '案例与模板', to: '/resources/'},
+        {label: '全部文章', to: '/topics/'},
+        {label: '模板与图片', to: '/resources/'},
         {label: '课程概览', to: '/overview/'},
       ]}],
-      copyright: '案例为教学模拟。内容交付、网站发布与真实读者效果分别记录。',
+      copyright: '需求工程实战指南 · 案例为教学模拟',
     },
   },
 };

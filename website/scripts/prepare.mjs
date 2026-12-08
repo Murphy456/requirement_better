@@ -32,6 +32,7 @@ function source(rel) {
 const href = rel => baseUrl + rel.split('/').map(encodeURIComponent).join('/');
 const blobHref = rel => repoUrl + '/blob/main/' + rel.split('/').map(encodeURIComponent).join('/');
 const plans = readJson(guide + '/topics.json');
+const stages = new Set(['明确问题', '调查分析', '方案与规格', '验证交付', '持续改进', '全程适用']);
 const modules = readJson(guide + '/modules.json');
 const config = readJson('website/catalog.json');
 if (Object.hasOwn(config, 'enabledTopics')) throw Error('enabledTopics is not a publication filter; register prepared topics only');
@@ -61,6 +62,7 @@ const categories = modules.map(module => ({
 const published = new Set([guide + '/index.html', 'course-map.html']);
 const topics = plans.map(plan => {
   if (!plan.title?.trim() || !plan.question?.trim()) throw Error('Missing title or question: ' + plan.id);
+  if (!stages.has(plan.stage)) throw Error('Unknown work stage: ' + plan.id);
   for (const id of [...(plan.background || []), ...(plan.continue || [])]) {
     if (!topicIds.has(id)) throw Error('Unknown related topic: ' + id);
   }
@@ -85,7 +87,7 @@ const topics = plans.map(plan => {
     return {purpose: card.purpose, url: href(folder + '/' + card.png), file: card.png};
   });
   return {
-    id: plan.id, title: plan.title, question: plan.question,
+    id: plan.id, title: plan.title, question: plan.question, stage: plan.stage,
     summary: $('.deck').first().text(), primary,
     relatedCategories: memberships.filter(id => id !== primary),
     background: plan.background || [], continue: plan.continue || [],
@@ -114,6 +116,9 @@ for (const rel of [...published].sort()) {
     continue;
   }
   const $ = load(original.toString('utf8'));
+  if (rel === guide + '/index.html') {
+    $('head').append($('<meta http-equiv="refresh">').attr('content', '0;url=' + baseUrl));
+  }
   $('[href], [src]').each((_, el) => {
     for (const attr of ['href', 'src']) {
       const ref = $(el).attr(attr);
@@ -122,7 +127,9 @@ for (const rel of [...published].sort()) {
       const target = decodeURIComponent(parsed.pathname).replace(/^\//, '');
       const suffix = parsed.search + parsed.hash;
       if (published.has(target)) {
-        $(el).attr(attr, href(target) + suffix);
+        const navigation = target === guide + '/index.html';
+        const destinationTopic = navigation && topics.find(t => '#' + t.id === parsed.hash);
+        $(el).attr(attr, destinationTopic ? destinationTopic.article : navigation ? baseUrl + suffix : href(target) + suffix);
       } else {
         source(target);
         if (attr === 'src') throw Error('Asset outside publishing list: ' + target);
@@ -134,8 +141,23 @@ for (const rel of [...published].sort()) {
   const topic = topics.find(t => rel === guide + '/topics/' + t.id + '/article.html');
   const nav = $('<nav class="reading-site-nav" aria-label="阅读站导航"></nav>');
   nav.append($('<a>阅读首页</a>').attr('href', baseUrl));
-  nav.append($('<a>领域分类</a>').attr('href', baseUrl + 'categories/'));
-  if (topic) nav.append($('<a>专题介绍</a>').attr('href', baseUrl + 'topics/' + topic.id + '/'));
+  nav.append($('<a>全部文章</a>').attr('href', baseUrl + '#modules'));
+  if (topic) {
+    const category = categories.find(c => c.id === topic.primary);
+    nav.append($('<a></a>').text(category.title).attr('href', baseUrl + 'categories/' + category.id + '/'));
+    $('.frame > nav.top').remove();
+    const related = $('<aside class="reading-materials" aria-label="配套资料"><h2>配套资料与延伸阅读</h2></aside>');
+    for (const template of templates.filter(t => t.categories.includes(topic.primary))) {
+      related.append($('<p></p>').append($('<a></a>').text(template.title + '（Markdown）').attr('href', template.url).attr('download', template.file)));
+    }
+    related.append($('<p></p>').append($('<a>查看本文配套图片</a>').attr('href', topic.images)));
+    const ids = [...new Set([...topic.background, ...topic.continue])];
+    for (const id of ids) {
+      const next = topics.find(t => t.id === id);
+      related.append($('<p></p>').append($('<a></a>').text(next.title).attr('href', next.article)));
+    }
+    $('article').after(related);
+  }
   $('body').prepend(nav);
   $('head').append($('<link rel="stylesheet">').attr('href', baseUrl + 'reader.css'));
   fs.writeFileSync(dest, $.html());
@@ -145,7 +167,7 @@ if (!sourceCommit) {
   try { sourceCommit = execFileSync('git', ['rev-parse', 'HEAD'], {cwd: root, encoding: 'utf8'}).trim(); }
   catch { sourceCommit = 'local'; }
 }
-const taskIndex = fs.readFileSync(source('08_项目维护/课程改版/静态阅读站/任务索引.md'), 'utf8');
+const taskIndex = fs.readFileSync(source('08_项目维护/课程改版/公开内容可读性优化/任务索引.md'), 'utf8');
 const progress = taskIndex.split('\n').filter(line => /^\| T\d+ \|/.test(line)).map(line => {
   const cells = line.split('|').slice(1, -1).map(x => x.trim());
   const match = cells[1].match(/^\[#(\d+)\]\(([^)]+)\)\s+(.+)$/);

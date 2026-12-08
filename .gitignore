@@ -2,7 +2,7 @@
 Thumbs.db
 .obsidian/workspace*.json
 .obsidian/cache/
-node_modules/
+node_modules
 website/build/
 website/.docusaurus/
 website/.generated/

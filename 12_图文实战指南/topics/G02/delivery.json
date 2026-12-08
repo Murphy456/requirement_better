@@ -1,29 +1,30 @@
 {
   "id": "G02",
-  "version": "1.0",
-  "edition": "2026-12-02",
+  "version": "1.1",
+  "edition": "2026-12-08",
   "source_hashes": {
-    "source.md": "41fa7748afda25acb13525027b02daf77a43364aa0b210051a8020d3772736f4",
+    "source.md": "aee9a120595261bcef31f4e72ce089b2c79439893b2b77987216f951fe239381",
     "diagrams.json": "d0d2366999d53a08b373d1c7d92b98e49628f24b62bbf3be492d3853567c268b",
-    "cards.json": "0be28bc4956c50df9f1d6a39a099c2dd1357d3d1f1b12a99fb0904f4a21fd8f5"
+    "cards.json": "0122fac7a4f0d2494dcc70957c2e4e28c09207b5ef3923b146e9d8abb500ce8b"
   },
   "build_hashes": {
-    "tools/build.py": "3f52cad394802c4b46c41946400e2c746bb5fd8bda6eaaf7de95b65bfb4ddf08",
+    "tools/build.py": "dc848d8d63851dcd28ddd18c192cbf1a1413973cfd70f01b40f80240aeaafb2f",
     "tools/markdown.mjs": "fc0f87bf9ab78e7640804b5a295bbb2bde9f195cb01f00b7a99b768721aba824",
     "tools/style.css": "a2e7d4616cc384be94efdd411ce333858b0b25e120790e00dbf73a398f503873",
-    "topics.json": "8a4dbcdbb5ac49321443323a600271d6dbdba4590d89bd305e6c7856b010febd",
-    "modules.json": "93703ea71336608c4679432ca4e2465b0a08d66b4d6037bd3ef0c2c93246cd63"
+    "topics.json": "40b95b96f849449e1a64a60337cf56316daf4caedc3e650955e5b05a986e0033",
+    "modules.json": "93703ea71336608c4679432ca4e2465b0a08d66b4d6037bd3ef0c2c93246cd63",
+    "../website/catalog.json": "794114617b0712caa8ec3edff622c0d5e6726849ec3f3e56706dcb60f6a0a787"
   },
   "artifact_hashes": {
-    "article.html": "6dc72ea5a51240abd794ed87925f2fa20b93eb7fdb8bc41de20c94e75fee286b",
-    "images.html": "d746a3e6f6a920c63da5ca343cb71f06e6946a6c6ac74cdd76bd0d5c3d46a394",
+    "article.html": "7b3977cf6277070853a293413d34f367508f80c594ff5d13ddb8f1028475b4b9",
+    "images.html": "eea23f6f10378ee1f076afc3c0ab2556714c2e9c87ac3ddce091401a42cec951",
     "assets/inquiry.svg": "cc5665f65fbae10ad7e7232ba97556b40dea890f516631bffc3ba35847a44e65",
-    "channels/wechat.md": "ce9e173cb7e144ca878473593f71b41c010e67c3975c5febd3236803bc89c27c",
-    "channels/xiaohongshu.md": "d2e3f968e7d74e4e8038fc8a7c8f10ce2b4ebd71bc6634fa68dc886ecdcefbb6",
-    "channels/x.md": "7023b5d4aa3a94689c418c355d6a66ba0fdcbe7f4912d7a4213cdf229047e1e7",
-    "cards/summary-03.html": "faa2d6ebf5ef63737fa5fa912cf1ec5d27d1473f26f7bf37a92b543499cbab33",
-    "cards/summary-01.html": "d5292e964a9053135dd01d026d3a3edb7b77181398ac4e5482bfd54e319a00d0",
-    "cards/summary-02.html": "a9d9e1f6f0ed75d129fde8fba1810caa85ae0e0d4ed18448bca1ee7eb8de309c"
+    "channels/wechat.md": "0b3dc3e4923e2339d900cfcda8afee432c176fe3bb74b73638d75fbf1829717a",
+    "channels/xiaohongshu.md": "6cb7d21560f9e7a31e426195b547908f8c02b4f166d8036056d177a1676c5a66",
+    "channels/x.md": "9e31621c7e47a5137c055ab47d1b404595fa6f4caa0e2176f098832fb47dadc7",
+    "cards/summary-03.html": "021bc6ab3a7b2fca46b4442e5c4b1af3d5693215c667524d4fceaf9261c394e3",
+    "cards/summary-01.html": "92d5cc04516159dde8528eeab78377378d0d70e37fc240b8d866e3c90177a554",
+    "cards/summary-02.html": "cb6b1dd9277ca7f0f74ab2bc7dac3f1be1a3e337156fb4e010a014ce72570fa7"
   },
   "reading": "article.html",
   "images": "images.html",

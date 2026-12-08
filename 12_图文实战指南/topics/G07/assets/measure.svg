@@ -9,8 +9,8 @@
 <polyline points="600,440 600,530 545,530 545,620" fill="none" stroke="#53716a" stroke-width="3"/>
 <polygon points="545,620 551.0,606.0 539.0,606.0" fill="#53716a"/>
 <rect x="200" y="40" width="320" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="360.0" y="84.36000000000001" text-anchor="middle" font-size="28">100 批有效且已受理</text>
-<text x="360.0" y="123.56" text-anchor="middle" font-size="28">统一起点与负载</text>
+<text x="360.0" y="85.12" text-anchor="middle" font-size="26">100 批有效且已受理</text>
+<text x="360.0" y="121.52000000000001" text-anchor="middle" font-size="26">统一起点与负载</text>
 <rect x="20" y="330" width="320" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="180.0" y="374.35999999999996" text-anchor="middle" font-size="28">30秒内完整可用</text>
 <text x="180.0" y="413.55999999999995" text-anchor="middle" font-size="28">94 批</text>

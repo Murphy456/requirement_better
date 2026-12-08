@@ -6,98 +6,98 @@
     {
       "file": "cards/summary-01.png",
       "width": 1080,
-      "height": 1044,
-      "html_sha256": "17098b19069b0c0657996cd0f61c35205fbc3b045ed2860cf77d6e76586d27d0",
-      "png_sha256": "b2691622a6abe9402e64b905f70932b45130c7f106ecbd1e85af7801cbea3ba0",
-      "text_characters": 184
+      "height": 1099,
+      "html_sha256": "6e095db9d749865ab9f27b8756d54789412a1deaa679d81a45f74afa497137d8",
+      "png_sha256": "23ff0f39eec0e09211d8202441143c3d916f59e8212f471b553b2dcfcb09d0e0",
+      "text_characters": 186
     },
     {
       "file": "cards/summary-02.png",
       "width": 1080,
       "height": 963,
-      "html_sha256": "c36c62a05f1561d5944c62b0b1c18c2f73be7c667ef7eccaf99fedd9a8ffc59f",
-      "png_sha256": "4233f25ecb31ee3ea7ff557b1c286f84250ad15df881ba2de67db7c1cd631ff7",
-      "text_characters": 169
+      "html_sha256": "6227b6bd0fa6371ffb54b8dffb0747a8e2b7bda09465ee39492dc41f8f16a15f",
+      "png_sha256": "b568aabe79a2cb27fcfcf9182d1514f742eaf95a949d0e122e6e8ff2c08d77dc",
+      "text_characters": 172
     },
     {
       "file": "cards/summary-03.png",
       "width": 1080,
-      "height": 1063,
-      "html_sha256": "658cb0a4611eee6dba3c0f1609ff1d2ac856beaaeed3e8c77a115e3798f08e99",
-      "png_sha256": "4950071066964fb07787c679541158fd90757d971bd00f18305de82fa1debf1a",
-      "text_characters": 187
+      "height": 1118,
+      "html_sha256": "1c811b4084d06ff00c3592961e2a4df6567bb4cb6a5fb470f7eb3101c345d65b",
+      "png_sha256": "8962c94fd721b8dc2d9da0bf680bf99dc26c4bfd00ebc9287aa604314655d3df",
+      "text_characters": 192
     },
     {
       "file": "cards/full-01.png",
       "width": 1080,
       "height": 1070,
-      "html_sha256": "5812f40ace88bf8270f99fd14a5f4442687ef32a6f6de5fa0ea28ac043f1be20",
-      "png_sha256": "88c83e9f9e0975f72af62eeb8637046a73cb7c74e7e2d1c61e7504534ea4d8bd",
-      "text_characters": 181
+      "html_sha256": "9818cd232ffa774c9b545ef9fa4dacfaaa95267275b2b84a17dc82001f5f908b",
+      "png_sha256": "ef107f0fe5e3999a0258b9318890b39f5696dd7074cd149b95787f153d646709",
+      "text_characters": 180
     },
     {
       "file": "cards/full-02.png",
       "width": 1080,
-      "height": 3131,
-      "html_sha256": "44a0418ce6d4ed6a1b69e0371ff6ff78e3492c6c25e637221d09673a94fa54f5",
-      "png_sha256": "8ed97970d66c836ae472ef2a82a79321631e6110489cf0748d7f6464391fbb93",
-      "text_characters": 667
+      "height": 3197,
+      "html_sha256": "974bd7bfe7c6e8cf827889d89372e2b987a34cea57a569d8c8d5f8b3b7bf786b",
+      "png_sha256": "5d2592b1d8368920090b90adb81bf26d2e2aac6f1d82d13fc0d9df65e04172b8",
+      "text_characters": 638
     },
     {
       "file": "cards/full-03.png",
       "width": 1080,
       "height": 3361,
-      "html_sha256": "ab1055a72c35a28d1dcf99b90982dd4a138837440cbc9cbb402bbce65e3add48",
-      "png_sha256": "a3da149143407da89593fa16d0bc109a537e151ae004ee03d705a369ed32d31b",
-      "text_characters": 408
+      "html_sha256": "4fa154f78d1860ef4bbad9d1a0d72b5bc148df74ba0887cb7a95f6e3db08645a",
+      "png_sha256": "a5ad8c1d4d6cc1c0bef4aa3a5679cf5cec4ed51169ed1a9aa96e7ebc802d64e8",
+      "text_characters": 413
     },
     {
       "file": "cards/full-04.png",
       "width": 1080,
-      "height": 5830,
-      "html_sha256": "dedf7fb5a3479a15b6492e3de3ff281cb503e538d10f69da63683acc60fb2db0",
-      "png_sha256": "97108e81b32e95cc750256abc060ffebcb50652bbf45e468ed4e76123795029f",
-      "text_characters": 1293
+      "height": 6110,
+      "html_sha256": "f96c2e2d872adf309e2fcf5e1e4d0e0e03ed1e59edf10dc0fddad3dd25f03621",
+      "png_sha256": "b373cfb2bc7c4b157821a6b92caffc1adb1aa84c5bcd23d8244a3611b61cccf1",
+      "text_characters": 1306
     },
     {
       "file": "cards/full-05.png",
       "width": 1080,
-      "height": 3322,
-      "html_sha256": "f911ba5fe01d08833f9eece201d0754b27a80d14e09915b241f466086db05136",
-      "png_sha256": "7bfb3f68ee2403d9c69038cae7e42b623c3fdf9ab0e4f5f0070afe3e9713b01a",
+      "height": 3566,
+      "html_sha256": "fe3820ccb0e698bca08cae3a514f4915545a5fee2e2e201f2cdf06bb06fff2ec",
+      "png_sha256": "43fa9bba7759afb3d5c4db3ab460249a32320052c85fbe26c5ccc5248c929b28",
       "text_characters": 453
     },
     {
       "file": "cards/full-06.png",
       "width": 1080,
-      "height": 3283,
-      "html_sha256": "06e6abddb764260bc8225f84c6e5fbae0019da507700049318468efafdc01030",
-      "png_sha256": "4ad81b6ca444f256ef40a95c0f8ecabeb6c01f61d2d1e8a8a8f8246dae4ee9da",
-      "text_characters": 717
+      "height": 3481,
+      "html_sha256": "5b20bd4bad191b332db6ce3551a93078f58605e93c84aed29b4de40f4e024bcf",
+      "png_sha256": "24a202665f932057277a8d9db2d2f43bb10dcfb0643b0f170ffcc4c109e1e078",
+      "text_characters": 711
     },
     {
       "file": "cards/full-07.png",
       "width": 1080,
       "height": 1800,
-      "html_sha256": "0c05215ff236a46fcbb689fcf0bb7d2b0dfd113b23685b7f0129f5329ea8302c",
-      "png_sha256": "850eba860827c34e35ad80aff71ddfc3f0067fa0a4897e88ea842166d7d29293",
-      "text_characters": 358
+      "html_sha256": "9f9c5765af7d97220b5291c42b1e14c2bd8edca73b7d1c3407cfc3103adc651f",
+      "png_sha256": "19a5761453889ba6cf5bbbf8f643bd9d0b5abf73fd8c81550532a2ba1261d89f",
+      "text_characters": 357
     },
     {
       "file": "cards/full-08.png",
       "width": 1080,
       "height": 2871,
-      "html_sha256": "bdc308e4ca98a107d03b1b61ad510ea603934d1580c7d1646adf50edd356ec3a",
-      "png_sha256": "390c980965628f5e01056f17576e077949bae390e926b2e0b6b4aae20f0d8c51",
-      "text_characters": 509
+      "html_sha256": "187162eda8e6f7184292c0dd4090e55add667e26a66847120a1f383b604ab59f",
+      "png_sha256": "c8786e54daf0d2d829eee055ca6b5059bd48d48b27b4bd5725389463d0585269",
+      "text_characters": 511
     },
     {
       "file": "cards/full-09.png",
       "width": 1080,
-      "height": 1370,
-      "html_sha256": "1fb1066d7dafd6b911b993c89561c7b3b48efb03eb19d5c8a4b12c1c647e18b1",
-      "png_sha256": "6700b573ccbf22dcaff0880eb1357bf49aa99ead0531ad1664ca9f3ef5d80a3c",
-      "text_characters": 286
+      "height": 962,
+      "html_sha256": "78509cf0a91a6f623ec3466d17773a8c47a51011d0c8210680eb0b47d563e0e1",
+      "png_sha256": "a1c5fc4a3bcd03576170a35e400f9ee8cb021aafb4e35429ca7ceed03df25f0f",
+      "text_characters": 179
     }
   ],
   "browser_checked": false,

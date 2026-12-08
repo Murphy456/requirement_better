@@ -1,6 +1,6 @@
 ---
 topic: G03
-version: "1.0"
+version: "1.1"
 status: unpublished-draft
 source: ../source.md
 reading: ../article.html
@@ -19,7 +19,7 @@ checks: ../验收记录.md
 
 ## 范围外，也要有人接住
 
-暂不自动选入，就留下 HR 手选；暂不自动补证，就需要核查接手人与容量。
+暂不自动选入，就留下 招聘专员 手选；暂不自动补证，就需要核查接手人与容量。
 
 把接手人、代价与无人承担时的暂停条件一并写进决定；尚未确认就留待办，不假造批准。
 

@@ -4,16 +4,16 @@
 article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-height:1.5;margin:54px 0 20px;padding-top:16px;border-top:1px solid var(--line);font-family:"Noto Serif CJK SC",serif}article h3{font-size:21px;line-height:1.6;margin:30px 0 10px}p{margin:16px 0}strong{font-weight:750}blockquote{margin:24px 0;padding:4px 23px;border-left:3px solid var(--orange);background:#f6ebe2}ul,ol{padding-left:1.5em}li{margin:9px 0}code{background:#e9eeea;padding:2px 5px;border-radius:3px;font-size:.9em;overflow-wrap:anywhere}pre{overflow:auto;padding:20px;background:#e9eeea}figure{margin:32px 0;padding:16px 8px;background:#fffdfa;border:1px solid var(--line);border-radius:10px}figure svg{display:block;width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);line-height:1.7;padding:10px 14px 0}.table-wrap{overflow:auto;margin:28px 0;border:1px solid var(--line);border-radius:8px;background:#fffefa}table{width:100%;border-collapse:collapse;line-height:1.7;font-size:15px}th,td{vertical-align:top;text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);min-width:115px}th{background:var(--tint);font-weight:750}tr:last-child td{border-bottom:0}details{border:1px solid #b8cfc1;background:#fffefa;padding:20px;border-radius:9px;margin:28px 0}summary{font-weight:750;color:var(--accent);cursor:pointer}details[open] summary{margin-bottom:20px}.toc{background:#eeeee7;border-radius:8px;padding:16px 22px;margin:0 0 38px;font-size:14px}.toc summary{color:var(--muted)}.toc ol{margin:10px 0}.footer{padding:26px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer a{margin-right:16px}.topic-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.topic{padding:24px;background:#fffefa;border:1px solid var(--line);border-radius:9px;scroll-margin-top:20px}.topic h2{font-size:21px;line-height:1.6;margin:7px 0}.topic p{font-size:15px;color:var(--muted)}.status{font-size:12px;color:var(--accent)}.planned{color:#746c5b}.module-index{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;font-size:15px}.module-index>div{border-bottom:1px solid var(--line);padding:14px 0}.card-page{width:1080px;margin:0;background:var(--paper);font-size:31px;line-height:1.8}.card{width:1080px;padding:65px 72px 48px;background:var(--paper)}.card article{font-size:44px}.card h1{font-size:64px}.card h2{font-size:56px;margin:28px 0 26px;border-top:0;padding-top:0}.card h3{font-size:48px}.card p{margin:24px 0}.card .eyebrow{font-size:19px}.card .meta,.card .footer,.card figcaption{font-size:20px}.card table{font-size:40px}.card td,.card th{min-width:0;padding:16px 12px}.card .table-wrap{overflow:visible}.card details{display:block}.card details>summary{list-style:none}.card .summary-body{font-size:48px}.card .note{font-size:28px;color:var(--muted);margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.card .number{font-size:19px;color:var(--muted);float:right}.card-page .deck{font-size:30px}.card-page li{margin:18px 0}.card-page figure{padding:15px}
 @media(max-width:600px){body{font-size:17px;line-height:1.95}.frame{width:calc(100% - 36px)}.top{font-size:12px;padding:16px 0}header{padding-top:34px}.meta{font-size:11px}.subtitle{font-size:18px!important}.deck{padding:12px 15px;font-size:16px}.topic-list,.module-index{grid-template-columns:1fr}figure{padding:8px 0;margin:26px 0}figcaption{font-size:12px}table{font-size:14px}th,td{padding:11px 12px;min-width:120px}.toc{padding:15px 18px}article h2{margin-top:40px}details{padding:16px}}
 @media print{.top,.toc,.footer{display:none}body{background:white}header{padding-top:0}details{break-inside:avoid}figure,table{break-inside:avoid}}
-</style></head><body><div class="frame"><nav class="top"><a href="../../index.html">← 工作问题导航</a><a href="../../index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G10</div><h1>只改一句话，会影响哪些地方</h1><div class="subtitle">找到受影响的判断，也找到可以不重来的部分。</div><div class="meta"><span>G10 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">从JD的一处变化顺查与倒查要求、证据和验收，比较版本固定与暂停重提，留下生效及回归范围。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">先写差异，别先报几天能改完</a></li><li><a href="#part-2">链接要能解释为什么连</a></li><li><a href="#part-3">历史、在途和新任务，分开作决定</a></li><li><a href="#part-4">分清确定影响与待查影响</a></li><li><a href="#part-5">回归要回答原先会错在哪里</a></li><li><a href="#part-6">换一句变化，自己找节点</a></li><li><a href="#part-7">来源与后续用途</a></li></ol></details><article><p>“只是把岗位要求改一句话，结果跟着刷新就行。”这句话可能同时改了证据标准、历史解释和正在运行的任务。界面上的一句话很短，需要重新确认的判断却不一定少。</p>
-<p>本篇引用已完成的<a href="../G06/article.html#part-4">G06要求</a>与<a href="../G09/article.html#acceptance-g09">G09候选验收</a>，保留原文档的编号和口径，不再复制一套“最新版”让它们各自演变。</p>
+</style></head><body><div class="frame"><nav class="top"><a href="../../index.html">← 工作问题导航</a><a href="../../index.html#modules">体系索引</a></nav><header><div class="eyebrow">需求工程实战指南</div><h1>只改一句话，会影响哪些地方</h1><div class="subtitle">找到受影响的判断，也找到可以不重来的部分。</div><div class="meta"><span>工作阶段：持续改进</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">从JD的一处变化顺查与倒查要求、证据和验收，比较版本固定与暂停重提，留下生效及回归范围。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">先写差异，别先报几天能改完</a></li><li><a href="#part-2">链接要能解释为什么连</a></li><li><a href="#part-3">历史、在途和新任务，分开作决定</a></li><li><a href="#part-4">分清确定影响与待查影响</a></li><li><a href="#part-5">回归要回答原先会错在哪里</a></li><li><a href="#part-6">选做：换一句变化，自己找节点</a></li><li><a href="#part-7">来源与延伸阅读</a></li></ol></details><article><p>“只是把岗位要求改一句话，结果跟着刷新就行。”这句话可能同时改了证据标准、历史解释和正在运行的任务。界面上的一句话很短，需要重新确认的判断却不一定少。</p>
+<p>本篇沿一个招聘场景讨论变更：助手依据选定的岗位说明比对简历，信息不足时标待核，查看历史仍保留当时依据，重新比对需要明确发起。现在用人经理想细化岗位要求，我们要确认哪些判断会受影响。需求表达和验收方法分别见<a href="../G06/article.html">《把需求写到别人能独立使用》</a>与<a href="../G09/article.html">《用样件验证需要，组织有结论的评审》</a>，本篇会给出当前分析需要的内容。</p>
 <h2 id="part-1">先写差异，别先报几天能改完</h2>
-<p>R-E06中，用人经理<strong>准备</strong>把JD v1的“有核验业务数据的经历”改为v2的“有定位并解释报表口径差异的经历”。CV-101已有片段只说“对活动报表做过逐项核验”。原料没有说明v2已经发布，更没有新版分数。</p>
+<p>岗位说明更新后的复核记录中，用人经理<strong>准备</strong>把岗位说明初版的“有核验业务数据的经历”改为修订版的“有定位并解释报表口径差异的经历”。简历甲已有片段只说“对活动报表做过逐项核验”。材料没有说明修订版已经发布，更没有新版分数。</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
 <th>对照项</th>
-<th>v1与已有依据</th>
-<th>v2提议引出的变化</th>
+<th>初版与已有依据</th>
+<th>修订版提议引出的变化</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -22,25 +22,25 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <td>需定位并解释口径差异，不能只改标题仍沿旧参考</td>
 </tr>
 <tr>
-<td>CV-101的原片段</td>
+<td>简历甲的原片段</td>
 <td>能讨论是否有核验经历</td>
 <td>未说明定位原因或解释差异，不能自动当作新要求的支持</td>
 </tr>
 <tr>
-<td>CV-201@r1/r2教学例</td>
-<td>v1下支持60/待核40，或在r2条件下支持100/待核0</td>
-<td>数字只属v1教学权重；v2的证据强度、权重、阈值均未定，不照搬旧分</td>
+<td>示例简历（材料初版）/材料补证版教学例</td>
+<td>初版下支持60/待核40，或在材料补证版条件下支持100/待核0</td>
+<td>数字只属初版教学权重；修订版的证据强度、权重、阈值均未定，不照搬旧分</td>
 </tr>
 <tr>
 <td>历史、在途、新任务</td>
-<td>原结果可解释当时依据，受理任务已记录所选JD</td>
+<td>原结果可解释当时依据，受理任务已记录所选岗位说明</td>
 <td>需要分别定义何时采用新标准，而非一个“自动最新”解决全部</td>
 </tr>
 </tbody></table></div>
-<p>以下增加 <strong>D-G10-01 变更分析情境</strong>：假设岗位负责人正在讨论v2的生效时点 t_eff；受理在t_eff之前、仍运行的任务记T-old；t_eff之后的新任务记T-new。时点只是比较符号，不是真实发布记录。</p>
+<p>以下增加 <strong>标准变更演练</strong>：假设岗位负责人正在讨论修订版的生效时刻；受理在新标准生效时刻之前、仍运行的任务记生效前已受理的任务；新标准生效时刻之后的新任务记生效后新受理的任务。时点只是比较符号，不是真实发布记录。</p>
 <h2 id="part-2">链接要能解释为什么连</h2>
 <p><a id="trace-g10"></a></p>
-<p><strong>TRACE-G10-01</strong>保留实际存在的课程样件。F/BR指G06，REQ/AC指G09；“本次影响”是分析，不代表已获批准。</p>
+<p><strong>变更关系表</strong>保留实际存在的课程样件。下表对应具体功能要求、共享规则和验收场景；“本次影响”是分析，不代表已获批准。</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
@@ -50,28 +50,28 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 </thead>
 <tbody><tr>
-<td>R-E04想看到经历原文，缺信息先待核</td>
-<td><a href="../G06/article.html#part-4">G06 F02/F04、BR02/03</a> → <a href="../G09/article.html#req-g09-01">G09 REQ01、AC02</a>，当前v1/r1</td>
-<td>解释支持状态与核查线索为何需要；v2变更后须重审新条目的支持参考和待问内容</td>
+<td>用人经理的要求想看到经历原文，缺信息先待核</td>
+<td><a href="../G06/article.html#part-4">《把需求写到别人能独立使用》交付条目结果/留下人工复核依据、缺证与教学评分规则</a> → <a href="../G09/article.html#req-g09-01">《用样件验证需要，组织有结论的评审》待核线索要求、缺证场景</a>，当前初版/材料初版</td>
+<td>解释支持状态与核查线索为何需要；修订版变更后须重审新条目的支持参考和待问内容</td>
 </tr>
 <tr>
-<td>R-E06的新旧标准问题，结果引用JD与材料版本</td>
-<td>G06 F05/F06、BR04 → <a href="../G09/article.html#acceptance-g09">G09 REQ02、AC05</a></td>
+<td>岗位说明更新后的复核记录的新旧标准问题，结果引用岗位说明与材料版本</td>
+<td>《把需求写到别人能独立使用》读取历史结果/明确发起重评、版本与重试规则 → <a href="../G09/article.html#acceptance-g09">《用样件验证需要，组织有结论的评审》重评版本提示要求、明确重评场景</a></td>
 <td>读历史与明确重评是两种动作；新标准增加生效选择，不能静默覆盖旧依据</td>
 </tr>
 <tr>
-<td>F01受理时记录JD，G04批次/结果引用所选版本</td>
-<td>G06 F01/BR04 → G09 AC03及本篇AC-G10-02/03</td>
+<td>受理批次受理时记录岗位说明，《让流程、状态与数据讲同一件事》批次/结果引用所选版本</td>
+<td>《把需求写到别人能独立使用》受理批次/版本与重试规则 → 《用样件验证需要，组织有结论的评审》读取失败场景及本篇按旧版完成与暂停重提两种场景</td>
 <td>判断任务是否运行与判断采用哪版规则分开；在途策略必须可追溯</td>
 </tr>
 <tr>
-<td>固定JD条目与参考材料</td>
-<td><a href="../G07/article.html">G07 MEAS-G07-01</a> → <a href="../G11/article.html#observations-g11">G11质量与效果记录</a></td>
+<td>固定岗位说明条目与参考材料</td>
+<td><a href="../G07/article.html">《快、稳、理由正确，分别怎样检查》技术与内容测量卡</a> → <a href="../G11/article.html#observations-g11">《交付之后，怎样判断工作真的改善》质量与效果记录</a></td>
 <td>参考口径变了，内容计数与前后效果可能不再可比，旧读数仍保留版本</td>
 </tr>
 </tbody></table></div>
-<p>从R-E06顺查：新条目→支持参考→F02与待核线索→AC02及新增v2例子；再沿结果版本查F05/F06与AC05。从AC02倒查：它为什么禁止“缺证=不满足”？回到F02/F04、BR02/03及R-E04，而非因为测试人员喜欢这个写法。</p>
-<p>倒查能发现某个场景没有来源，顺查能发现某项变化没落到检查。并不是所有条款都来自访谈：当前授权是R-E03的教学约束，也可直接产生F05和撤权场景。关系表应保留理由、版本和材料位置，不只互贴编号。</p>
+<p>从岗位说明更新后的复核记录顺查：新条目→支持参考→交付条目结果与待核线索→缺证场景及新增修订版例子；再沿结果版本查读取历史结果/明确发起重评与明确重评场景。从缺证场景倒查：它为什么禁止“缺证=不满足”？回到交付条目结果/留下人工复核依据、缺证与教学评分规则及用人经理的要求，而非因为测试人员喜欢这个写法。</p>
+<p>倒查能发现某个场景没有来源，顺查能发现某项变化没落到检查。并不是所有条款都来自访谈：当前授权是授权与使用规则的教学约束，也可直接产生读取历史结果和撤权场景。关系表应保留理由、版本和材料位置，不只互贴编号。</p>
 <h2 id="part-3">历史、在途和新任务，分开作决定</h2>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
@@ -82,25 +82,25 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 </thead>
 <tbody><tr>
-<td>已存在的v1结果</td>
-<td>保留当时材料/JD与依据；有当前权时可读，撤权后再开拒绝</td>
+<td>已存在的初版结果</td>
+<td>保留当时材料/岗位说明与依据；有当前权时可读，撤权后再开拒绝</td>
 <td>是否提示存在新标准、是否提供重评便利，不把历史改成新分</td>
 </tr>
 <tr>
-<td>T-old，受理时选v1且仍运行</td>
+<td>生效前已受理的任务，受理时选初版且仍运行</td>
 <td>有已记录的输入版本，不能让同一结果悄悄换依据</td>
 <td>按受理版本继续，还是暂停后显式改提；决定与代价如下</td>
 </tr>
 <tr>
-<td>T-new，生效后的新受理</td>
+<td>生效后新受理的任务，生效后的新受理</td>
 <td>应按已确认的新受理规则选择有效版</td>
-<td>谁确认t_eff、v1是否停止新受理、例外与通知怎样处理</td>
+<td>谁确认新标准生效时刻、初版是否停止新受理、例外与通知怎样处理</td>
 </tr>
 </tbody></table></div>
 <h3>两种在途办法，都需要条件</h3>
-<p>**A：锁定受理时所选JD。**T-old继续v1，结果清楚标v1；HR若需v2另行明确发起新任务。它保留连续性，代价是同一时期可能并存两种结果，业务须知道哪些任务仍采用旧标准。这里锁定的是比对标准，绝不锁定访问授权；当前权限检查及Q-G06-01的待定项仍有效。</p>
-<p>**B：暂停受影响任务，由有权HR确认后新建v2任务。**保留原任务状态、原因与依据，新任务新标识，不伪装成原来一直用v2。它适合业务明确不允许旧标准继续完成的条件，代价是等待、重复工作与交接；哪些中间结果保留及怎样取消，也需交付和业务确认。</p>
-<p>不能把“提议v2”直接作为B已获批准的依据，也不能把A包装成所有项目默认做法。若只是普通标准细化、旧任务仍允许按旧口径完成，可提议A；若新口径决定旧处理不能继续，优先讨论B及其恢复条件。</p>
+<p>**A：锁定受理时所选岗位说明。**生效前已受理的任务继续初版，结果清楚标初版；招聘专员若需修订版另行明确发起新任务。它保留连续性，代价是同一时期可能并存两种结果，业务须知道哪些任务仍采用旧标准。这里锁定的是比对标准，绝不锁定访问授权；当前权限检查及运行中撤权的待定问题仍有效。</p>
+<p>**B：暂停受影响任务，由有权招聘专员确认后新建修订版任务。**保留原任务状态、原因与依据，新任务新标识，不伪装成原来一直用修订版。它适合业务明确不允许旧标准继续完成的条件，代价是等待、重复工作与交接；哪些中间结果保留及怎样取消，也需交付和业务确认。</p>
+<p>不能把“提议修订版”直接作为B已获批准的依据，也不能把A包装成所有项目默认做法。若只是普通标准细化、旧任务仍允许按旧口径完成，可提议A；若新口径决定旧处理不能继续，优先讨论B及其恢复条件。</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1030" role="img" aria-label="候选生效点前后的任务与历史各有版本依据"><title>候选生效点前后的任务与历史各有版本依据</title>
 <style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
 <polyline points="180.0,160 180.0,350" fill="none" stroke="#53716a" stroke-width="3"/>
@@ -115,28 +115,28 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <polyline points="695,100 710,100 710,780 695,780" fill="none" stroke="#53716a" stroke-width="3"/>
 <polygon points="695,780 709.0,786.0 709.0,774.0" fill="#53716a"/>
 <rect x="25" y="40" width="310" height="120" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="180.0" y="89.36000000000001" text-anchor="middle" font-size="28">T-old受理时选v1</text>
-<text x="180.0" y="128.56" text-anchor="middle" font-size="28">生效前仍运行</text>
+<text x="180.0" y="90.88" text-anchor="middle" font-size="24">已受理任务受理时选初版</text>
+<text x="180.0" y="124.47999999999999" text-anchor="middle" font-size="24">生效前仍运行</text>
 <rect x="390" y="40" width="305" height="120" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="542.5" y="89.36000000000001" text-anchor="middle" font-size="28">t_eff后新任务</text>
-<text x="542.5" y="128.56" text-anchor="middle" font-size="28">按确认策略选v2</text>
+<text x="542.5" y="90.88" text-anchor="middle" font-size="24">新标准生效时刻后新任务</text>
+<text x="542.5" y="124.47999999999999" text-anchor="middle" font-size="24">按确认策略选修订版</text>
 <rect x="25" y="350" width="310" height="120" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="180.0" y="399.35999999999996" text-anchor="middle" font-size="28">候选A：继续v1</text>
+<text x="180.0" y="399.35999999999996" text-anchor="middle" font-size="28">候选A：继续初版</text>
 <text x="180.0" y="438.55999999999995" text-anchor="middle" font-size="28">结果清楚标当时标准</text>
 <rect x="390" y="350" width="305" height="120" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="542.5" y="399.35999999999996" text-anchor="middle" font-size="28">候选B：暂停后重提</text>
-<text x="542.5" y="438.55999999999995" text-anchor="middle" font-size="28">新任务新结果标v2</text>
+<text x="542.5" y="400.12" text-anchor="middle" font-size="26">候选B：暂停后重提</text>
+<text x="542.5" y="436.52" text-anchor="middle" font-size="26">新任务新结果标修订版</text>
 <rect x="25" y="720" width="310" height="120" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="180.0" y="769.36" text-anchor="middle" font-size="28">历史结果保留依据</text>
 <text x="180.0" y="808.5600000000001" text-anchor="middle" font-size="28">看历史不自动换版</text>
 <rect x="390" y="720" width="305" height="120" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="542.5" y="769.36" text-anchor="middle" font-size="28">新评引用新标准</text>
 <text x="542.5" y="808.5600000000001" text-anchor="middle" font-size="28">不编造未确认分数</text>
-<text class="label" x="360" y="925" text-anchor="middle">图中政策均待确认；T-old只选适用的A或B</text>
-<text class="label" x="360" y="980" text-anchor="middle">固定JD版本，不固定访问授权；仍守当前权限</text>
+<text class="label" x="360" y="925" text-anchor="middle">图中政策均待确认；已受理任务只选适用的A或B</text>
+<text class="label" x="360" y="980" text-anchor="middle">固定岗位说明版本，不固定访问授权；仍守当前权限</text>
 </svg>
 <figcaption>候选生效点前后的任务与历史，不静默换标准 · <a href="assets/change.svg">查看原图</a></figcaption></figure>
-<p><strong>DEC-G10-01 当前提议</strong>：在普通标准更新且旧任务仍允许完成的假设下，采用A；t_eff后新受理使用已确认v2，v1仅保留历史及原受理任务用途。该安排待岗位负责人确认口径/生效，HR确认工作交接，交付确认版本和任务机制；当前状态是“提议”，不是“已发布、已排期、已上线”。</p>
+<p><strong>本轮标准生效提议</strong>：在普通标准更新且旧任务仍允许完成的假设下，采用A；新标准生效时刻后新受理使用已确认修订版，初版仅保留历史及原受理任务用途。该安排待岗位负责人确认口径/生效，招聘专员确认工作交接，交付确认版本和任务机制；当前状态是“提议”，不是“已发布、已排期、已上线”。</p>
 <h2 id="part-4">分清确定影响与待查影响</h2>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
@@ -148,33 +148,33 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </thead>
 <tbody><tr>
 <td>证据判断与新参考</td>
-<td>确定需检查新条目支持标准；CV101旧片段不能自动支持新要求</td>
-<td>岗位负责人给认可例/反例，HR核对可查材料，保留参考版本；v2权重未知仍不编分</td>
+<td>确定需检查新条目支持标准；简历甲旧片段不能自动支持新要求</td>
+<td>岗位负责人给认可例/反例，招聘专员核对可查材料，保留参考版本；修订版权重未知仍不编分</td>
 </tr>
 <tr>
 <td>模型、字段和历史</td>
-<td>已有结果引用JD/材料版本，可承载并存；是否能固定在途版本待实现核查</td>
+<td>已有结果引用岗位说明/材料版本，可承载并存；是否能固定在途版本待实现核查</td>
 <td>交付检查版本引用、任务记录与历史访问，不能从图存在推定软件支持</td>
 </tr>
 <tr>
 <td>提示与核查问题</td>
-<td>REQ-G09-01/02会受标准变化影响；具体措辞待验证</td>
+<td>待核线索与重评版本提示两项要求会受标准变化影响；具体措辞待验证</td>
 <td>新条目的待核线索不机械照搬旧“是否逐项核验”，显式重评说明版本</td>
 </tr>
 <tr>
 <td>质量与业务比较</td>
 <td>新参考会改变内容评价，任务难度也可能改变</td>
-<td>G07参考集更新后重算受影响项；G11前后时长分版本报告，不能直接归因工具</td>
+<td>《快、稳、理由正确，分别怎样检查》参考集更新后重算受影响项；《交付之后，怎样判断工作真的改善》前后时长分版本报告，不能直接归因工具</td>
 </tr>
 <tr>
 <td>当前权限规则</td>
-<td>R-E03本轮未提变更</td>
-<td>若修改共享读取/历史路径，仍回归AC-G09-04；在途授权政策另待决定，不借JD变更顺带批准</td>
+<td>授权与使用规则本轮未提变更</td>
+<td>若修改共享读取/历史路径，仍回归撤权访问场景；在途授权政策另待决定，不借岗位说明变更顺带批准</td>
 </tr>
 </tbody></table></div>
-<p>生效前，至少要能定位：确认的v2正文及证据参考、岗位与适用范围、t_eff与新受理规则、在途A/B决定、历史解释、通知接手人、受影响场景结果及未决清单。仅把文件状态改成“已确认”不能替代这些凭据。真实项目的批准、排期和交付分别记录；本课没有这些现实批准。</p>
+<p>生效前，至少要能定位：确认的修订版正文及证据参考、岗位与适用范围、新标准生效时刻与新受理规则、在途A/B决定、历史解释、通知接手人、受影响场景结果及未决清单。仅把文件状态改成“已确认”不能替代这些凭据。真实项目的批准、排期和交付分别记录；本课没有这些现实批准。</p>
 <h2 id="part-5">回归要回答原先会错在哪里</h2>
-<p><strong>AC-G10-01–04</strong>是本篇新增候选检查，尚无招聘软件实测。原G09场景继续保留，不把v1例子的预期改成假想v2分数。</p>
+<p><strong>四种变更检查</strong>是本篇新增候选检查，尚无招聘软件实测。原《用样件验证需要，组织有结论的评审》场景继续保留，不把初版例子的预期改成假想修订版分数。</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
@@ -185,37 +185,36 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </thead>
 <tbody><tr>
 <td>新标准→证据参考→输出</td>
-<td>AC-G10-01：当前有权、已确认v2，CV101仅有旧核验片段；不得无依据直接承认支持，按新参考标待核并给相应核查线索。具体评分待参考/权重确认</td>
-<td>v1固定例AC-G09-02仍按60/40保留；无需重造所有v1原文，只核对旧路径未被共享改动影响</td>
+<td>新标准证据场景：当前有权、已确认修订版，简历甲仅有旧核验片段；不得无依据直接承认支持，按新参考标待核并给相应核查线索。具体评分待参考/权重确认</td>
+<td>初版固定例缺证场景仍按60/40保留；无需重造所有初版原文，只核对旧路径未被共享改动影响</td>
 </tr>
 <tr>
 <td>在途A与生效点</td>
-<td>AC-G10-02：T-old受理v1，在假定采用A后跨t_eff完成；结果仍标v1，无静默切换，当前访问仍受授权约束</td>
-<td>不重写整套HR复核责任；若新口径改变角色或强度，再扩大分析</td>
+<td>在途按旧版完成场景：生效前已受理的任务受理初版，在假定采用A后跨新标准生效时刻完成；结果仍标初版，无静默切换，当前访问仍受授权约束</td>
+<td>不重写整套招聘专员复核责任；若新口径改变角色或强度，再扩大分析</td>
 </tr>
 <tr>
 <td>在途B的暂停重提</td>
-<td>AC-G10-03：假定业务改选B，有权HR确认新提；旧任务留原引用和暂停/取消去向，新任务标v2，旧结果不覆盖</td>
+<td>暂停后重提场景：假定业务改选B，有权招聘专员确认新提；旧任务留原引用和暂停/取消去向，新任务标修订版，旧结果不覆盖</td>
 <td>若最终选A，B保留备选分析，不冒称已实现；实际回归围绕确认策略</td>
 </tr>
 <tr>
 <td>新受理与历史/重评</td>
-<td>AC-G10-04：t_eff后按候选政策新提v2；再读旧v1结果仍是v1；明确重评才新建。重放AC-G09-05与04</td>
-<td>JD变化未涉及联系方式用途、SQL条目含义；无共享实现影响时不重谈这些业务规则，仍保留既有保护检查</td>
+<td>新受理与历史场景：新标准生效时刻后按候选政策新提修订版；再读旧初版结果仍是初版；明确重评才新建。重放明确重评场景与04</td>
+<td>岗位说明变化未涉及联系方式用途、SQL条目含义；无共享实现影响时不重谈这些业务规则，仍保留既有保护检查</td>
 </tr>
 </tbody></table></div>
 <p>“无需重审”有前提。如果规则解析器、授权或共同展示组件都改了，相关原场景也要回归；如果只是该岗位的证据标准更新，则不必重开全课程十模块，更不必把工单结算规则搬进来。范围既不能凭“一句话”压到零，也不能凭“保险起见”扩大到无从执行。</p>
-<h2 id="part-6">换一句变化，自己找节点</h2>
-<p>选自己项目的一处修改，先保留原句、新句、理由和提议状态。顺查到规则、对象、义务和检查，再从一个场景倒查来源；给每条关系写为什么受影响。</p>
-<p>列一项确定影响、一项待查影响和一项有条件无需重审。说明谁确认生效、历史与在途怎样处理。少提示变式：把“JD变了”换成“同一份材料补了新版本”，自己找版本关系与重评动作，不直接把所有任务都换成v2。</p>
+<h2 id="part-6">选做：换一句变化，自己找节点</h2>
+<p>选自己项目的一处修改，先保留原句、新句、理由和提议状态。顺查到规则、对象、要求和检查，再从一个场景倒查来源；给每条关系写为什么受影响。</p>
+<p>列一项确定影响、一项待查影响和一项有条件无需重审。说明谁确认生效、历史与在途怎样处理。换个条件再想一步：把“岗位说明变了”换成“同一份材料补了新版本”，自己找版本关系与重评动作，不直接把所有任务都换成修订版。</p>
 <details><summary>完成后再看：影响分析有没有只剩编号</summary>
 
-<p>可用提议可以选A：旧任务按受理v1，生效后新受理按v2，历史仍解释v1，显式新评留新结果；前提是业务允许旧任务继续。也可在旧标准不能继续时选B，接受暂停、重提和交接成本。两者都要有确认凭据与场景，不能只写“升级到最新”。</p>
+<p>可用提议可以选A：旧任务按受理初版，生效后新受理按修订版，历史仍解释初版，显式新评留新结果；前提是业务允许旧任务继续。也可在旧标准不能继续时选B，接受暂停、重提和交接成本。两者都要有确认凭据与场景，不能只写“升级到最新”。</p>
 <p>材料补新版本的变式中，旧结果仍引用原材料；是否发起新处理应明确，不能把同一结果的出处换成新原文。读历史也仍要当前授权。</p>
-<p>自查：你能从一个失败场景倒查到需要吗？旧结果能否重建当时依据？锁定JD有没有被误写成锁定权限？待定策略有没有在下一张表变成已批准？回归与不重审的理由是否同样清楚？</p>
+<p>自查：你能从一个失败场景倒查到需要吗？旧结果能否重建当时依据？锁定岗位说明有没有被误写成锁定权限？待定策略有没有在下一张表变成已批准？回归与不重审的理由是否同样清楚？</p>
 </details>
 
-<h2 id="part-7">来源与后续用途</h2>
-<p>R-E04/06与授权规则来自<a href="https://github.com/Murphy456/requirement_better/blob/a4cf3358146660f4a1be23589a49fca0ef46b82d/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">招聘教学模拟</a>。G06/G09链接指向已存在的需求与验收文档；D/TRACE/DEC/AC-G10是新增变更分析与候选，不是真实批准。知识位置：<a href="../../../01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K09_%E8%BF%BD%E8%B8%AA%E5%9F%BA%E7%BA%BF%E4%B8%8E%E5%8F%98%E6%9B%B4.md">K09</a>，对应C09、L09.01–03。</p>
-<p>本篇TRACE-G10-01、DEC-G10-01与回归表可供裁剪迁移专题对照；不要求个人小工具复制同样数量的编号。</p>
-</article><footer class="footer"><a href="source.md">源文档</a><a href="../../index.html">全部专题</a><span>G10 · 2026-12-02</span></footer></div></body></html>
+<h2 id="part-7">来源与延伸阅读</h2>
+<p>本文的案例、演练数据和候选处理用于教学，不代表真实调研、业务批准或已测得的效果。材料与方法出处：<a href="https://github.com/Murphy456/requirement_better/blob/a4cf3358146660f4a1be23589a49fca0ef46b82d/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">招聘教学模拟</a>；<a href="../../../01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K09_%E8%BF%BD%E8%B8%AA%E5%9F%BA%E7%BA%BF%E4%B8%8E%E5%8F%98%E6%9B%B4.md">需求追踪与变更</a>。</p>
+</article><footer class="footer"><a href="source.md">源文档</a><a href="../../index.html">全部专题</a><span>更新于 2026-12-08</span></footer></div></body></html>

@@ -7,25 +7,25 @@
       "file": "cards/summary-01.png",
       "width": 1080,
       "height": 1044,
-      "html_sha256": "fe8e45b411df7868fe1adfd18c893e0fc640cbb49c6fd761642a5051a20b47b7",
-      "png_sha256": "a277316ed7c52ec75adbdeee70b27ecdcba18be2dbda9c19c20e86aafb61ef7a",
-      "text_characters": 178
+      "html_sha256": "f81ec32ede19b089049f5241e67b1147fbc5a30d411bc7998abeaec0430925ca",
+      "png_sha256": "f4cd1b1e0b99a5d241275e6459989a4fa974315d5096687c855f840fd448b056",
+      "text_characters": 180
     },
     {
       "file": "cards/summary-02.png",
       "width": 1080,
       "height": 990,
-      "html_sha256": "e5dc0ae24aaf3a5b90d096382b39a1ae05b29ba848e31a13ac7f434b48b3936d",
-      "png_sha256": "01b3f7c922913d9684a4d0ca347b18276fe79c455f2269f81e0c8f296bcca53a",
+      "html_sha256": "7e1bd51e40f85a181f5b0aa9dc827bc62ad98df4281461d5474a0c1307cb3fb5",
+      "png_sha256": "008c5e42afa26173e3efdc8b76f73da4dee2e4d0186c187bafe89754c09cd29a",
       "text_characters": 182
     },
     {
       "file": "cards/summary-03.png",
       "width": 1080,
       "height": 1126,
-      "html_sha256": "24ee7d91998abc12f031b2ca15354b1c10d88375d183df4c076f1f1c449c4301",
-      "png_sha256": "dda2812986ee088654039e0f188dc608fd266a37e59fd84a285496cc48b34df8",
-      "text_characters": 210
+      "html_sha256": "6f705856f747fe4bedf00a5b8bc373aa0b33fbc655151b84ec85dffccdcb1a1e",
+      "png_sha256": "5a18f498bf901630a69d93638798fb353d04cbc84686133841974fe5bfa103ad",
+      "text_characters": 232
     }
   ],
   "browser_checked": false,

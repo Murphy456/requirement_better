@@ -1,6 +1,6 @@
 ---
 topic: G12
-version: "1.0"
+version: "1.1"
 status: unpublished-draft
 source: ../source.md
 reading: ../article.html
@@ -19,7 +19,7 @@ checks: ../验收记录.md
 
 ## 迁移判断，不迁移招聘名词
 
-借G06区分不足/失败/历史，借G10查变更影响，借G11分开交付/使用/效果。
+区分信息不足、读取失败与历史访问；追查变更影响，分别检查交付、使用和效果。
 
 预约要查并发、取消、关闭；外包导入要查模板、映射、失败接手与恢复。别套SQL权重或招聘分钟数。
 

@@ -1,3 +1,5 @@
 .reading-site-nav{display:flex;gap:24px;flex-wrap:wrap;background:#edf3ef;border-bottom:1px solid #cbdccf;padding:12px max(20px,calc((100vw - 1040px)/2));font:500 16px/1.7 "Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 .reading-site-nav a{color:#27624f;text-decoration:underline;text-underline-offset:4px}
 .reading-site-nav a:focus-visible{outline:3px solid #9b581e;outline-offset:4px}
+
+.reading-materials{border-top:1px solid #d8e1db;margin:1rem 0 2rem;padding:1rem 0;font-size:15px}.reading-materials h2{font-size:19px}.reading-site-nav{flex-wrap:wrap;gap:12px}.reading-materials p{margin:.6rem 0}

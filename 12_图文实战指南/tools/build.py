@@ -6,7 +6,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 STYLE = (ROOT / 'tools/style.css').read_text()
-EDITION = '2026-12-02'
+EDITION = '2026-12-08'
 
 def markdown(text: str) -> str:
   node = os.environ.get('CODEX_PRIMARY_RUNTIME_NODE', 'node')
@@ -89,30 +89,31 @@ def build_topic(plan):
   content=enriched(body,folder)
   headings=re.findall(r'<h2 id="([^"]+)">(.*?)</h2>',content,re.S)
   toc='<details class="toc"><summary>本篇导航</summary><ol>'+''.join(f'<li><a href="#{i}">{t}</a></li>' for i,t in headings)+'</ol></details>'
-  meta_html=f'<div class="meta"><span>{meta["id"]} · v{meta["version"]}</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div>'
-  main=f'<div class="frame"><nav class="top"><a href="../../index.html">← 工作问题导航</a><a href="../../index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / {meta["id"]}</div><h1>{html.escape(meta["title"])}</h1><div class="subtitle">{html.escape(meta["subtitle"])}</div>{meta_html}</header><p class="deck">{html.escape(meta["summary"])}</p>{toc}<article>{content}</article><footer class="footer"><a href="source.md">源文档</a><a href="../../index.html">全部专题</a><span>{meta["id"]} · 2026-12-02</span></footer></div>'
+  stage_html = '<span>工作阶段：' + html.escape(plan['stage']) + '</span>' if plan.get('stage') else ''
+  meta_html=f'<div class="meta">{stage_html}<span>需求工程图文实战指南</span><span>案例为教学模拟</span></div>'
+  main=f'<div class="frame"><nav class="top"><a href="../../index.html">← 工作问题导航</a><a href="../../index.html#modules">体系索引</a></nav><header><div class="eyebrow">需求工程实战指南</div><h1>{html.escape(meta["title"])}</h1><div class="subtitle">{html.escape(meta["subtitle"])}</div>{meta_html}</header><p class="deck">{html.escape(meta["summary"])}</p>{toc}<article>{content}</article><footer class="footer"><a href="source.md">源文档</a><a href="../../index.html">全部专题</a><span>更新于 2026-12-08</span></footer></div>'
   (folder/'article.html').write_text(document(meta['title'],main))
   cards=json.loads((folder/'cards.json').read_text());dest=folder/'cards';dest.mkdir(exist_ok=True)
   pages=[]
   for i,c in enumerate(cards,1):
-    inner=f'<main class="card"><span class="number">{i:02}/{len(cards):02}</span><div class="eyebrow">需求工程 · {meta["id"]} / 专题摘要</div><h1>{html.escape(c["title"])}</h1><div class="summary-body">'+''.join('<p>'+html.escape(p)+'</p>' for p in c['body'])+f'</div><p class="note">{html.escape(c["note"])}<br/>完整案例、边界与自查见《{html.escape(meta["title"])}》 · v{meta["version"]}</p></main>'
+    inner=f'<main class="card"><span class="number">{i:02}/{len(cards):02}</span><div class="eyebrow">需求工程 · {plan.get("stage", "")} / 专题摘要</div><h1>{html.escape(c["title"])}</h1><div class="summary-body">'+''.join('<p>'+html.escape(p)+'</p>' for p in c['body'])+f'</div><p class="note">{html.escape(c["note"])}<br/>完整案例、边界与自查见《{html.escape(meta["title"])}》 · v{meta["version"]}</p></main>'
     name=f'summary-{i:02}.html';(dest/name).write_text(document(c['title'],inner,True));pages.append({'html':'cards/'+name,'png':'cards/'+name.replace('.html','.png'),'purpose':'summary'})
   if plan.get('full_images'):
     parts=re.split(r'(?=<h2 id="part-)',content)
     for i,part in enumerate(parts,1):
       part=part.replace('<details>','<details open>')
       part=re.sub(r'href="([^"]+)"',lambda match:'href="'+('' if re.match(r'^(https?:|#|data:)',match.group(1)) else '../')+match.group(1)+'"',part)
-      inner=f'<main class="card"><div class="eyebrow">完整图文 · {meta["id"]} / {i:02}—{len(parts):02}</div>'+('<h1>'+html.escape(meta['title'])+'</h1>' if i==1 else '')+f'<article>{part}</article><p class="note">教学模拟与候选推演 · {meta["id"]} v{meta["version"]} · 第 {i}/{len(parts)} 页</p></main>'
+      inner=f'<main class="card"><div class="eyebrow">完整图文 · {plan.get("stage", "")} / {i:02}—{len(parts):02}</div>'+('<h1>'+html.escape(meta['title'])+'</h1>' if i==1 else '')+f'<article>{part}</article><p class="note">教学模拟与候选推演 · 版本 {meta["version"]} · 第 {i}/{len(parts)} 页</p></main>'
       name=f'full-{i:02}.html';(dest/name).write_text(document(meta['title'],inner,True));pages.append({'html':'cards/'+name,'png':'cards/'+name.replace('.html','.png'),'purpose':'full'})
   channel_copy(meta,body,cards,folder)
   hashes={str(p.relative_to(folder)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [folder/'source.md',folder/'diagrams.json',folder/'cards.json']}
-  build_hashes={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [ROOT/'tools/build.py',ROOT/'tools/markdown.mjs',ROOT/'tools/style.css',ROOT/'topics.json',ROOT/'modules.json']}
+  build_hashes={os.path.relpath(p, ROOT):hashlib.sha256(p.read_bytes()).hexdigest() for p in [ROOT/'tools/build.py',ROOT/'tools/markdown.mjs',ROOT/'tools/style.css',ROOT/'topics.json',ROOT/'modules.json',ROOT.parent/'website/catalog.json']}
   groups=[]
   for purpose,label in [('full','完整专题，按页顺序阅读'),('summary','专题摘要，不能代替完整推导')]:
     selected=[page for page in pages if page['purpose']==purpose]
     if selected:
-      groups.append('<section><h2>'+label+'</h2>'+''.join('<figure><img style="width:100%;height:auto" src="'+page['png']+'" alt="'+meta['id']+' '+label+' '+str(i)+'" loading="lazy"><figcaption>'+str(i)+' / '+str(len(selected))+' · <a href="'+page['png']+'">打开图片</a></figcaption></figure>' for i,page in enumerate(selected,1))+'</section>')
-  gallery='<div class="frame"><nav class="top"><a href="article.html">完整图文阅读页</a><a href="../../index.html">工作问题导航</a></nav><h1>'+html.escape(meta['title'])+'</h1><p>'+meta['id']+' v'+str(meta['version'])+' · 教学模拟与候选推演。图片为独立排版，各页按语义分段。</p>'+''.join(groups)+'</div>'
+      groups.append('<section><h2>'+label+'</h2>'+''.join('<figure><img style="width:100%;height:auto" src="'+page['png']+'" alt="'+html.escape(meta['title'],quote=True)+' '+label+' '+str(i)+'" loading="lazy"><figcaption>'+str(i)+' / '+str(len(selected))+' · <a href="'+page['png']+'">打开图片</a></figcaption></figure>' for i,page in enumerate(selected,1))+'</section>')
+  gallery='<div class="frame"><nav class="top"><a href="article.html">完整图文阅读页</a><a href="../../index.html">工作问题导航</a></nav><h1>'+html.escape(meta['title'])+'</h1><p>版本 '+str(meta['version'])+' · 教学模拟与候选推演。图片为独立排版，各页按语义分段。</p>'+''.join(groups)+'</div>'
   (folder/'images.html').write_text(document(meta['title']+' · 图片',gallery))
   outputs=[folder/'article.html',folder/'images.html',*assets.glob('*.svg'),*(folder/'channels').glob('*.md'),*dest.glob('*.html')]
   artifact_hashes={str(p.relative_to(folder)):hashlib.sha256(p.read_bytes()).hexdigest() for p in outputs}
@@ -121,23 +122,23 @@ def build_topic(plan):
 
 def build_index(plans,ready):
   modules=json.loads((ROOT/'modules.json').read_text())
-  items=[]
-  for p in plans:
-    m=ready.get(p['id'],p);link=f'topics/{p["id"]}/article.html'
-    title=html.escape(m['title']);heading=f'<a href="{link}">{title}</a>' if p['id'] in ready else title
-    status='已规划 · 尚未交付'
-    if p['id'] in ready:
-      status='图文稿已生成 · 检查记录见交付说明'
-      folder=ROOT/'topics'/p['id'];record_path=folder/'browser-check.json'
-      if record_path.exists():
-        record=json.loads(record_path.read_text())
-        if record.get('article_sha256')==hashlib.sha256((folder/'article.html').read_bytes()).hexdigest() and {v['width'] for v in record.get('viewports',[])}=={390,1280} and all(v.get('answer_toggle') and v.get('toc') and not v.get('overflow') for v in record['viewports']):
-          status='阅读检查通过 · 待实际发布与读者反馈'
-    link_topics=lambda ids:' · '.join(f'<a href="topics/{topic}/article.html">{topic}</a>' for topic in ids)
-    reading='<p>可独立阅读。'+('需要背景时先看：'+link_topics(p.get('background',[]))+'。' if p.get('background') else '无需预读其他专题。')+'继续处理：'+link_topics(p.get('continue',[]))+'。</p>'
-    items.append(f'<section class="topic" id="{p["id"]}"><div class="eyebrow">{p["id"]}</div><h2>{heading}</h2><p>{html.escape(m.get("question",m.get("summary","")))}</p>{reading}<span class="status '+('' if p['id'] in ready else 'planned')+'">'+status+'</span></section>')
-  mod_html=''.join('<div><strong>'+html.escape(m['id']+' '+m['title'])+'</strong><br/>'+ ' · '.join(f'<a href="#{t}">{t}</a>' for t in m['topics'])+'</div>' for m in modules)
-  main='<div class="frame"><nav class="top"><a href="../README.md">需求工程</a><a href="#modules">十模块索引</a></nav><header><div class="eyebrow">REQUIREMENTS / FIELD GUIDE</div><h1>把需求工作<br/>做得有依据。</h1><p class="subtitle">面向有经验的产品与业务人员。带着工作问题来，沿完整案例找方法、看取舍，再改一份自己的材料。</p></header><p class="deck">先看眼前的问题，或从体系索引补充。案例为教学模拟，完整项目选做；没有视频与固定课时要求。</p><div class="topic-list">'+''.join(items)+'</div><section id="modules"><h2>按知识位置查找</h2><div class="module-index">'+mod_html+'</div></section><footer class="footer">源稿与图表统一维护。实际平台发布、真实读者反馈单独记录。<br/><a href="README.md">使用与维护</a><a href="全量验收记录.md">交付与未决事项</a><a href="../course-map.html">课程概览</a></footer></div>'
+  config=json.loads((ROOT.parent/'website/catalog.json').read_text())
+  primary=config.get('primaryCategories',{})
+  groups=[]
+  for module in modules:
+    chosen=[p for p in plans if p['id'] in module['topics'] and primary.get(p['id'],module['id'])==module['id']]
+    if not chosen:continue
+    title=config.get('categoryLabels',{}).get(module['id'],{}).get('title',module['title'])
+    items=[]
+    for p in chosen:
+      m=ready.get(p['id'],p)
+      link=f'topics/{p["id"]}/article.html'
+      heading=f'<a href="{link}">{html.escape(m["title"])}</a>' if p['id'] in ready else html.escape(m['title'])
+      items.append(f'<section class="topic" id="{p["id"]}"><span class="eyebrow">{html.escape(p.get("stage",""))}</span><h2>{heading}</h2><p>{html.escape(p["question"])}</p></section>')
+    related=[p for p in plans if p['id'] in module['topics'] and p not in chosen]
+    related_html='<p>关联阅读：'+' · '.join(f'<a href="topics/{p["id"]}/article.html">{html.escape(p["title"])}</a>' for p in related)+'</p>' if related else ''
+    groups.append(f'<section id="{module["id"]}"><h2>{html.escape(title)}</h2><div class="topic-list">{"".join(items)}</div>{related_html}</section>')
+  main='<div class="frame"><nav class="top"><a href="../README.md">需求工程</a><a href="../course-map.html">课程概览</a></nav><header><div class="eyebrow">需求工程实战指南</div><h1>把需求工作<br/>做得有依据。</h1><p class="subtitle">面向有经验的产品与业务人员。按领域选择文章，点击标题直接阅读。</p></header><p class="deck">阶段标签提示何时可能用到，不要求按顺序完成；练习与完整项目均为选做。案例为教学模拟。</p><div id="modules">'+''.join(groups)+'</div><footer class="footer"><a href="README.md">使用与维护</a><a href="../course-map.html">课程概览</a></footer></div>'
   (ROOT/'index.html').write_text(document('需求工程图文实战指南',main))
 
 def main():

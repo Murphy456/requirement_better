@@ -41,6 +41,24 @@ class Page(HTMLParser):
 
 
 class ReadingSite(unittest.TestCase):
+    def test_home_lists_all_twelve_articles_and_stages_without_intro_hops(self):
+        home = Page(BUILD / 'index.html')
+        for number, stage in enumerate(['明确问题', '调查分析', '明确问题', '调查分析',
+                                        '方案与规格', '方案与规格', '验证交付', '验证交付',
+                                        '验证交付', '持续改进', '持续改进', '全程适用'], 1):
+            topic_id = 'G' + str(number).zfill(2)
+            article_url = BASE + quote('12_图文实战指南/topics/' + topic_id + '/article.html')
+            self.assertEqual(1, home.links.count(article_url), topic_id)
+            article = Page(BUILD / ('12_图文实战指南/topics/' + topic_id + '/article.html'))
+            self.assertIn(stage, ''.join(article.text), topic_id)
+
+    def test_home_article_title_opens_full_text_with_stage(self):
+        home = Page(BUILD / 'index.html')
+        article_url = BASE + '12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G01/article.html'
+        self.assertIn(article_url, home.links)
+        article = Page(BUILD / '12_图文实战指南/topics/G01/article.html')
+        self.assertIn('明确问题', ''.join(article.text))
+
     def test_final_artifact_links_and_selected_contents_are_valid(self):
         result = subprocess.run(['python3','scripts/verify_site.py'], cwd=BUILD.parent, capture_output=True, text=True)
         self.assertEqual(0, result.returncode, result.stdout + result.stderr)
@@ -71,7 +89,7 @@ class ReadingSite(unittest.TestCase):
         text = ''.join(page.text)
         self.assertIn('完整图文 9 张', text)
         self.assertIn('摘要 3 张', text)
-        self.assertIn('正文内案例与样件', text)
+        self.assertIn('配套图片', text)
 
     def test_maintenance_overview_is_separate_from_reading(self):
         page = Page(BUILD / 'overview/index.html')
@@ -81,10 +99,10 @@ class ReadingSite(unittest.TestCase):
 
     def test_every_registered_topic_is_reachable_once_with_baseline_preserved(self):
         page = Page(BUILD / 'topics/index.html')
-        actual = [url for url in page.links if url.startswith(BASE + 'topics/') and url != BASE + 'topics/']
+        actual = [url for url in page.links if '/topics/G' in url and url.endswith('/article.html')]
         registered = json.loads((BUILD.parents[1] / '12_图文实战指南/topics.json').read_text())
-        expected = [BASE + 'topics/' + item['id'] + '/' for item in registered]
-        baseline = {BASE + 'topics/G' + str(i).zfill(2) + '/' for i in range(1, 13)}
+        expected = [BASE + quote('12_图文实战指南/topics/' + item['id'] + '/article.html') for item in registered]
+        baseline = {BASE + quote('12_图文实战指南/topics/G' + str(i).zfill(2) + '/article.html') for i in range(1, 13)}
         self.assertTrue(baseline <= set(actual))
         self.assertCountEqual(expected, actual)
         for i in range(1, 11):
@@ -105,7 +123,7 @@ class ReadingSite(unittest.TestCase):
         topic = Page(BUILD / 'topics/G01/index.html')
         article = Page(BUILD / '12_图文实战指南/topics/G01/article.html')
         self.assertIn(BASE + 'categories/M01/', home.links)
-        self.assertIn(BASE + 'topics/G01/', category.links)
+        self.assertIn(BASE + quote('12_图文实战指南/topics/G01/article.html'), category.links)
         self.assertIn(BASE + '12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G01/article.html', topic.links)
         self.assertIn('从一句诉求找到值得解决的问题', ''.join(article.text))
         self.assertIn(BASE, article.links)
@@ -150,7 +168,7 @@ class AuthoringCommand(unittest.TestCase):
             config_path = root / 'website/catalog.json'
             plans = json.loads(plans_path.read_text())
             new_topic = 'G' + str(max(int(item['id'][1:]) for item in plans if item['id'][1:].isdigit()) + 1).zfill(2)
-            plans.append({'id':new_topic,'title':'新增专题测试','question':'新的专题能否按分类进入？','background':[],'continue':[]})
+            plans.append({'id':new_topic,'title':'新增专题测试','question':'新的专题能否按分类进入？','background':[],'continue':[],'stage':'全程适用'})
             plans_path.write_text(json.dumps(plans, ensure_ascii=False))
             modules = json.loads(modules_path.read_text())
             new_category = 'M' + str(max(int(item['id'][1:]) for item in modules if item['id'][1:].isdigit()) + 1).zfill(2)
@@ -170,7 +188,7 @@ class AuthoringCommand(unittest.TestCase):
                              next(t for t in catalog['topics'] if t['id']=='G01')['article'])
 
     def test_invalid_registration_fails_with_a_locatable_reason(self):
-        cases = [('duplicate','Duplicate topic'), ('category','Invalid primary category'), ('reference','Unknown related topic'), ('resource','Missing content')]
+        cases = [('duplicate','Duplicate topic'), ('category','Invalid primary category'), ('reference','Unknown related topic'), ('stage','Unknown work stage'), ('resource','Missing content')]
         for case, message in cases:
             with self.subTest(case=case), tempfile.TemporaryDirectory() as tmp:
                 root = self.fixture(tmp)
@@ -184,6 +202,8 @@ class AuthoringCommand(unittest.TestCase):
                     config['primaryCategories']['G01'] = 'M_UNREGISTERED'
                 elif case == 'reference':
                     plans[0]['background'] = ['G_UNREGISTERED']
+                elif case == 'stage':
+                    plans[0]['stage'] = '必须先完成的关卡'
                 else:
                     config['templates'] = [{'file':'05_工作模板/not-found.md','categories':['M01']}]
                 plans_path.write_text(json.dumps(plans, ensure_ascii=False))

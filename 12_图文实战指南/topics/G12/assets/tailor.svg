@@ -20,13 +20,13 @@
 <text x="360.0" y="294.35999999999996" text-anchor="middle" font-size="28">谁会受影响</text>
 <text x="360.0" y="333.55999999999995" text-anchor="middle" font-size="28">能否回退、谁接手</text>
 <rect x="25" y="525" width="310" height="130" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="180.0" y="559.76" text-anchor="middle" font-size="28">单人可恢复副本</text>
-<text x="180.0" y="598.96" text-anchor="middle" font-size="28">一页约定</text>
-<text x="180.0" y="638.16" text-anchor="middle" font-size="28">试跑、冲突、回退</text>
+<text x="180.0" y="561.9200000000001" text-anchor="middle" font-size="26">单人可恢复副本</text>
+<text x="180.0" y="598.32" text-anchor="middle" font-size="26">一页约定</text>
+<text x="180.0" y="634.72" text-anchor="middle" font-size="26">试跑、冲突、回退</text>
 <rect x="390" y="525" width="305" height="130" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="542.5" y="559.76" text-anchor="middle" font-size="28">共享或跨方责任</text>
-<text x="542.5" y="598.96" text-anchor="middle" font-size="28">较完整交接</text>
-<text x="542.5" y="638.16" text-anchor="middle" font-size="28">规则、版本、复审</text>
+<text x="542.5" y="561.9200000000001" text-anchor="middle" font-size="26">共享或跨方责任</text>
+<text x="542.5" y="598.32" text-anchor="middle" font-size="26">较完整交接</text>
+<text x="542.5" y="634.72" text-anchor="middle" font-size="26">规则、版本、复审</text>
 <rect x="190" y="855" width="340" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="360.0" y="899.36" text-anchor="middle" font-size="28">发现影响扩大</text>
 <text x="360.0" y="938.5600000000001" text-anchor="middle" font-size="28">重新检查记录深度</text>

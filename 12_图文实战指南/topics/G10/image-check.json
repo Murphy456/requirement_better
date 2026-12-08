@@ -6,26 +6,26 @@
     {
       "file": "cards/summary-01.png",
       "width": 1080,
-      "height": 1071,
-      "html_sha256": "ea8af644340e013ea00c2c3d68c1b8a8b3efe4822a3db94dddb7faed3868ad03",
-      "png_sha256": "f36438371b8f6c5d80a9492397de6eca824d6ee289a736d9d949d1775b55a19a",
-      "text_characters": 186
+      "height": 1126,
+      "html_sha256": "e5dc4be02445935ba391103116cf088d383dd37ee087c0f29864684b553f9adc",
+      "png_sha256": "f71f131820ed7549d61c5bbf1928e587d4dac51a89a759431f3feb1aa41ea217",
+      "text_characters": 200
     },
     {
       "file": "cards/summary-02.png",
       "width": 1080,
       "height": 1071,
-      "html_sha256": "40aac4788408e9941e8524f6e0e5a9b76dc5f8b06c3b0b5030e330490c998545",
-      "png_sha256": "6525ceba93758253a4b31daa8b60bd3ba475a961794ee54d982197d6cbd18335",
-      "text_characters": 193
+      "html_sha256": "3c36299df0aa1e0aca39522867dec862bdb355a069ae393c0ea7d706bab0ccb5",
+      "png_sha256": "fbb41b285578d35d05fbff336e58323992ff0bc1c2c8f96495502506db8b6d06",
+      "text_characters": 196
     },
     {
       "file": "cards/summary-03.png",
       "width": 1080,
       "height": 1126,
-      "html_sha256": "d737d1ec5bc9a4d2a523daf1067909e0892f0060c9cf63added90cc99e420f5b",
-      "png_sha256": "3227bdbd25888281bcf41f5a9efbd860b89ebf3076c684d3365bf741768c8857",
-      "text_characters": 192
+      "html_sha256": "6edb0aea06387ca9426afa84cc4229e957f4f8beda4dbc4ab2c7a9dee8cc6027",
+      "png_sha256": "4d3100732bd39ed5beed5c7fd9091ca98c46354dec577f18bf23438e94738159",
+      "text_characters": 189
     }
   ],
   "browser_checked": false,

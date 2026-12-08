@@ -1,6 +1,6 @@
 ---
 topic: G08
-version: "1.0"
+version: "1.1"
 status: unpublished-draft
 source: ../source.md
 reading: ../article.html
