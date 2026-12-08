@@ -48,6 +48,8 @@ jobs:
           for topic in G01 G02 G03 G04 G05 G06 G07 G08 G09 G10 G11 G12; do
             python3 12_图文实战指南/tools/export_images.py --topic "$topic"
           done
+          # Refresh preview fingerprints after image export as well as article generation.
+          python3 12_图文实战指南/tools/build.py
       - name: Build and validate the complete reading site
         run: npm run check --prefix website
       - name: Exercise final files in isolated Chromium and verify current evidence
@@ -64,6 +66,7 @@ jobs:
             12_图文实战指南/topics/*/cards/*.png
             12_图文实战指南/topics/*/checks/chromium-*.jpg
             12_图文实战指南/integration-check.json
+            12_图文实战指南/tools/preview-versions.json
             12_图文实战指南/checks/chromium-*.jpg
             08_项目维护/课程改版/公开内容可读性优化/实施记录/浏览器验收/
           retention-days: 14
@@ -104,6 +107,7 @@ jobs:
           git add 12_图文实战指南/topics/*/cards/*.png 12_图文实战指南/topics/*/image-check.json
           git add 12_图文实战指南/topics/*/browser-check.json 12_图文实战指南/topics/*/checks/chromium-*.jpg
           git add 12_图文实战指南/integration-check.json 12_图文实战指南/checks/chromium-*.jpg
+          git add 12_图文实战指南/tools/preview-versions.json
           git add 08_项目维护/课程改版/公开内容可读性优化/实施记录/浏览器验收
           if ! git diff --cached --quiet; then
             git commit -m "Record generated images and Chromium evidence for $GITHUB_SHA"
