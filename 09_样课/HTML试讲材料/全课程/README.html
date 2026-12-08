@@ -1,0 +1,303 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>需求工程 · 全课程 HTML 试讲课件 · 需求工程</title><meta name="history-source" content="09_样课/HTML试讲材料/全课程/README.md"><meta name="history-source-sha256" content="d831fb192abb6139ed54bd68ce4a267d64483dd0bcd240a866beb74a783cee8a"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>需求工程 · 全课程 HTML 试讲课件</h1><p class="meta">全程适用 · 样课说明 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#投屏准备">投屏准备</a></li><li><a href="#需求本质与层次">需求本质与层次</a></li><li><a href="#目标范围与干系人">目标、范围与干系人</a></li><li><a href="#获取证据与不确定性">获取证据与不确定性</a></li><li><a href="#业务建模与规则">业务建模与规则</a></li><li><a href="#方案比较与优先级">方案比较与优先级</a></li><li><a href="#功能需求表达">功能需求表达</a></li><li><a href="#质量数据与过渡">质量、数据与过渡</a></li><li><a href="#需求确认与验收">需求确认与验收</a></li><li><a href="#追踪基线与变更">追踪基线与变更</a></li><li><a href="#效果评价与迁移">效果评价与迁移</a></li></ol></details><article>
+<p>当前阅读与投屏：页面默认连续显示全文；点击“分段投屏”后可用上一段、下一段或方向键切换，按 Escape 返回全文。讲师提示单独展开，选做练习和参考资料可按需查看。</p>
+<p>10 个模块共 30 节，每节按 25 分钟安排。三节样课可单独试讲。全课程按十个课程领域的顺序使用，并配合十份阶段成果完成案例成果。</p>
+<p>课件采用招聘助手教学案例，材料、规则示例和数字供课堂讨论。把方法迁移到陌生业务用采购材料审核做迁移练习。案例进展、评分权重、授权范围等真实项目事项以实际确认结果为准。</p>
+<h2 id="投屏准备">投屏准备</h2>
+<ol>
+<li>在 GitHub 文件页下载原始 HTML，用桌面浏览器打开。每节可独立运行。</li>
+<li>方向键或底部按钮翻页，N 切换讲者备注。「全屏」用于投屏。答完题后再揭示讲评，预演结束可重新打开文件恢复折叠。</li>
+<li>新增 27 节的课堂节奏为开场 3 分钟、判断方法 5 分钟、案例走读 5 分钟、作答和互查 7 分钟、讲评 4 分钟、离场检查 1 分钟。讲者备注标出每页时间和投放方式。</li>
+<li>授课前用实际投屏设备走读，同时确认发放材料和独立作答时长。准备时参考<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">案例原始材料</a>和<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.html">十份阶段成果接力任务</a>。</li>
+</ol>
+<p><a id="m01-需求本质与层次"></a></p>
+<h2 id="需求本质与层次">需求本质与层次</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>投屏课件</th>
+<th>讲稿</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>一句诉求里有几层意思</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/S01-%E6%8B%86%E8%A7%A3%E6%8B%9B%E8%81%98%E8%AF%89%E6%B1%82.html">一句诉求里有几层意思</a></td>
+<td><a href="/requirement_better/course/lessons/L01.01/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>从业务目标走到系统要求</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M01/L01.02.html">从业务目标走到系统要求</a></td>
+<td><a href="/requirement_better/course/lessons/L01.02/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>需求分析中的事实与判断</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M01/L01.03.html">需求分析中的事实与判断</a></td>
+<td><a href="/requirement_better/course/lessons/L01.03/index.html">讲稿</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="m02-目标范围与干系人"></a></p>
+<h2 id="目标范围与干系人">目标、范围与干系人</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>投屏课件</th>
+<th>讲稿</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>把问题写到可以开始调查</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M02/L02.01.html">把问题写到可以开始调查</a></td>
+<td><a href="/requirement_better/course/lessons/L02.01/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>找到真正需要参与决策的人</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M02/L02.02.html">找到真正需要参与决策的人</a></td>
+<td><a href="/requirement_better/course/lessons/L02.02/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>界定范围和成功标准</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M02/L02.03.html">界定范围和成功标准</a></td>
+<td><a href="/requirement_better/course/lessons/L02.03/index.html">讲稿</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="m03-获取证据与不确定性"></a></p>
+<h2 id="获取证据与不确定性">获取证据与不确定性</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>投屏课件</th>
+<th>讲稿</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>访谈怎样问到具体经历</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M03/L03.01.html">访谈怎样问到具体经历</a></td>
+<td><a href="/requirement_better/course/lessons/L03.01/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>观察记录和数据怎样互相校验</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/S02-%E5%88%A4%E8%AF%BB%E7%AE%80%E5%8E%86%E8%AF%81%E6%8D%AE.html">观察记录和数据怎样互相校验</a></td>
+<td><a href="/requirement_better/course/lessons/L03.02/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>如何处理暂时不知道的事情</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M03/L03.03.html">如何处理暂时不知道的事情</a></td>
+<td><a href="/requirement_better/course/lessons/L03.03/index.html">讲稿</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="m04-业务建模与规则"></a></p>
+<h2 id="业务建模与规则">业务建模与规则</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>投屏课件</th>
+<th>讲稿</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>用流程看见交接与返工</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M04/L04.01.html">用流程看见交接与返工</a></td>
+<td><a href="/requirement_better/course/lessons/L04.01/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>状态、数据与规则怎样互相约束</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M04/L04.02.html">状态、数据与规则怎样互相约束</a></td>
+<td><a href="/requirement_better/course/lessons/L04.02/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>模型如何帮助发现遗漏</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M04/L04.03.html">模型如何帮助发现遗漏</a></td>
+<td><a href="/requirement_better/course/lessons/L04.03/index.html">讲稿</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="m05-方案比较与优先级"></a></p>
+<h2 id="方案比较与优先级">方案比较与优先级</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>投屏课件</th>
+<th>讲稿</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>同一目标可以怎样实现</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M05/L05.01.html">同一目标可以怎样实现</a></td>
+<td><a href="/requirement_better/course/lessons/L05.01/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>优先级怎样从意见变成决策</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M05/L05.02.html">优先级怎样从意见变成决策</a></td>
+<td><a href="/requirement_better/course/lessons/L05.02/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>把范围切成能验证的首版</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M05/L05.03.html">把范围切成能验证的首版</a></td>
+<td><a href="/requirement_better/course/lessons/L05.03/index.html">讲稿</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="m06-功能需求表达"></a></p>
+<h2 id="功能需求表达">功能需求表达</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>投屏课件</th>
+<th>讲稿</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>选择合适的表达粒度</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M06/L06.01.html">选择合适的表达粒度</a></td>
+<td><a href="/requirement_better/course/lessons/L06.01/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>把正常路径和异常写清楚</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M06/L06.02.html">把正常路径和异常写清楚</a></td>
+<td><a href="/requirement_better/course/lessons/L06.02/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>让需求能被共同评审</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M06/L06.03.html">让需求能被共同评审</a></td>
+<td><a href="/requirement_better/course/lessons/L06.03/index.html">讲稿</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="m07-质量数据与过渡"></a></p>
+<h2 id="质量数据与过渡">质量、数据与过渡</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>投屏课件</th>
+<th>讲稿</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>把“快、稳、好用”变成条件</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/S03-%E9%AA%8C%E6%94%B6%E7%AD%9B%E6%9F%A5%E6%80%A7%E8%83%BD.html">把“快、稳、好用”变成条件</a></td>
+<td><a href="/requirement_better/course/lessons/L07.01/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>数据、权限和接口也是业务需求</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M07/L07.02.html">数据、权限和接口也是业务需求</a></td>
+<td><a href="/requirement_better/course/lessons/L07.02/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>上线前有哪些临时但必要的要求</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M07/L07.03.html">上线前有哪些临时但必要的要求</a></td>
+<td><a href="/requirement_better/course/lessons/L07.03/index.html">讲稿</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="m08-需求确认与验收"></a></p>
+<h2 id="需求确认与验收">需求确认与验收</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>投屏课件</th>
+<th>讲稿</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检查写得对，也检查需不需要</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M08/L08.01.html">检查写得对，也检查需不需要</a></td>
+<td><a href="/requirement_better/course/lessons/L08.01/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>用实例写出可观察的验收条件</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M08/L08.02.html">用实例写出可观察的验收条件</a></td>
+<td><a href="/requirement_better/course/lessons/L08.02/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>组织一次有结论的联合评审</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M08/L08.03.html">组织一次有结论的联合评审</a></td>
+<td><a href="/requirement_better/course/lessons/L08.03/index.html">讲稿</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="m09-追踪基线与变更"></a></p>
+<h2 id="追踪基线与变更">追踪基线与变更</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>投屏课件</th>
+<th>讲稿</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>让需求的来龙去脉可查</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M09/L09.01.html">让需求的来龙去脉可查</a></td>
+<td><a href="/requirement_better/course/lessons/L09.01/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>变更影响如何分析</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M09/L09.02.html">变更影响如何分析</a></td>
+<td><a href="/requirement_better/course/lessons/L09.02/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>基线和版本怎样支持协作</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M09/L09.03.html">基线和版本怎样支持协作</a></td>
+<td><a href="/requirement_better/course/lessons/L09.03/index.html">讲稿</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="m10-效果评价与迁移"></a></p>
+<h2 id="效果评价与迁移">效果评价与迁移</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>投屏课件</th>
+<th>讲稿</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>做完以后怎样知道有用</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M10/L10.01.html">做完以后怎样知道有用</a></td>
+<td><a href="/requirement_better/course/lessons/L10.01/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>把方法迁移到陌生业务</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M10/L10.02.html">把方法迁移到陌生业务</a></td>
+<td><a href="/requirement_better/course/lessons/L10.02/index.html">讲稿</a></td>
+</tr>
+<tr>
+<td>交付一个经得起追问的需求包</td>
+<td><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M10/L10.03.html">交付一个经得起追问的需求包</a></td>
+<td><a href="/requirement_better/course/lessons/L10.03/index.html">讲稿</a></td>
+</tr>
+</tbody></table></div>
+<p><a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E8%AF%BE%E4%BB%B6%E4%BD%BF%E7%94%A8%E4%B8%8E%E9%80%90%E9%A1%B5%E5%AE%89%E6%8E%92.html">三节样课逐页安排</a> · <a href="/requirement_better/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83.html">HTML 设计规范</a></p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

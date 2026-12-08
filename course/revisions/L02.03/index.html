@@ -1,0 +1,111 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>界定范围和成功标准 · 需求工程</title><meta name="history-source" content="11_文稿优化候选版_v1.1/课程知识库/10_完整讲稿/M02/L02.03_界定范围和成功标准.md"><meta name="history-source-sha256" content="4b4b35bd3e071efec63c2c338d5ac360fbc06d716ca8b629e30802f9589059b0"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="candidate"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">候选讲稿 · 修订参考</p><h1>界定范围和成功标准</h1><p class="meta">明确问题 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300　界定范围和成功标准">界定范围和成功标准</a></li><li><a href="#03000800　先确定任务起止再讨论有用到什么程度">先确定任务起止，再讨论有用到什么程度</a></li><li><a href="#08001300　让一次试点的结果可以解释">让一次试点的结果可以解释</a></li><li><a href="#13002000　选做完成问题简报的范围和指标栏">选做：完成问题简报的范围和指标栏</a></li><li><a href="#20002400　把成功标准写到能检查的位置">把成功标准写到能检查的位置</a></li><li><a href="#24002500　提交问题简报初版标出下一步最先要查的一个条件及提供证据的人">提交问题简报初版，标出下一步最先要查的一个条件及提供证据的人。</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><h3>一次初筛观察记录</h3><p>在一次模拟观察中，招聘专员打开运营分析专员的岗位说明初版，手动打开一批简历，看 SQL 报表和数据核验经历，把两处对应文字记在个人表格里。两份简历需要回到详情找项目描述。观察只覆盖这次操作，无连续计时或其他岗位记录。它也未确认五行初筛记录是否取自同一任务。</p><p><a></a></p><h3>招聘授权与使用规则</h3><p>课堂设定：招聘专员只能筛查自己当前获授权岗位下可访问的简历。联系方式不用于岗位说明匹配，也不应出现在推荐理由中。若岗位授权撤回，招聘专员在助手中再次查看该岗位历史结果时，应得到无权访问的提示。平台能否支持自动模式以及支持到什么范围，需要另行核实。</p><p><a></a></p><h3>用人经理的要求</h3><blockquote>
+<p>简历上写「做过 SQL 报表」还不够。我想看到这条信息出在哪段经历。数据核验有时藏在项目描述里，简历没有写清时，先让招聘专员标一个待核对。</p>
+</blockquote><p>这是一位模拟角色的判断。它提供了讨论推荐理由与人工复核的线索。证据强度、复核分工和推荐口径需要与招聘专员一起确认。</p><p><a></a></p><h3>五行初筛记录</h3><p>从某次模拟初筛中取五行。只检查“初筛记录中的数据核验证据栏”是否有内容。这里的“已完成”指招聘专员已完成本次课堂记录中的初筛步骤。</p><div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>简历编号</th>
+<th>初筛状态</th>
+<th>数据核验证据栏</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>简历甲</td>
+<td>已完成</td>
+<td>对活动报表做过逐项核验</td>
+</tr>
+<tr>
+<td>简历乙</td>
+<td>已完成</td>
+<td>空白</td>
+</tr>
+<tr>
+<td>简历丙</td>
+<td>已完成</td>
+<td>抽样复核销售日报</td>
+</tr>
+<tr>
+<td>简历丁</td>
+<td>待复核</td>
+<td>空白</td>
+</tr>
+<tr>
+<td>简历戊</td>
+<td>已完成</td>
+<td>核对订单明细与汇总差异</td>
+</tr>
+</tbody></table></div><p>证据栏空白可以来自原简历没有描述、详情还没点开或摘录遗漏。样本只反映五行记录，不能据此估计所有简历或所有岗位。</p><p><a></a></p><h3>岗位说明更新后的复核记录</h3><p>简历甲在岗位说明初版下形成过初筛结果。用人经理准备发布岗位说明修订版，把“有核验业务数据的经历”改为“有定位并解释报表口径差异的经历”。简历甲的原有片段仅说“对活动报表做过逐项核验”。招聘专员问：“我今天打开上次的结果，看的是当时的判断，还是按新岗位说明刷过的结果？”</p><p>课堂据此讨论历史结果、重新比对和版本标识。该记录没有给出改版后的真实匹配分数。</p><p><a></a></p><h3>整批简历处理的性能候选要求</h3><p>约定测试环境中，输入为已取得授权、可读且符合格式的模拟简历，每批最多 20 份，按同时 10 批的负载组织共 100 批有效且已受理的任务。自任务受理开始计时，至少 95% 在 30 秒内可打开包含全部批内简历的评分与理由的结果页。受理后失败以及截至 60 秒仍未完成的任务纳入分母，对应状态单独报告。</p><div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>30 秒内完整结果可打开</th>
+<th>超过 30 秒且在 60 秒内完整结果可打开</th>
+<th>失败</th>
+<th>60 秒截止仍未完成</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>94</td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+</tr>
+</tbody></table></div><p>这是课堂候选与模拟台账。真实测试环境、简历大小限制、并发调度和业务可接受目标待协商。评分解释是否正确、招聘专员是否省时应另行验证。</p></section><article><p><a id="l0203-界定范围和成功标准"></a></p>
+
+<p>“多刷一些简历”没有说明首版交到哪一步。本课围绕同一版岗位说明下的一批授权简历，约定范围、依赖和结果观察口径。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>授课时可按下面的时段组织；网上默认连续阅读，讲师组织提示与练习参考单独呈现。</p></summary></details>
+<details class="teaching-note"><summary><p><strong>准备材料</strong>　一次初筛观察记录、招聘授权与使用规则、用人经理的要求。<a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">招聘助手模拟材料</a>。</p></summary></details>
+<details class="teaching-note"><summary><p><strong>投屏与作答</strong>　<a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/%E5%85%A8%E8%AF%BE%E7%A8%8B/M02/L02.03.html">投屏文件</a> · <a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/05_%E5%85%A8%E8%AF%BE%E5%AD%A6%E5%91%98%E4%BD%9C%E7%AD%94%E9%A1%B5.html#l0203">学员作答区</a> · <a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/06_%E5%85%A8%E8%AF%BE%E8%AE%B2%E8%AF%84%E4%B8%8E%E5%8F%8D%E9%A6%88%E6%A0%B7%E4%BB%B6.html#l0203">讲评参考</a></p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300　界定范围和成功标准">界定范围和成功标准</h2><details class="teaching-note"><summary><p><em>讲师提示　投放假拟提议“所有岗位都上”，请学员找范围红线。</em></p></summary></details><p>有人希望一上来覆盖所有岗位。先在这句话上划一道线。招聘授权与使用规则让谁能看什么？再想第二道边界：这一轮准备陪招聘专员把工作做到哪个动作？</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–08:00"><h2 id="03000800　先确定任务起止再讨论有用到什么程度">先确定任务起止，再讨论有用到什么程度</h2><details class="teaching-note"><summary><p><em>讲师提示　画选入、比对、复核。请一人分别归类撤权规则和用时目标。</em></p></summary></details><p>这轮可以把范围写到手选授权范围内的简历、助手给结果、招聘专员留下复核判断。跨岗位访问受授权限制。自动收集先查接入。权限检查和省时观察各有自己的问题，别把它们挤到同一项指标里。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="08:00–13:00"><h2 id="08001300　让一次试点的结果可以解释">让一次试点的结果可以解释</h2><details class="teaching-note"><summary><p><em>讲师提示　先问两批任务为何不易比较，再给候选观察口径。</em></p></summary></details><p>一批材料只有清楚的 SQL 经历，另一批要在长项目描述里找核验细节。比较总用时会把难度跟做法混起来。试点时先约定岗位说明版本、数量和复杂程度。未完成任务、待核对和错引都单列，分母写在数字旁。</p><p><a id="13002000　完成-a02-的范围和指标栏"></a></p></section>
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000　选做完成问题简报的范围和指标栏">选做：完成问题简报的范围和指标栏</h2><details class="teaching-note"><summary><p><em>讲师提示　用 3 分钟写简报，2 分钟互换圈边界或分母，1 分钟修订。</em></p></summary></details><p>写一项你愿意用来开小试点的范围和一项指标。目标值先看基线，写清谁确认和记录怎样取。互查时问，从什么事件开始算一次任务，在哪个动作结束。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–24:00"><h2 id="20002400　把成功标准写到能检查的位置">把成功标准写到能检查的位置</h2><details class="teaching-note"><summary><p><em>讲师提示　读两个范围方案，检查交接与暂停条件。</em></p></summary></details><p>如果选择只做结果原型，可以用合成材料先验证理由好不好找。要用业务数据，则要拿出有效授权和明确复核责任。把哪一种可以开始写清楚。</p><p><a id="24002500　提交-a02-初版标出下一步最先要查的一个条件及提供证据的人"></a></p></section>
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="24:00–25:00"><h2 id="24002500　提交问题简报初版标出下一步最先要查的一个条件及提供证据的人">提交问题简报初版，标出下一步最先要查的一个条件及提供证据的人。</h2><details class="teaching-note"><summary><p><em>讲师提示　收问题简报初版。暂不投放五行初筛记录、岗位说明更新后的复核记录、整批简历处理的性能候选要求。</em></p></summary></details><p>从简报划一个值得先查的问题。下一节把它改成招聘专员听得懂、能从上一次经历回答的问句。</p><p><a id="课堂提交"></a></p><h3 id="选做练习完成后可这样自查">选做练习：完成后可这样自查</h3><p>在问题简报写纳入范围、暂缓事项、一项结果指标及分母、基线获取办法和待确认角色。</p></section>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K02_%E7%9B%AE%E6%A0%87%E8%8C%83%E5%9B%B4%E4%B8%8E%E5%B9%B2%E7%B3%BB%E4%BA%BA.html">目标范围与干系人 · 核心知识</a></p><p><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M02_%E7%9B%AE%E6%A0%87%E8%8C%83%E5%9B%B4%E4%B8%8E%E5%B9%B2%E7%B3%BB%E4%BA%BA.html">目标范围与干系人 · 教学设计</a></p><p><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A02_%E9%97%AE%E9%A2%98%E7%AE%80%E6%8A%A5_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">问题简报 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A02_%E9%97%AE%E9%A2%98%E7%AE%80%E6%8A%A5_%E5%AD%A6%E5%91%98%E9%A1%B5.html">问题简报 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/lessons/L02.03/">完整讲解：界定范围和成功标准</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M02/L02.03_%E7%95%8C%E5%AE%9A%E8%8C%83%E5%9B%B4%E5%92%8C%E6%88%90%E5%8A%9F%E6%A0%87%E5%87%86.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

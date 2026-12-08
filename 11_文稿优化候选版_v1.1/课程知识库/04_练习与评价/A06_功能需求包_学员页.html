@@ -1,0 +1,120 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>功能需求包 · 学员页 · 需求工程</title><meta name="history-source" content="11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A06_功能需求包_学员页.md"><meta name="history-source-sha256" content="b1b27f3a6d4e4ca46f13bb7c71a4e9dadf37617b1193ad16f56f95b984e0b9bf"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="candidate"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">候选讲稿 · 修订参考</p><h1>功能需求包 · 学员页</h1><p class="meta">全程适用 · 练习与自查 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#第一课--为不同读者选表达">第一课 · 为不同读者选表达</a></li><li><a href="#第二课--写清具体行为">第二课 · 写清具体行为</a></li><li><a href="#第三课--让没看过的人读一遍">第三课 · 让没看过的人读一遍</a></li></ol></details><article><p><a id="a06-功能需求包--学员页"></a></p>
+
+<p>用业务模型的模型和范围决策的范围决策写同一份功能需求包。三课逐步补表达形式、正常与异常路径、盲读与修订。使用案例中的材料编号，标出教学假设和仍未确认的行为。业务目标为授权园区的核对准备。</p>
+<h2 id="第一课--为不同读者选表达">第一课 · 为不同读者选表达</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>要说明的内容</th>
+<th>主表达形式</th>
+<th>谁用它，拿来判断什么</th>
+<th>要引用的来源</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>导出目标与交互</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>申请、生成、下载权限</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>月份边界及状态筛选</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>用用户故事、用例、规则表、规格条目中的适合形式表达。另写一条可编号的规格骨架，包含触发、结果和规则来源。</p>
+<h2 id="第二课--写清具体行为">第二课 · 写清具体行为</h2>
+<p>使用 <a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/T05_%E9%9C%80%E6%B1%82%E6%9D%A1%E7%9B%AE.html">需求条目</a>。先写按申请时点生成工单快照、文件格式与缺失值要求，权限引用三阶段授权检查要求，失败与重试引用快照说明与失败重试要求。为五行工单记录设条件：当前允许 A 园区，当次快照以五行工单记录为数据，月份选择十月。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>条件或事件</th>
+<th>关联条目</th>
+<th>期望状态、文件或标记</th>
+<th>经办下一步</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>申请成功并有匹配，含工单乙</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>没有匹配工单</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>文件生成后、下载前撤权</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>生成失败，经办随后重试</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>写清快照在哪一刻确定。区分空结果与失败、缺号与无匹配、新申请与旧记录。若准备为反复点击制定规则，先核实业务决定，再确认条目与场景。</p>
+<h2 id="第三课--让没看过的人读一遍">第三课 · 让没看过的人读一遍</h2>
+<p>作者从一条首版需求开始查版本、来源、理由、状态、责任和验收入口。读者只看稿件及引用，为零匹配、撤权和失败重试各预测一句结果，并标出处或缺口。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>差异或缺口</th>
+<th>对应条目和依据</th>
+<th>当前处理</th>
+<th>责任角色与重审内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>课后整理四条首版需求，保留版本和未决事项。提交一项实际修改和一项待确认的条件，分别说明原因。功能需求包将进入质量数据与过渡的质量与依赖确认及需求确认与验收的验收。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

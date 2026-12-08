@@ -1,0 +1,138 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>需求层次图 · 参考样件与讲评 · 需求工程</title><meta name="history-source" content="04_练习与评价/A01_需求层次图_参考样件.md"><meta name="history-source-sha256" content="d5e459b8173f6fcbbbac8191102340204ab4cdfcae1a3f1b939cdd83f8de2cec"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>需求层次图 · 参考样件与讲评</h1><p class="meta">全程适用 · 练习与自查 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#第一课--保留原话与修订">第一课 · 保留原话与修订</a></li><li><a href="#第二课--写出关联及其限度">第二课 · 写出关联及其限度</a></li><li><a href="#第三课--写出一条能被推翻的决定">第三课 · 写出一条能被推翻的决定</a></li><li><a href="#常见答案怎么反馈">常见答案怎么反馈</a></li></ol></details><article><p><a id="a01-需求层次图--参考样件与讲评"></a></p>
+
+<p>供讲师在学员作答后展示。示例体现一种可说明的判断。学员也可以选择别的候选方案，前提是写清依据和适用条件。</p>
+<h2 id="第一课--保留原话与修订">第一课 · 保留原话与修订</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>样件</th>
+<th>出处或状态</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>原始诉求</td>
+<td>月底想导出 Excel，目前跨页面复制后再找资产编号</td>
+<td>财务经办的访谈摘录，角色陈述</td>
+</tr>
+<tr>
+<td>候选业务目标</td>
+<td>减少准备月度核对材料的手工整理与返工</td>
+<td>根据财务经办的访谈摘录提出，待业务负责人确认，实际基线未测</td>
+</tr>
+<tr>
+<td>角色需要</td>
+<td>财务经办在月度核对前取得可与资产台账逐条核对的工单材料</td>
+<td>根据财务经办的访谈摘录提出，文件下游用途、匹配字段待经办确认</td>
+</tr>
+<tr>
+<td>候选能力</td>
+<td>按所选月份和授权范围取得核对材料</td>
+<td>候选，月份口径待确认。Excel 是否必须要核对接收方工作</td>
+</tr>
+<tr>
+<td>约束</td>
+<td>经办只能取得当前授权园区内的数据。联系人姓名和电话不在本次核对字段中。权限变化须影响下载</td>
+<td>园区授权规则，模拟组织规则</td>
+</tr>
+<tr>
+<td>待确认</td>
+<td>缺资产编号时由谁核实，从哪份台账取得编号</td>
+<td>向财务经办与台账责任人了解最近一次缺失的处理过程</td>
+</tr>
+</tbody></table></div>
+<p>修改记录可以写「原先写了导出全部园区。园区授权规则说明授权范围有明确限制，改成只提供当前获授权园区内的数据。」</p>
+<h2 id="第二课--写出关联及其限度">第二课 · 写出关联及其限度</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>关联</th>
+<th>为什么有关</th>
+<th>还缺什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>减少核对准备返工 → 经办能取得可核对的材料</td>
+<td>材料可直接使用时，经办可能少复制和补查</td>
+<td>用一次实际任务确认返工发生在哪一步，再决定怎么观察改善</td>
+</tr>
+<tr>
+<td>经办能取得可核对的材料 → 系统能按月份和当前授权园区提供工单数据</td>
+<td>系统能力覆盖取得原始材料的一步。园区授权规则给出访问边界</td>
+<td>核对所需字段、月份口径及缺编号处理仍需确认</td>
+</tr>
+</tbody></table></div>
+<p>过渡需求示例为有条件的「若首期核对依赖尚未映射的历史资产编号，切换前由台账责任人完成首期范围的映射，并按约定样本核对后结束过渡活动」。财务经办的访谈摘录、园区授权规则没有证明存在历史映射任务。写「待确认，需要检查首期是否依赖历史记录」也成立。</p>
+<h2 id="第三课--写出一条能被推翻的决定">第三课 · 写出一条能被推翻的决定</h2>
+<ul>
+<li>当前暂选 A。按需生成可先覆盖经办自行决定何时取数的候选场景。取数是否常有临时变化，尚无记录。</li>
+<li>如果经办和业务负责人确认几次核对都在固定时间集中取数，且月份与范围有统一口径，就重新评估 B。先请财务经办展示最近几次的取数、交接材料，核对是否符合这两个条件。</li>
+<li>验收例子。经办失去某园区权限后，再下载之前生成的该园区文件，系统应不提供该文件。对应园区授权规则。</li>
+<li>效果观察。记录经办完成相同类型核对准备任务的实际步骤，比较是否少做了复制和补查。先取得现状记录，再谈改善程度。</li>
+</ul>
+<p>暂选 B 的合理答案应同样写出它所依赖的固定时点与统一口径，并说明经常临时改范围会如何改变决定。暂缓的合理答案应给出要补的材料及负责角色，能说明拿到不同答案后采取的行动。</p>
+<h2 id="常见答案怎么反馈">常见答案怎么反馈</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>学员写法</th>
+<th>讲师可以这样反馈</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>财务每月都要导出所有工单</td>
+<td>财务经办的访谈摘录只有一个人的说法。园区授权规则还限制园区范围。请改写涉及「都」「所有」的两处</td>
+</tr>
+<tr>
+<td>需求是提高效率</td>
+<td>写出哪个角色、哪段工作、预期少做哪一步，然后说明现状怎么查</td>
+</tr>
+<tr>
+<td>业务需要 → 开发 Excel 按钮</td>
+<td>在箭头中间补上经办用数据做的事。说明外部接收流程是否限定格式</td>
+</tr>
+<tr>
+<td>旧工单全部迁移</td>
+<td>先查首期核对要用哪些历史记录。将迁移写成有触发条件的候选过渡需求</td>
+</tr>
+<tr>
+<td>选定时方案，因为肯定更省事</td>
+<td>所谓省事指哪一步？什么新材料会让你改选按需生成？</td>
+</tr>
+<tr>
+<td>能下载就说明减少了返工</td>
+<td>把系统验收和经办实际工作各写一项检查，并注明所需证据</td>
+</tr>
+</tbody></table></div>
+<p>按 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">问题与范围维度通用量规</a> 做形成性反馈。仅复述一个功能且未明确角色或边界，对应明显不足。角色、情境、候选目标、数据边界和关联清楚，达到本模块基本要求。还能说明关联为何成立，并能依据新信息修订判断，是更稳健的表现。完整写出效益测量口径属于后续模块，本课检查学员是否已经明确要观察哪项工作结果。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

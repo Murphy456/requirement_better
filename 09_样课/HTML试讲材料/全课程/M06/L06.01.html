@@ -1,0 +1,102 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>选择合适的表达粒度 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M06/L06.01_选择合适的表达粒度.md"><meta name="history-source-sha256" content="7a085080d7992218f906663fc717d1aa0b14ad7d100d1a5f6cb8c9d3bd0dcf84"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>选择合适的表达粒度</h1><p class="meta">方案与规格 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-一句话够谁用">一句话够谁用</a></li><li><a href="#03001300-拿一项任务试四种写法">拿一项任务试四种写法</a></li><li><a href="#13002000-选做选形式说明使用者">选做：选形式，说明使用者</a></li><li><a href="#20002500-找到还需要细化的地方">找到还需要细化的地方</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><h3>本课引用的模拟协商后的规则</h3><div class="table-wrap" tabindex="0"><table><thead>
+<tr>
+<th>条目</th>
+<th>规则</th>
+<th>来源与性质</th>
+</tr>
+</thead><tbody><tr>
+<td>申请、生成与下载的权限规则</td>
+<td>数据按当前授权园区限制；申请、生成和下载都检查权限；下载时范围失效则拒绝整个文件并提示重新申请</td>
+<td>园区授权规则，控制细化为教学决定</td>
+</tr><tr>
+<td>月份边界规则</td>
+<td>月份按Asia/Shanghai；起点为选月1日00:00，终点为次月1日00:00，左闭右开</td>
+<td>财务经办的访谈摘录月份诉求，具体口径为教学决定</td>
+</tr><tr>
+<td>申请时点的状态筛选规则</td>
+<td>导出以申请快照时刻为准，选择当时为已关闭且最近一次关闭时间在选月的工单</td>
+<td>维修班组的说明、跨期重开的工单记录后协商的教学决定</td>
+</tr></tbody></table></div><h3>本课引用的需求条目</h3><div class="table-wrap" tabindex="0"><table><thead>
+<tr>
+<th>条目</th>
+<th>需求与可观察行为</th>
+<th>依据</th>
+<th>验收</th>
+</tr>
+</thead><tbody><tr>
+<td>按申请时点生成工单快照</td>
+<td>获授权财务经办选择月份和授权范围内园区；系统按月份边界规则、申请时点的状态筛选规则生成申请时点一致的业务快照；记录月份、园区与snapshot_at</td>
+<td>受控快照导出的首版提议、申请、生成与下载的权限规则、月份边界规则、申请时点的状态筛选规则、工单重开与历史保留规则</td>
+<td>授权有效时的正常导出、月份起止边界的检查、跨期重开与快照用途的检查</td>
+</tr><tr>
+<td>三阶段授权检查要求</td>
+<td>申请、生成、下载时检查权限；任一环节权限不足则终止或拒绝相应动作；不得下载已越权文件；提示重新选择范围申请</td>
+<td>园区授权规则、申请、生成与下载的权限规则</td>
+<td>授权有效时的正常导出、无权申请的检查、下载前撤权的检查、生成中撤权的检查</td>
+</tr></tbody></table></div></section><article><p><a id="l0601-选择合适的表达粒度"></a></p>
+
+<p>一句“按月导出”能开始讨论，却回答不了日期口径和授权时点。本课根据业务、研发与测试的使用方式，选择故事、流程、规则表和规格条目。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>准备业务模型、范围决策和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A06_%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E5%8C%85_%E5%AD%A6%E5%91%98%E9%A1%B5.html">功能需求包学员页</a> 第一课。授课时先让学员选表达形式，再展示对应参考样件。案例中的首版任务是准备核对材料。</p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-一句话够谁用">一句话够谁用</h2><details class="teaching-note"><summary><p>（投屏「经办需要按月导出工单，好准备核对材料」。留 45 秒，请学员各写一个业务方、开发或测试会追问的问题。）</p></summary></details><p>业务方可能问这份材料能不能用于正式结算。开发会问什么算十月，测试会问刚撤权的人还能不能下载。第一句话足以开始讨论。知道谁会用到它以后，就能判断下一步该补什么。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-拿一项任务试四种写法">拿一项任务试四种写法</h2><details class="teaching-note"><summary><p>（03–06 分钟并排展示用户故事和用例片段。请两人分别从中读出目标与交互顺序。）</p></summary></details><p>故事可以这样写：「作为获授权的财务经办，我想按月取得所属园区的工单快照，以便准备核对材料。」它交代谁、做什么、为何做。用例往下讲动作。经办选月和园区，提交申请，系统确认是否接受，生成后告知结果，最后经办尝试下载。把这段按顺序写下来，大家就知道在哪一步补失败场景。</p><details class="teaching-note"><summary><p>（06–10 分钟拿申请、生成与下载的权限规则做小规则表。让学员补下载这一行。）</p></summary></details><p>规则表用来讲条件和结果。申请时无权限，拒绝申请。生成过程中确认权限失效，终止生成，文件不可下载。文件已经生成，下载时发现范围不再在当前授权内，拒绝整个文件并提示重新申请。把三项写在一个地方，其他条目引用它。这样规则变了，先改规则，随后查它影响哪些流程和验收。</p><details class="teaching-note"><summary><p>（10–13 分钟把规则变成一个可追踪条目，让一人只按条目预测一个场景。）</p></summary></details><p>规格条目写清谁应在什么条件下做出什么行为。按申请时点生成工单快照可写：「申请被接受时确定本次快照。系统在该快照中选择所选园区里处于已关闭状态、最近关闭时间在所选月的工单，结果记录月份、园区和快照时间。」月份边界引用月份边界规则，状态筛选引用申请时点的状态筛选规则，权限引用三阶段授权检查要求。这样开发和测试都能回到同一个口径。</p><p>再问一个粒度问题。如果一个条目同时承诺选择范围、导出格式、授权和错误恢复，项目组很难判断哪里做完、哪里还没确认。可以按行为及验收结果拆开。反过来，拆到每个按钮一条，也会丢掉上下文。把共同发生的步骤留在用例，把独立变化、单独验收的义务写成条目。</p><details class="teaching-note"><summary><p>（请学员指出下面这条需求应该改成哪种写法。）</p></summary></details><p>假设有人写「提供批量导出，并按结果调整园区权限」。前半是导出，后半涉及修改访问权。先问当前范围是否包含权限维护。按照范围决策，这个任务只读取授权并按它做判断，可以把权限的配置维护留给既有职责。确认范围后，再把「导出前检查权限」引用到三阶段授权检查要求。这样不会因为一句话把两个团队的责任并到一起。</p><p><a id="13002000-选形式说明使用者"></a></p></section>
+
+
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做选形式说明使用者">选做：选形式，说明使用者</h2><details class="teaching-note"><summary><p>（13–14 分钟说明任务，14–17 分钟作答，17–19 分钟交换，19–20 分钟修订。）</p></summary></details><p>给导出目标、三阶段权限、月份边界各选一种主表达，并说明读者如何用它。再补一条规格骨架，至少写触发、结果和规则来源。互查时问：「如果月份改了，去哪里核对？」同一个规则只保留一处权威写法。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-找到还需要细化的地方">找到还需要细化的地方</h2><details class="teaching-note"><summary><p>（展示 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A06_%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E5%8C%85_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">功能需求包参考样件</a> 第一课。用一份故事和一份规格说明各自回答了什么。）</p></summary></details><p>「系统按规则正确导出」不够拿来开发。请指出哪条规则、什么数据范围、什么时候判定，以及结果里能看到什么。要是业务仍在比较材料用途，把故事留作讨论入口，并标用途待确认。拿到可判定的约定后，再补到相关条目。</p><details class="teaching-note"><summary><p>（最后一分钟收三种表达选择及一条规格骨架。）</p></summary></details><p>下一节把这条骨架拉开，从正常结果走到空结果、撤权和失败重试。</p><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">招聘助手模拟材料</a>，课后接力任务见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.html">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>「助手给简历打分」太宽。先把输入、岗位范围、岗位说明版本和结果用途写清楚，再看哪条能拆给团队实现。</p>
+</blockquote><p><strong>选做练习</strong></p><p>把简历辅助比对候选要求改写为一条可追踪需求，分出岗位访问规则和结果字段要求，再给它写一个可观察的结果。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K06_%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E8%A1%A8%E8%BE%BE.html">功能需求表达 · 核心知识</a></p><p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M06_%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E8%A1%A8%E8%BE%BE.html">功能需求表达 · 教学设计</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A06_%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E5%8C%85_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">功能需求包 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A06_%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E5%8C%85_%E5%AD%A6%E5%91%98%E9%A1%B5.html">功能需求包 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/revisions/L06.01/">候选讲稿（修订参考）：选择合适的表达粒度</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M06/L06.01_%E9%80%89%E6%8B%A9%E5%90%88%E9%80%82%E7%9A%84%E8%A1%A8%E8%BE%BE%E7%B2%92%E5%BA%A6.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

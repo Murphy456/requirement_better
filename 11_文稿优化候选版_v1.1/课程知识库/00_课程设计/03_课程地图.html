@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>课程地图与导航 · 需求工程</title><meta name="history-source" content="11_文稿优化候选版_v1.1/课程知识库/00_课程设计/03_课程地图.md"><meta name="history-source-sha256" content="9bef0168a315e4c2aeeb5e2b164ea0bb9cb488561bc31e06d365ac9a1743d18b"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="candidate"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">候选讲稿 · 修订参考</p><h1>课程地图与导航</h1><p class="meta">全程适用 · 课程设计 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#读法">读法</a></li><li><a href="#与初版的变化">与初版的变化</a></li></ol></details><article>
+<p>10模块、30课。每节课内教学25分钟，含短练习；完整学习工作量与每周安排见<a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/00_%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1/04_%E6%95%99%E5%AD%A6%E4%B8%8E%E8%AF%95%E7%82%B9%E6%96%B9%E6%A1%88.html">教学与试点方案</a>。模块主文件包含每课目标、关键判断、活动、成果、检查标准和误区。课后按阶段任务完成综合作业，不另增30份互不相干的作业。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>模块</th>
+<th>三节课</th>
+<th>能力 / 成果</th>
+<th>核心知识</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M01_%E9%9C%80%E6%B1%82%E6%9C%AC%E8%B4%A8%E4%B8%8E%E5%B1%82%E6%AC%A1.html">需求本质与层次</a></td>
+<td>一句诉求里有几层意思；从业务目标走到系统要求；需求分析中的事实与判断</td>
+<td>需求本质与层次能力 / 需求层次图</td>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K01_%E9%9C%80%E6%B1%82%E6%9C%AC%E8%B4%A8%E4%B8%8E%E5%B1%82%E6%AC%A1.html">需求本质与层次</a></td>
+</tr>
+<tr>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M02_%E7%9B%AE%E6%A0%87%E8%8C%83%E5%9B%B4%E4%B8%8E%E5%B9%B2%E7%B3%BB%E4%BA%BA.html">目标范围与干系人</a></td>
+<td>把问题写到可以开始调查；找到真正需要参与决策的人；界定范围和成功标准</td>
+<td>目标范围与干系人能力 / 问题简报</td>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K02_%E7%9B%AE%E6%A0%87%E8%8C%83%E5%9B%B4%E4%B8%8E%E5%B9%B2%E7%B3%BB%E4%BA%BA.html">目标范围与干系人</a></td>
+</tr>
+<tr>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M03_%E8%8E%B7%E5%8F%96%E8%AF%81%E6%8D%AE%E4%B8%8E%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7.html">获取证据与不确定性</a></td>
+<td>访谈怎样问到具体经历；观察记录和数据怎样互相校验观察、记录和数据怎样互相校验；如何处理暂时不知道的事情</td>
+<td>获取证据与不确定性能力 / 证据台账</td>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K03_%E8%8E%B7%E5%8F%96%E8%AF%81%E6%8D%AE%E4%B8%8E%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7.html">获取证据与不确定性</a></td>
+</tr>
+<tr>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M04_%E4%B8%9A%E5%8A%A1%E5%BB%BA%E6%A8%A1%E4%B8%8E%E8%A7%84%E5%88%99.html">业务建模与规则</a></td>
+<td>用流程看见交接与返工；状态、数据与规则怎样互相约束；模型如何帮助发现遗漏</td>
+<td>业务建模与规则能力 / 业务模型</td>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K04_%E4%B8%9A%E5%8A%A1%E5%BB%BA%E6%A8%A1%E4%B8%8E%E8%A7%84%E5%88%99.html">业务建模与规则</a></td>
+</tr>
+<tr>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M05_%E6%96%B9%E6%A1%88%E6%AF%94%E8%BE%83%E4%B8%8E%E4%BC%98%E5%85%88%E7%BA%A7.html">方案比较与优先级</a></td>
+<td>同一目标可以怎样实现；优先级怎样从意见变成决策；把范围切成能验证的首版</td>
+<td>方案比较与优先级能力 / 范围决策</td>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K05_%E6%96%B9%E6%A1%88%E6%AF%94%E8%BE%83%E4%B8%8E%E4%BC%98%E5%85%88%E7%BA%A7.html">方案比较与优先级</a></td>
+</tr>
+<tr>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M06_%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E8%A1%A8%E8%BE%BE.html">功能需求表达</a></td>
+<td>选择合适的表达粒度；把正常路径和异常写清楚；让需求能被共同评审</td>
+<td>功能需求表达能力 / 功能需求包</td>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K06_%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E8%A1%A8%E8%BE%BE.html">功能需求表达</a></td>
+</tr>
+<tr>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M07_%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%BF%87%E6%B8%A1.html">质量数据与过渡</a></td>
+<td>把“快、稳、好用”变成条件；数据、权限和接口也是业务需求；上线前有哪些临时但必要的要求</td>
+<td>质量数据与过渡能力 / 质量与依赖清单</td>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K07_%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%BF%87%E6%B8%A1.html">质量数据与过渡</a></td>
+</tr>
+<tr>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M08_%E9%9C%80%E6%B1%82%E7%A1%AE%E8%AE%A4%E4%B8%8E%E9%AA%8C%E6%94%B6.html">需求确认与验收</a></td>
+<td>检查写得对，也检查需不需要；用实例写出可观察的验收条件；组织一次有结论的联合评审</td>
+<td>需求确认与验收能力 / 评审验收包</td>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K08_%E9%9C%80%E6%B1%82%E7%A1%AE%E8%AE%A4%E4%B8%8E%E9%AA%8C%E6%94%B6.html">需求确认与验收</a></td>
+</tr>
+<tr>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M09_%E8%BF%BD%E8%B8%AA%E5%9F%BA%E7%BA%BF%E4%B8%8E%E5%8F%98%E6%9B%B4.html">追踪基线与变更</a></td>
+<td>让需求的来龙去脉可查；变更影响如何分析；基线和版本怎样支持协作</td>
+<td>追踪基线与变更能力 / 变更影响记录</td>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K09_%E8%BF%BD%E8%B8%AA%E5%9F%BA%E7%BA%BF%E4%B8%8E%E5%8F%98%E6%9B%B4.html">追踪基线与变更</a></td>
+</tr>
+<tr>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M10_%E6%95%88%E6%9E%9C%E8%AF%84%E4%BB%B7%E4%B8%8E%E8%BF%81%E7%A7%BB.html">效果评价与迁移</a></td>
+<td>做完以后怎样知道有用；把方法迁移到陌生业务；交付一个经得起追问的需求包</td>
+<td>效果评价与迁移能力 / 综合交付包</td>
+<td><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K10_%E6%95%88%E6%9E%9C%E8%AF%84%E4%BB%B7%E4%B8%8E%E8%BF%81%E7%A7%BB.html">效果评价与迁移</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="读法">读法</h2>
+<p>学员：从需求本质与层次顺序学习，做到一个阶段就提交相应成果。工作中查阅：直接按问题找需求本质与层次—效果评价与迁移，使用模板前先读适用边界。讲师：同时阅读模块、原始案例、参考分析与评价材料，先完成自己的示范，再讲授。</p>
+<h2 id="与初版的变化">与初版的变化</h2>
+<p>保留“理解问题—获取证据—形成要求—验证价值”的主线，将质量、数据与过渡单列质量数据与过渡，将追踪和变更单列追踪基线与变更，避免两类内容被功能清单遮盖。每个模块都有独立能力与成果，但同一个需求包持续修订，保持工作连续性。</p>
+<p>全量机器可读映射见<a href="https://github.com/Murphy456/requirement_better/blob/main/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/08_%E9%A1%B9%E7%9B%AE%E7%BB%B4%E6%8A%A4/02_%E5%86%85%E5%AE%B9%E8%BF%BD%E8%B8%AA%E8%A1%A8.csv">内容追踪表</a>。三个样课位于<a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/09_%E6%A0%B7%E8%AF%BE/README.html">样课目录</a>。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

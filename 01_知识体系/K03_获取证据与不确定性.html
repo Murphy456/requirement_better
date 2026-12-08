@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>获取证据与不确定性 · 需求工程</title><meta name="history-source" content="01_知识体系/K03_获取证据与不确定性.md"><meta name="history-source-sha256" content="5620809be210fb22b0860ef0f09bacb7e62ec321750cb434e9fd6019cfa48d37"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>获取证据与不确定性</h1><p class="meta">全程适用 · 核心知识 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#先问发生过什么">先问发生过什么</a></li><li><a href="#证据台账至少保留什么">证据台账至少保留什么</a></li><li><a href="#样本与反证">样本与反证</a></li><li><a href="#验证计划以决策为终点">验证计划以决策为终点</a></li><li><a href="#关联资料">关联资料</a></li></ol></details><article><p><a id="k03-获取证据与不确定性"></a></p>
+
+<h2 id="先问发生过什么">先问发生过什么</h2>
+<p>访谈的起点可以是“最近一次准备月度材料是什么时候”。沿触发、步骤、交接、困难、替代办法和结果追问，必要时请对方展示可分享的材料。问“你是不是需要自动报表”会把候选方案塞进答案。</p>
+<p>任务与进展视角提供了从处境与进展理解选择的视角，但写出一句任务陈述并不能证明需要普遍存在。对情绪、身份和社会关系的解释也应回到具体材料，不替受访者附加动机。</p>
+<h2 id="证据台账至少保留什么">证据台账至少保留什么</h2>
+<p>记录来源标识、取得方式、时间范围、角色、原始内容位置、直接可支持的判断和限制。原话是“对方这样说过”的证据，不自动证明所说事件准确；系统日志是行为记录，也可能受埋点遗漏影响。</p>
+<p>将事实、解释、假设和决定分列，可以让讨论集中在真正不同意的地方。两份材料若都来自同一份报表，不能当成相互独立的核验。冲突材料应保留并解释，不通过删掉少数意见制造一致。</p>
+<h2 id="样本与反证">样本与反证</h2>
+<p>便利样本适合发现问题，却不能直接估计总体比例。工单核对案例五条记录里两条缺资产编号，只能陈述该样本现象。要估计发生率，应先定义总体、抽取方式、字段口径和缺失处理，再决定合适的分析方法。</p>
+<p>寻找反证可以问：哪些人同样做核对却没有抱怨？什么时候手工方法更合适？若字段补齐后返工仍高，原解释还成立吗？对无法验证的高影响假设，可暂停承诺、做小试验或明确接受风险。</p>
+<h2 id="验证计划以决策为终点">验证计划以决策为终点</h2>
+<p>每个假设写清支持或推翻它会改变哪项决定。否则访谈会越做越多，范围却不收敛。不要编造精确的置信度；可以记录证据强弱及其原因。AI可以建议追问和整理材料，但生成的“用户”不属于证据来源。</p>
+<h2 id="关联资料">关联资料</h2>
+<p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M03_%E8%8E%B7%E5%8F%96%E8%AF%81%E6%8D%AE%E4%B8%8E%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7.html">对应课程模块</a> · <a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/00_%E6%A1%88%E4%BE%8B%E8%AF%B4%E6%98%8E.html">主案例</a> · <a href="/requirement_better/07_%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/03_%E6%96%B9%E6%B3%95%E9%80%89%E6%8B%A9.html">方法选择</a></p>
+<p>概念背景参考需求工程术语资料、任务与进展理论说明，见<a href="/requirement_better/07_%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/01_%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0.html">来源登记</a>。本篇的方法步骤、例子和练习为课程原创组织，不是对来源全文的翻译，也不构成认证要求。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

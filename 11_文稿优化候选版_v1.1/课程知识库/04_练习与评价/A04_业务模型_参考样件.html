@@ -1,0 +1,165 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>业务模型 · 参考样件与讲评 · 需求工程</title><meta name="history-source" content="11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A04_业务模型_参考样件.md"><meta name="history-source-sha256" content="312eec53a3ce90290b7c2a0718e5afcf1c057d882f04e9720cf47bd24483a9ed"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="candidate"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">候选讲稿 · 修订参考</p><h1>业务模型 · 参考样件与讲评</h1><p class="meta">全程适用 · 练习与自查 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#第一课--补上缺号交接">第一课 · 补上缺号交接</a></li><li><a href="#第二课--状态与字段">第二课 · 状态与字段</a></li><li><a href="#第三课--走读跨期重开的工单">第三课 · 走读跨期重开的工单</a></li></ol></details><article><p><a id="a04-业务模型--参考样件与讲评"></a></p>
+
+<p>本样件给出一个课堂模型，标记观察步骤和模拟口径。学员可采用其他表述，但须能用同一输入解释各模型的结果。</p>
+<h2 id="第一课--补上缺号交接">第一课 · 补上缺号交接</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>角色及动作</th>
+<th>输出</th>
+<th>依据与限制</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>起点</td>
+<td>财务经办选择 10 月工单并复制列表</td>
+<td>本地表格</td>
+<td>一次工单核对观察单次观察</td>
+</tr>
+<tr>
+<td>缺号分支</td>
+<td>经办发现缺号，联系维修班组查询</td>
+<td>编号查询交接</td>
+<td>一次工单核对观察。班组如何取得编号待查</td>
+</tr>
+<tr>
+<td>观察终点</td>
+<td>经办比对资产台账</td>
+<td>已观察到比对动作</td>
+<td>一次工单核对观察未跟踪后续审批与结算</td>
+</tr>
+<tr>
+<td>补充异常</td>
+<td>若未能查到，记录待核项并待接手</td>
+<td>待核清单</td>
+<td>课堂推演，实际责任人待定</td>
+</tr>
+</tbody></table></div>
+<p>候选目标流程可这样画。部署方式及是否进入首版由方案比较与优先级讨论。</p>
+<figure class="history-diagram"><svg viewBox="0 0 600 700" role="img" aria-label="经办取得快照、核实缺号和比对台账的流程"><defs><marker id="flow-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#346653"></path></marker></defs><path d="M300 107L300 152" stroke="#346653" stroke-width="2" fill="none" marker-end="url(#flow-arrow)"></path><path d="M300 217L300 262" stroke="#346653" stroke-width="2" fill="none" marker-end="url(#flow-arrow)"></path><path d="M300 327L300 372" stroke="#346653" stroke-width="2" fill="none" marker-end="url(#flow-arrow)"></path><text x="312" y="351" font-size="18" fill="#345544">有</text><path d="M185 295H20V650H33" stroke="#346653" stroke-width="2" fill="none" marker-end="url(#flow-arrow)"></path><text x="40" y="365" font-size="18" fill="#345544">无</text><path d="M300 437L300 482" stroke="#346653" stroke-width="2" fill="none" marker-end="url(#flow-arrow)"></path><path d="M300 547L150 617" stroke="#346653" stroke-width="2" fill="none" marker-end="url(#flow-arrow)"></path><text x="237" y="583.5" font-size="18" fill="#345544">已确认</text><path d="M300 547L450 617" stroke="#346653" stroke-width="2" fill="none" marker-end="url(#flow-arrow)"></path><text x="387" y="583.5" font-size="18" fill="#345544">待确认</text><rect x="185" y="45" width="230" height="62" rx="9" fill="#edf4ee" stroke="#8caf9c"></rect><text x="300" y="84" text-anchor="middle" font-size="20" fill="#203c30"><tspan x="300" dy="0">经办选择月份与园区</tspan></text><rect x="185" y="155" width="230" height="62" rx="9" fill="#edf4ee" stroke="#8caf9c"></rect><text x="300" y="181" text-anchor="middle" font-size="20" fill="#203c30"><tspan x="300" dy="0">系统生成授权范围内的</tspan><tspan x="300" dy="25">快照</tspan></text><rect x="185" y="265" width="230" height="62" rx="28" fill="#edf4ee" stroke="#8caf9c"></rect><text x="300" y="304" text-anchor="middle" font-size="20" fill="#203c30"><tspan x="300" dy="0">有缺号记录？</tspan></text><rect x="185" y="375" width="230" height="62" rx="9" fill="#edf4ee" stroke="#8caf9c"></rect><text x="300" y="414" text-anchor="middle" font-size="20" fill="#203c30"><tspan x="300" dy="0">经办发起编号核实</tspan></text><rect x="35" y="620" width="230" height="62" rx="9" fill="#edf4ee" stroke="#8caf9c"></rect><text x="150" y="659" text-anchor="middle" font-size="20" fill="#203c30"><tspan x="150" dy="0">经办比对台账</tspan></text><rect x="185" y="485" width="230" height="62" rx="28" fill="#edf4ee" stroke="#8caf9c"></rect><text x="300" y="524" text-anchor="middle" font-size="20" fill="#203c30"><tspan x="300" dy="0">编号已核实？</tspan></text><rect x="335" y="620" width="230" height="62" rx="9" fill="#edf4ee" stroke="#8caf9c"></rect><text x="450" y="659" text-anchor="middle" font-size="20" fill="#203c30"><tspan x="450" dy="0">保留待核项</tspan></text></svg><figcaption>快照导出之后，缺号仍需核实；待确认项保留可见。</figcaption></figure><ul><li>经办选择月份与园区 → 系统生成授权范围内的快照</li><li>系统生成授权范围内的快照 → 有缺号记录？</li><li>有缺号记录？ → 经办发起编号核实（有）</li><li>有缺号记录？ → 经办比对台账（无）</li><li>经办发起编号核实 → 编号已核实？</li><li>编号已核实？ → 经办比对台账（已确认）</li><li>编号已核实？ → 保留待核项（待确认）</li></ul>
+<p>候选改进是减少跨页面复制。查号仍需经办与班组或台账维护角色协作。缺号后挂起是候选处理。实际管理责任须核实。</p>
+<h2 id="第二课--状态与字段">第二课 · 状态与字段</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>原状态</th>
+<th>事件与条件</th>
+<th>下一状态</th>
+<th>当前最近关闭时间及历史</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>处理中</td>
+<td>班组提交处理结果</td>
+<td>已完成</td>
+<td>当前关闭时间为空</td>
+</tr>
+<tr>
+<td>已完成</td>
+<td>主管确认</td>
+<td>已关闭</td>
+<td>写入本次关闭时间，保留相应历史事件</td>
+</tr>
+<tr>
+<td>已关闭</td>
+<td>主管批准重开</td>
+<td>处理中</td>
+<td>清空当前最近关闭时间，原关闭事件留在历史</td>
+</tr>
+<tr>
+<td>已完成</td>
+<td>普通经办尝试直接关闭</td>
+<td>保持已完成</td>
+<td>拒绝动作，字段与历史不变</td>
+</tr>
+<tr>
+<td>已关闭</td>
+<td>未经批准尝试重开</td>
+<td>保持已关闭</td>
+<td>拒绝动作，字段与历史不变</td>
+</tr>
+</tbody></table></div>
+<p>以上非法操作结果为教学设计候选。工单当前状态和当前最近关闭时间来自申请时点的工单数据，历史事件用于复核。月份边界规则对十月采用 Asia/Shanghai 的 10 月 1 日 00:00 含起点，11 月 1 日 00:00 不含终点。已获授权且状态合格的工单即使缺资产编号，也按缺失资产编号的处理规则保留，标记缺号。</p>
+<p>业务对象为工单，最少保留工单标识、园区、当前状态、当前最近关闭时间和资产编号。历史事件与申请快照是用于解释它的两组关联记录。授权园区来自授权信息，申请时点来自申请记录。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>规则条件</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>缺号但符合导出范围</td>
+<td>已授权，申请快照时已关闭且时间在选月</td>
+<td>保留该行，编号为空，标缺失。申请时点的状态筛选规则、缺失资产编号的处理规则</td>
+</tr>
+<tr>
+<td>已生成文件，下载时权限失效</td>
+<td>文件中的园区范围不再具备当前授权</td>
+<td>拒绝整个文件并提示重新申请。申请、生成与下载的权限规则</td>
+</tr>
+<tr>
+<td>已授权、当前关闭时间在次月起点</td>
+<td>计时采用 Asia/Shanghai，选此前一月</td>
+<td>排除此行，即使当前为已关闭。月份边界规则、申请时点的状态筛选规则</td>
+</tr>
+</tbody></table></div>
+<p><a id="第三课--走读-wo-106"></a></p>
+<h2 id="第三课--走读跨期重开的工单">第三课 · 走读跨期重开的工单</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>申请时点</th>
+<th>当前状态</th>
+<th>当前关闭时间</th>
+<th>十月业务快照结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>10 月 31 日 10:00</td>
+<td>已关闭</td>
+<td>10 月 30 日 16:00</td>
+<td>在给定事件序列和授权假设下纳入</td>
+</tr>
+<tr>
+<td>11 月 3 日 10:00</td>
+<td>处理中</td>
+<td>空</td>
+<td>排除，原关闭事件仍留在历史</td>
+</tr>
+</tbody></table></div>
+<p>两个时点都是按规则推演。未据此认定 10 月 31 日实际产生过文件。「十月已结算工单」将时点快照说成已完成的结算。请财务经办提供历史复核使用的材料及用途，请业务负责人确认首版边界。若固定版本必需，要再讨论保存规则和责任。</p>
+<p>按 <a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">业务一致性维度</a> 讲评。模型发生矛盾时请学员用一条实例找出具体节点、字段或规则。能说明正常与异常、来源明确、同一工单走读相容，达到基本要求。再能用反例解释适用边界，并明确待确认事项，表现更稳健。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

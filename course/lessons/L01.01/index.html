@@ -1,0 +1,63 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一句诉求里有几层意思 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M01/L01.01_一句诉求里有几层意思.md"><meta name="history-source-sha256" content="604051798bc7aebe1478bbc958f316dc64353719b50aac75d4bd69b489117ee3"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>一句诉求里有几层意思</h1><p class="meta">明确问题 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-听完原话先写自己的判断">听完原话，先写自己的判断</a></li><li><a href="#03001300-拆开目标需要能力和约束">拆开目标、需要、能力和约束</a></li><li><a href="#13002000-选做完成需求层次图并互查">选做：完成需求层次图并互查</a></li><li><a href="#20002500-讲评与离场检查">讲评与离场检查</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><h3>招聘专员的访谈摘录</h3><blockquote>
+<p>我刷一会儿就忘了刚才哪份简历写过数据核验，得翻回去找。能不能让助手自动刷，顺便每份打个分，告诉我为什么推荐？</p>
+</blockquote><p>这是一位角色的陈述。先记录她说的事，再写需要确认的事。材料未给出发生频率、耗时、其他招聘专员的做法和自动方式的接入条件。</p><p><a></a></p><h3>招聘授权与使用规则</h3><p>课堂设定：招聘专员只能筛查自己当前获授权岗位下可访问的简历。联系方式不用于岗位说明匹配，也不应出现在推荐理由中。若岗位授权撤回，招聘专员在助手中再次查看该岗位历史结果时，应得到无权访问的提示。平台能否支持自动模式以及支持到什么范围，需要另行核实。</p><p><a></a></p></section><article><p><a id="l0101-一句诉求里有几层意思"></a></p>
+
+<p>一位招聘专员想让助手自动刷简历并打分。先分清她报告的困难、我们提出的解释，以及尚未确认的接入条件。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>准备 <a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/00_%E6%A1%88%E4%BE%8B%E8%AF%B4%E6%98%8E.html">招聘助手案例</a>、<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">模拟材料</a>中的招聘专员的访谈摘录、招聘授权与使用规则，以及<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/02_%E8%AF%95%E8%AE%B2%E5%AD%A6%E5%91%98%E9%A1%B5.html#a01--%E4%BB%8E%E4%B8%80%E5%8F%A5%E8%87%AA%E5%8A%A8%E5%88%B7%E7%AE%80%E5%8E%86%E7%9A%84%E8%AF%89%E6%B1%82%E5%BC%80%E5%A7%8B">学员页需求层次图</a>。课前只发空白作答区。招聘授权与使用规则约第 9 分钟单独投放。</p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-听完原话先写自己的判断">听完原话，先写自己的判断</h2><details class="teaching-note"><summary><p>（显示招聘专员的访谈摘录，请学员先写下「我知道什么」和「我下一步会做什么」，给 60 秒。）</p></summary></details><p>我们来看看一家小公司的招聘专员怎么说。「我刷一会儿就忘了刚才哪份简历写过数据核验，得翻回去找。能不能让助手自动刷，顺便每份打个分，告诉我为什么推荐？」</p><p>假如你是接需求的产品经理，写完第一句就想去看招聘平台的接口，我能理解。先留一分钟，看你要查接口的决定是从哪句话来的。她说的是自己回头找过信息，还是这个公司每天都有一批简历必须自动刷？</p><details class="teaching-note"><summary><p>（请两人读答案。在白板并排写「一位招聘专员提出想自动刷」和「所有招聘专员都需要自动抓取全部简历」。给 20 秒圈出第二句加进去的词。）</p></summary></details></section>
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-拆开目标需要能力和约束">拆开目标、需要、能力和约束</h2><details class="teaching-note"><summary><p>（03:00–05:00 回读招聘专员的访谈摘录，在白板写「她的原话」「我的解释」「下一步要查」。）</p></summary></details><p>她报告自己回头找过经历。这支持我们去看看初筛中有没有反复翻看。它还没交代这件事多常发生、具体卡在哪一步。你可以问「上一次翻回去时，你想确认什么？找到以后记在了哪里？」如果耗时主要在判断一段经历是否支持岗位说明，光让平台多翻几页，招聘专员手上的难题还在。</p><details class="teaching-note"><summary><p>（05:00–09:00 逐项写入目标、角色需要、候选能力、约束。每写一项，请学员说这句话在回答谁的问题。）</p></summary></details><p>目标可以先写「减少初筛中回头翻找和摘录证据的时间」。省多少、需要保住什么筛查质量，去看看现有工作再定。</p><p>角色需要写到任务上。比如招聘专员筛运营分析专员时，要知道一份简历里哪段经历支持岗位说明的要求，还有哪些要核对。</p><p>候选能力可以是把评分、推荐理由和证据位置放在同一条结果里。她还提了自动刷。我们可以把它拆成两个决定：谁把待查简历带进来，以及谁来比对岗位说明。手动选入简历也可以由助手辅助比对，两项决定分别验证。</p><p>约束先写待查。她想省时间，能看哪些岗位和资料，得另外找依据。</p><details class="teaching-note"><summary><p>（09:00–13:00 单独发招聘授权与使用规则。给 45 秒，问它改变哪一行。请两人分别回答岗位范围和结果内容。）</p></summary></details><p>现在有了课堂规则。招聘专员只能筛她当前有权查看的岗位简历。推荐理由和岗位说明有关，联系方式不在里面。已经撤回岗位权限时，以前在助手里看到过结果，也不能再次打开。请回到第一稿，把「全部简历」修成「当前获授权岗位下可访问的简历」，旁边标招聘授权与使用规则。留着原句，我们要看改动发生在哪里。</p><p>到第 12 分钟追问一句：「约束已经拿到了，那能确认平台支持自动刷了吗？」请学员说清楚还要问谁、查什么条件。</p><p><a id="13002000-完成-a01-并互查"></a></p></section>
+
+
+
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做完成需求层次图并互查">选做：完成需求层次图并互查</h2><details class="teaching-note"><summary><p>（13:00–14:00 交代任务。14:00–16:30 独立填表，16:30–18:30 两人互查，18:30–20:00 个人修订。）</p></summary></details><p>把目标、角色需要和候选能力各写一条，把招聘授权与使用规则的范围和出处填进去。最后留一个答案出来就会改变方案的问题。比如「招聘专员省时间最大的机会在找简历还是读简历？请她走一遍最近一次初筛。」</p><p>互查时指着对方的一行问「这个词在原话里找得到吗？」也可以问「你写的分数对应哪条要求？没找到经历时准备怎么记？」对方答不出来，就在稿子上注明待确认。</p></section>
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-讲评与离场检查">讲评与离场检查</h2><details class="teaching-note"><summary><p>（展示<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/03_%E8%AE%B2%E8%AF%84%E5%8F%82%E8%80%83.html#a01--%E7%9B%AE%E6%A0%87%E8%A7%92%E8%89%B2%E9%9C%80%E8%A6%81%E8%83%BD%E5%8A%9B%E4%B8%8E%E7%BA%A6%E6%9D%9F">讲评参考需求层次图</a>，选一条学员答案对照。）</p></summary></details><p>有人写了「低于 60 分自动淘汰」。看一下材料，目前只说给分和给理由。问用人经理对哪一项岗位要求需要什么证据，再处理没有写清的经历。这时可以写「证据不足待核对」，让现场讨论能往前走。</p><p>最后用一分钟写两句：招聘授权与使用规则改了我哪个判断？还有哪个问题要找谁确认？下一次我们会把目标、招聘专员的工作和系统能力用一条线连起来，看看中间哪一步需要补依据。</p></section>
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K01_%E9%9C%80%E6%B1%82%E6%9C%AC%E8%B4%A8%E4%B8%8E%E5%B1%82%E6%AC%A1.html">需求本质与层次 · 核心知识</a></p><p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M01_%E9%9C%80%E6%B1%82%E6%9C%AC%E8%B4%A8%E4%B8%8E%E5%B1%82%E6%AC%A1.html">需求本质与层次 · 教学设计</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A01_%E9%9C%80%E6%B1%82%E5%B1%82%E6%AC%A1%E5%9B%BE_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">需求层次图 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A01_%E9%9C%80%E6%B1%82%E5%B1%82%E6%AC%A1%E5%9B%BE_%E5%AD%A6%E5%91%98%E9%A1%B5.html">需求层次图 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/revisions/L01.01/">候选讲稿（修订参考）：一句诉求里有几层意思</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M01/L01.01_%E4%B8%80%E5%8F%A5%E8%AF%89%E6%B1%82%E9%87%8C%E6%9C%89%E5%87%A0%E5%B1%82%E6%84%8F%E6%80%9D.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

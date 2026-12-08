@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>诊断、综合与迁移任务 · 需求工程</title><meta name="history-source" content="04_练习与评价/03_诊断与结课任务.md"><meta name="history-source-sha256" content="0e3bdff878c53823db0ccc8a47a69797bbd6a9da4262e57d88378d7cfa958a42"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>诊断、综合与迁移任务</h1><p class="meta">全程适用 · 练习与自查 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#课前诊断20分钟不计总评">课前诊断：20分钟，不计总评</a></li><li><a href="#综合任务工单核对案例需求包">综合任务：工单核对案例需求包</a></li><li><a href="#公开迁移练习会议室预约练习">公开迁移练习：会议室预约练习</a></li><li><a href="#结课计分迁移首次释放的等难变式90分钟">结课计分迁移：首次释放的等难变式，90分钟</a></li><li><a href="#参考分析的使用">参考分析的使用</a></li></ol></details><article>
+<h2 id="课前诊断20分钟不计总评">课前诊断：20分钟，不计总评</h2>
+<p>情境：“部门负责人希望每周自动收到一张经营报表，觉得现在手工整理太慢。”除此之外没有更多证据。</p>
+<p>提交：你会先问的5个问题；你目前能说与不能说的结论；至少两种可能处理办法；一条暂时不应承诺的事项。评价者观察学员是否直接写功能、是否区分事实与推断、是否考虑实际使用者和口径，不要求写长文。</p>
+<p>诊断只决定补修重点。对已能识别问题的学员增加反例练习；对术语不熟悉的学员先读需求本质与层次、目标范围与干系人，避免以术语熟练掩盖判断能力差异。</p>
+<p><a id="综合任务case-01需求包"></a></p>
+<h2 id="综合任务工单核对案例需求包">综合任务：工单核对案例需求包</h2>
+<p>使用主案例全部材料，按十份阶段成果完成一套有版本的成果。最终用一页索引导航，不限制唯一排版。要求展示至少一条从减轻核对准备负担的目标到验收的完整链，并处理回写台账并自动结算的变更请求。用 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A09_%E5%8F%98%E6%9B%B4%E5%BD%B1%E5%93%8D_%E5%AD%A6%E5%91%98%E9%A1%B5.html">变更影响记录学员页</a>登记影响和回归范围，用 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A10_%E7%BB%BC%E5%90%88%E4%BA%A4%E4%BB%98_%E5%AD%A6%E5%91%98%E9%A1%B5.html">综合交付包学员页</a>提交索引、效果计划和个人答辩记录。</p>
+<p>参考答案可用于学习，但结课提交必须说明自己的取舍、修订理由及仍然未知的事项。提交中记录AI用于哪些步骤、哪些内容经人工核查。不得上传未经授权的单位资料。</p>
+<p>答辩时评价者随机选择权限、跨期、数据缺失或变更中的一个反例，要求学员定位受影响的规则、需求和验收。小组成果之外，每位成员都需独立回答。</p>
+<p><a id="公开迁移练习case-02会议室预约"></a></p>
+<h2 id="公开迁移练习会议室预约练习">公开迁移练习：会议室预约练习</h2>
+<p>此题与参考分析公开，用于课堂短练习和自主练习，不能作为结课30%的陌生情境计分题。完整演练可按90分钟进行；若另做完整演练，属于选修补充时间，不挤占正式计分任务。</p>
+<p>基础材料：行政负责人抱怨“总有人订了会议室不来”；两处办公室开放时间不同；访客接待有固定安排；缺少可靠使用统计。预约系统目前只有创建和取消功能。</p>
+<p>补充教学规则：办公室A工作日09:00—18:00开放，办公室B工作日08:00—20:00开放；访客接待预约由行政确认。以上是模拟规则，不代表行业规范。爽约释放阈值、签到方式与延长规则未定。</p>
+<p>交付一份精简需求包，覆盖全部8个评分维度：问题与范围、证据及未知、最小状态/规则模型、两种以上方案、关键功能与质量条件、正常和异常验收、追踪及变更影响、效果计划。可复用模板，但应说明删减理由。</p>
+<p>完整演练时可在第60分钟注入变更：“重要访客预约不得因未签到而自动释放。”学员需说明它改变什么、与原方案是否冲突、谁应决定。不能直接把所有预约都设成永久保留。</p>
+<p>本题允许没有唯一方案。评价者检查学员是否识别已知与未知、是否会按情境调整，而不是是否写出某个预设阈值。闭卷与开放资料方式由班级决定，但前后测应保持可比较条件。</p>
+<h2 id="结课计分迁移首次释放的等难变式90分钟">结课计分迁移：首次释放的等难变式，90分钟</h2>
+<p>由讲师在正式授课前另备未讲解、未向学员公开答案的任务，首次在计分时发放；不将公开会议室预约练习换个机构名称就当成陌生题。任务至少改变业务对象、一条关键约束和变更条件，同时保持三类角色、一个外部依赖、一个证据冲突和一项未确认质量要求的复杂度。可选共享设备借用或服务排班等无需专业资质的情境。</p>
+<p>交付仍覆盖八个量规维度：问题与范围、证据、最小模型、方案取舍、功能及质量要求、验收、追踪变更、效果计划。第60分钟发放一条真正改变规则的新增信息，剩余30分钟处理影响和整理。整个90分钟纳入第8周2小时独立作业，另30分钟整理综合项目；不计入把方法迁移到陌生业务的25分钟课内时间。</p>
+<p>讲师先请未参与编题者试做，校准难度、阅读量、所需领域知识和时间；准备独立评分锚点，考试后再公开分析。实际计分题、试做及校准记录由讲师在开课前完成。计分前只向承担编题、试做或评分的人员发放。若学员事先接触题目，换用另一等难变式并记录原因。前后测也不能复用已讲解题来宣称能力提升。</p>
+<h2 id="参考分析的使用">参考分析的使用</h2>
+<p>参见<a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/04_%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88%E4%B8%8E%E8%AE%B2%E5%B8%88%E6%8C%87%E5%8D%97.html">参考答案与讲师指南</a>。主案例是练习材料，不是盲测题；正式效果评估应采用难度相近但未提前公开答案的另一个情境。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>追踪基线与变更 · 需求工程</title><meta name="history-source" content="11_文稿优化候选版_v1.1/课程知识库/01_知识体系/K09_追踪基线与变更.md"><meta name="history-source-sha256" content="41ccbc901381e08730a137e750f9f72e699c00bed96c886640ec4e83854e952e"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="candidate"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">候选讲稿 · 修订参考</p><h1>追踪基线与变更</h1><p class="meta">全程适用 · 核心知识 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#追踪是为了回答变化的问题">追踪是为了回答变化的问题</a></li><li><a href="#状态与版本不要混用">状态与版本不要混用</a></li><li><a href="#分析一次变更">分析一次变更</a></li><li><a href="#管理强度随风险调整">管理强度随风险调整</a></li><li><a href="#关联资料">关联资料</a></li></ol></details><article><p><a id="k09-追踪基线与变更"></a></p>
+
+<h2 id="追踪是为了回答变化的问题">追踪是为了回答变化的问题</h2>
+<p>当客户修改一句话，团队需要知道哪些目标、规则、数据、需求和测试受到影响。最小追踪可以从唯一编号与关系表开始，不必先采购复杂工具。关系应说明原因，仅仅互贴链接还不足以解释依赖。</p>
+<p>需求可能来自多份证据，也可能由一项组织约束直接产生；一份证据也能支持多个需求。发现孤立条目时要问来源为何缺失，不机械要求每条都必须来自访谈。</p>
+<h2 id="状态与版本不要混用">状态与版本不要混用</h2>
+<p>版本标识内容变了，状态表示工作进展或决策位置。“已确认”说明特定版本已获得相应认可，不等于已排期；“已交付”不等于业务效果已验证。状态转换要有责任和条件。</p>
+<p>基线提供共同参照。提出变化时保留原内容、理由和影响，形成新的决定；不要把历史记录覆盖成仿佛大家从一开始就这么想。</p>
+<h2 id="分析一次变更">分析一次变更</h2>
+<p>先写新旧差异，再检查目标与范围、业务规则、状态、字段、权限、外部依赖、质量、测试、迁移与计划。区分确定影响与待调查影响，找到最关键的决策问题。</p>
+<p>工单核对案例的回写台账并自动结算的变更请求从导出扩展到回写与结算，改变了数据控制责任。只估两天开发时间是不完整分析；合理处理可以是先调研、另立范围、分期或拒绝，理由要能追溯。</p>
+<h2 id="管理强度随风险调整">管理强度随风险调整</h2>
+<p>个人工具可用简短决策日志；多团队系统可能需要正式批准和基线控制。缩减材料不代表省掉判断。练习：用一页说明回写台账并自动结算的变更请求的影响、待确认项、决策角色和最小重新验证范围。</p>
+<h2 id="关联资料">关联资料</h2>
+<p><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M09_%E8%BF%BD%E8%B8%AA%E5%9F%BA%E7%BA%BF%E4%B8%8E%E5%8F%98%E6%9B%B4.html">对应课程模块</a> · <a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/00_%E6%A1%88%E4%BE%8B%E8%AF%B4%E6%98%8E.html">主案例</a> · <a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/07_%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/03_%E6%96%B9%E6%B3%95%E9%80%89%E6%8B%A9.html">方法选择</a></p>
+<p>概念背景参考需求工程术语资料、需求工程基础课程目录，见<a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/07_%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/01_%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0.html">来源登记</a>。本篇的方法步骤、例子和练习为课程原创组织，不是对来源全文的翻译，也不构成认证要求。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

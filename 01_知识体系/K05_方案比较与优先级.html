@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>方案比较与优先级 · 需求工程</title><meta name="history-source" content="01_知识体系/K05_方案比较与优先级.md"><meta name="history-source-sha256" content="cb3d29a1286c1ac62006d370bc428186bf05ce82f27ba270f9ca1f0126e807b6"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>方案比较与优先级</h1><p class="meta">全程适用 · 核心知识 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#先确保比较的是同一个问题">先确保比较的是同一个问题</a></li><li><a href="#分开处理必要条件与偏好">分开处理必要条件与偏好</a></li><li><a href="#如何切首版">如何切首版</a></li><li><a href="#选做练习">选做练习</a></li><li><a href="#关联资料">关联资料</a></li></ol></details><article><p><a id="k05-方案比较与优先级"></a></p>
+
+<h2 id="先确保比较的是同一个问题">先确保比较的是同一个问题</h2>
+<p>候选方案需要共用目标和主要约束。否则“人工处理很麻烦”和“建设平台能解决所有问题”只是两段不同的叙述。将每个方案的适用范围、残留问题、成本来源、依赖与失败后果写出来，再讨论取舍。</p>
+<p>至少考虑一次无需新增软件的办法，如统一口径、调整责任或取消无价值步骤。这不是为了证明系统没有用，而是识别真正需要技术承担的部分。</p>
+<h2 id="分开处理必要条件与偏好">分开处理必要条件与偏好</h2>
+<p>访问控制等被确认的必要条件先决定方案是否可行，不能靠其他优点的高分抵消。进入可行集合后，再比较目标贡献、覆盖场景、投入、机会成本和不确定性。</p>
+<p>排序表可以暴露分歧，但数字只是输入假设的压缩表达。若把一个权重稍作调整，排名就完全反转，应回头讨论证据与偏好，而不是宣布第一名科学胜出。没有可信成本估算时，用区间和依赖说明比伪精确更诚实。</p>
+<h2 id="如何切首版">如何切首版</h2>
+<p>围绕一个完整任务切出可用范围：起点、正常操作、结果、关键失败和保护条件都要有。工单核对案例可以先支持授权园区的核对准备，但不能省掉权限与缺失提示；否则“最小”会变成让用户承担未说明风险。</p>
+<p>记录暂不做事项的原因和重新考虑条件。新证据出现时，可以改范围；过去的决定应保留，便于说明为什么当时合理、现在需要调整。</p>
+<p><a id="练习"></a></p>
+<h2 id="选做练习">选做练习</h2>
+<p>给定三种方案：仅补齐资产字段、受控导出加字段治理、跨系统自动结算。分别说明最可能改善的工作、最危险的假设及最便宜的验证办法。答案允许不同，但不能让所有风险都只出现在自己不喜欢的方案中。</p>
+<h2 id="关联资料">关联资料</h2>
+<p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M05_%E6%96%B9%E6%A1%88%E6%AF%94%E8%BE%83%E4%B8%8E%E4%BC%98%E5%85%88%E7%BA%A7.html">对应课程模块</a> · <a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/00_%E6%A1%88%E4%BE%8B%E8%AF%B4%E6%98%8E.html">主案例</a> · <a href="/requirement_better/07_%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/03_%E6%96%B9%E6%B3%95%E9%80%89%E6%8B%A9.html">方法选择</a></p>
+<p>概念背景参考需求与设计分类说明、需求工程基础课程目录，见<a href="/requirement_better/07_%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/01_%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0.html">来源登记</a>。本篇的方法步骤、例子和练习为课程原创组织，不是对来源全文的翻译，也不构成认证要求。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

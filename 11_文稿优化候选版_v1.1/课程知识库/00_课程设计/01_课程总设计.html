@@ -1,0 +1,116 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>需求分析与需求开发：面向产品与业务人员的工程实践 · 需求工程</title><meta name="history-source" content="11_文稿优化候选版_v1.1/课程知识库/00_课程设计/01_课程总设计.md"><meta name="history-source-sha256" content="c2708a54d876603fc9062fb8aafb7f2533749a523caff36b3903e7d60157a1d1"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="candidate"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">候选讲稿 · 修订参考</p><h1>需求分析与需求开发：面向产品与业务人员的工程实践</h1><p class="meta">全程适用 · 课程设计 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#1-课程要解决的工作问题">1. 课程要解决的工作问题</a></li><li><a href="#2-设计选择及其理由">2. 设计选择及其理由</a></li><li><a href="#3-三个设计要求如何落到成果">3. 三个设计要求如何落到成果</a></li><li><a href="#4-学完后必须能完成什么">4. 学完后必须能完成什么</a></li><li><a href="#5-课程结构工作量与依赖">5. 课程结构、工作量与依赖</a></li><li><a href="#6-内容边界">6. 内容边界</a></li><li><a href="#7-本次交付的完成定义">7. 本次交付的完成定义</a></li><li><a href="#8-维护责任与未决事项">8. 维护责任与未决事项</a></li></ol></details><article>
+<h2 id="1-课程要解决的工作问题">1. 课程要解决的工作问题</h2>
+<p>产品与业务人员经常夹在三句话之间：“客户就是这么说的”“开发说不清楚做不了”“做完了怎么还是不好用”。课程训练的是从业务变化到需求交付的完整判断能力：解释为什么要做，找到可信依据，建立一致的业务模型，协商可行范围，把要求表达至可实施、可验收，并在运行中检查价值。</p>
+<p>主要学员是产品经理、业务分析师、业务骨干和负责数字化项目的业务负责人。开发、测试人员可参加联合评审，但课程不以编程、架构设计和认证考试为目标。前置条件是能描述一个自己熟悉的工作流程；没有真实项目的学员使用仓库提供的模拟案例。</p>
+<p>本课程把“需求开发”操作性地界定为获取、分析、表达、确认及协商需求；把版本、追踪、变更和状态维护归入需求管理。两者反复交互，不是分析结束后才开始管理。这个划分用于教学，不宣称是唯一的行业术语体系。</p>
+<h2 id="2-设计选择及其理由">2. 设计选择及其理由</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>备选组织方式</th>
+<th>优点</th>
+<th>代价</th>
+<th>本版处理</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>按访谈、原型、PRD等工具组织</td>
+<td>入门快，便于查阅</td>
+<td>容易会填表却不会判断</td>
+<td>工具放入方法与模板区</td>
+</tr>
+<tr>
+<td>按认证知识域组织</td>
+<td>术语和覆盖范围较完整</td>
+<td>容易弱化业务情境和能力迁移</td>
+<td>用官方资料校准概念，不以考纲代替教学</td>
+</tr>
+<tr>
+<td>按完整业务任务组织，知识与评价交叉映射</td>
+<td>学员可沿一个案例完成闭环</td>
+<td>案例、作业和课程需要共同维护</td>
+<td>采用此方案</td>
+</tr>
+</tbody></table></div>
+<p>用户已明确产品与业务人员优先，并授权深化设计、建设知识库和推送指定仓库。10模块、30课、8周和下述工作量是本版设计建议，不是经用户确认的商业承诺；可在试讲后调整。</p>
+<h2 id="3-三个设计要求如何落到成果">3. 三个设计要求如何落到成果</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>要求</th>
+<th>本版的具体做法</th>
+<th>可检查的证据</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>系统性</td>
+<td>覆盖目标、情境、获取、建模、取舍、规格、质量、确认、变更、效果</td>
+<td>10模块完整课程地图</td>
+</tr>
+<tr>
+<td>体系性</td>
+<td>能力→课时→练习→成果→评分→来源形成关联</td>
+<td>能力矩阵、课程地图、内容追踪表</td>
+</tr>
+<tr>
+<td>科学性</td>
+<td>区分事实、推断和假设；说明方法边界；记录反例；以试点评估教学</td>
+<td>来源登记、案例证据台账、量规、试点方案</td>
+</tr>
+</tbody></table></div>
+<p>“有标准参考”和“具有教学效果”是两件事。官方规范为术语和工作实践提供依据，不能证明本课已经提升学员能力。课程效果目前尚未经过实证验证。评分阈值、课时和样本规模都是待试点校准的设计参数。</p>
+<h2 id="4-学完后必须能完成什么">4. 学完后必须能完成什么</h2>
+<p>学员独立处理一个陌生业务任务，提交有出处的问题定义与证据，说明角色冲突与范围，建立关键业务模型，比较至少两种处理方案，给出可追踪的需求与验收条件，解释一次变更的影响，并提出能区分功能交付与业务效果的验证办法。评价看判断依据，不看文档厚度。</p>
+<p>最终成果是一个小而完整的需求包。复杂项目需要扩展领域规范、安全分析等专门工作，本课只训练识别依赖和组织协作，不能替代领域资质或专业审查。</p>
+<h2 id="5-课程结构工作量与依赖">5. 课程结构、工作量与依赖</h2>
+<p>10模块各3课；每课教学25分钟，包含讲解、示范与短练习，共750分钟，即12.5小时。4次联合工作坊各90分钟，共6小时。课外独立作业建议15小时，合计33.5小时。阅读、成果完善、20分钟诊断和90分钟计分迁移均包含在独立作业预算中；补修和真实访谈协调另计。建议8周，每周约4—5小时，工作坊周适当增加。</p>
+<p>需求本质与层次 → 目标范围与干系人目标、范围与角色 → 获取证据与不确定性证据获取 → 业务建模与规则业务建模 → 方案比较与优先级方案与优先级 → 功能需求表达 → 质量数据与过渡质量、数据与过渡 → 需求确认与验收确认与验收 → 追踪基线与变更追踪与变更 → 效果评价与迁移效果与综合交付。</p>
+<p>主线按学习依赖组织，实际工作允许返回前面的模块。质量数据与过渡的质量与数据问题应从目标范围与干系人就进入问题清单；需求确认与验收的确认活动应从获取证据与不确定性就开始。AI辅助从获取证据与不确定性起嵌入，最后用同一标准审查其产物。</p>
+<h2 id="6-内容边界">6. 内容边界</h2>
+<p>包含：商业目标与业务机会、用户需要和组织约束、获取与证据、业务流程与状态、规则与数据、优先级、需求质量、非功能要求、确认、协商、追踪、变更、效果评价和AI辅助。</p>
+<p>暂不展开：完整软件架构、编程实现、销售谈判、增长运营、考试押题、所有行业专有规范。课程可与“爆款产品开发”衔接：前者负责需求决策和交付深度，后者可继续负责产品实现、市场与运营。本次不修改其他仓库。</p>
+<h2 id="7-本次交付的完成定义">7. 本次交付的完成定义</h2>
+<ul>
+<li>完成总设计、能力矩阵、30课详细教学设计和10篇核心知识说明。</li>
+<li>提供一个材料可追溯的模拟主案例、迁移练习、模板、量规及三个完整样课教学稿。</li>
+<li>每课包含可观察目标、关键判断、活动、成果、评价和关联资料；不能只有标题。</li>
+<li>知识条目包含方法、例子、适用条件、误用提醒和来源；原创例子与外部事实明确区分。</li>
+<li>相对链接有效，GitHub与Obsidian都能阅读，不依赖插件。</li>
+<li>推送到 Murphy456/requirement_better 后回读核验提交和文件。</li>
+</ul>
+<p>本版是课程设计与知识库v1.0，不冒充已完成全部30课逐字稿、视频或真实试教。三个样课以外的课程为可据以生产教学内容的详细设计，后续生产状态逐项登记。</p>
+<h2 id="8-维护责任与未决事项">8. 维护责任与未决事项</h2>
+<p>课程负责人决定学习目标、范围、版本和是否进入试教；讲师负责教学设计；领域复核者检查业务案例；试教评价者独立评分。真实人员尚未指定，以角色表达，不虚构参与者或批准记录。</p>
+<p>后续待确认：首期学员行业、授课方式、讲师资源、真实案例授权和商业安排。这些不阻止当前通用设计与知识库交付。不得为了填满材料而编造真实访谈或课程成效。</p>
+<p>来源基础与访问限制见<a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/07_%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/01_%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0.html">来源登记</a>；课程目标与评价的对齐方式参考其中教学目标编写建议。所有具体案例、教法组合和工作量为本课程原创设计。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

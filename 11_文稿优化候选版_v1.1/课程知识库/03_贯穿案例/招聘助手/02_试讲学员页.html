@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>招聘助手 · 三节试讲学员页 · 需求工程</title><meta name="history-source" content="11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/02_试讲学员页.md"><meta name="history-source-sha256" content="6e2f21cd74825ef6bf82cd34a037ae1e096c9b0af72b5006bb28f846468ececc"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="candidate"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">候选讲稿 · 修订参考</p><h1>招聘助手 · 三节试讲学员页</h1><p class="meta">全程适用 · 案例材料 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#-从一句自动刷简历的诉求开始">· 从一句自动刷简历的诉求开始</a></li><li><a href="#-三份材料各支持哪一句话">· 三份材料各支持哪一句话</a></li><li><a href="#-把打分要快写成可测的要求">· 把「打分要快」写成可测的要求</a></li></ol></details><article>
+<p>按讲师指示领取各节的材料卡和作答区。先完成独立判断，再查看补充材料或讲评。材料使用虚构数据。</p>
+<p><a id="a01--从一句自动刷简历的诉求开始"></a></p>
+<h2 id="-从一句自动刷简历的诉求开始">· 从一句自动刷简历的诉求开始</h2>
+<p>先读招聘专员的访谈摘录，填完初判。收到招聘授权与使用规则后，在原判断旁留下修订。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>初判或修改后的内容</th>
+<th>材料编号或待确认对象</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>招聘专员原话中已知的事实</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>候选业务目标</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>谁在什么场景下需要完成什么</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>候选系统能力 / 招聘专员提出的方式</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>已知的限制</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>下一条要查的问题</td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>修订记录：我原来写____。看到____以后改成____，因为____。</p>
+<p><a id="a03--三份材料各支持哪一句话"></a></p>
+<h2 id="-三份材料各支持哪一句话">· 三份材料各支持哪一句话</h2>
+<p>先读五行初筛记录，收到招聘专员的访谈摘录、一次初筛观察记录后再加入它们。写出证据栏为空白的两种样本比例，给各自的分母命名。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>在哪一行或哪一步查到</th>
+<th>直接支持什么</th>
+<th>还不能回答什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>招聘专员的访谈摘录</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>一次初筛观察记录</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>五行初筛记录</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>把「全公司 40% 的简历没有数据核验经验，自动刷就能解决」改成可由样本和观察支持的判断。再写一项能区分简历源信息不足和记录遗漏的核查动作。</p>
+<p><a id="a07--把打分要快写成可测的要求"></a></p>
+<h2 id="-把打分要快写成可测的要求">· 把「打分要快」写成可测的要求</h2>
+<p>用整批简历处理的性能候选要求的模拟台账计算两次比例，再给「快」写一条候选条款。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>统计口径</th>
+<th>分子</th>
+<th>分母</th>
+<th>结果及它能回答的问题</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>受理且符合测试口径的任务</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>截止时结果完整可打开的任务</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>时间起点____，可观察的终点____，负载和规模____，数据和环境____，观察截止____，达标标准____。写一项应找谁确认的条件，以及一项需要另外观察的业务效果。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

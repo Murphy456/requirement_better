@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>把范围切成能验证的首版 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M05/L05.03_把范围切成能验证的首版.md"><meta name="history-source-sha256" content="10e62e6e76407d33f443a9473d0a1fff751abe1269ebaf80806d336b17308bcc"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>把范围切成能验证的首版</h1><p class="meta">方案与规格 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-一张表能下载工作就走完了吗">一张表能下载，工作就走完了吗</a></li><li><a href="#03001300-沿一项任务划范围和试点停止条件">沿一项任务划范围和试点停止条件</a></li><li><a href="#13002000-选做划完首版写下一步怎么验">选做：划完首版，写下一步怎么验</a></li><li><a href="#20002500-交一份能讨论的范围决策">交一份能讨论的范围决策</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><h3>园区授权规则</h3><p>本教学案例设定：财务经办只能取得自己当前获授权园区的数据。跨园区材料由另一个有相应权限的角色处理。工单的联系人姓名与电话不属于本次核对所需字段。授权变化必须及时影响下载权限。</p><p>这是模拟的组织规则，不是对现实法律或所有企业政策的陈述。</p><p><a></a></p></section><article><p><a id="l0503-把范围切成能验证的首版"></a></p>
+
+<p>首版只有一个导出按钮，经办仍可能遇到缺号、撤权或生成失败。本课从开始到交接切出一段完整任务，再决定怎样验证。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>请学员带上业务模型、范围决策，准备 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A05_%E8%8C%83%E5%9B%B4%E5%86%B3%E7%AD%96_%E5%AD%A6%E5%91%98%E9%A1%B5.html">范围决策学员页</a> 第三课。教学参照受控快照导出的首版提议，假设经案例角色讨论后确认首版只做核对准备。真实项目仍要按实际证据确认此条件。</p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-一张表能下载工作就走完了吗">一张表能下载，工作就走完了吗</h2><details class="teaching-note"><summary><p>（投屏「首版：在列表放一个导出按钮」。请学员用 45 秒写下一种在这个范围内无法走完的情形。）</p></summary></details><p>有人说缺编号，有人说打不开文件，还有人写自己刚被撤权。都值得查。我们要交的是一段完整工作，先定给谁用、从哪里开始、走到什么结果，再为异常安排去向。可把核对准备切成一条短路径，但要走得通。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-沿一项任务划范围和试点停止条件">沿一项任务划范围和试点停止条件</h2><details class="teaching-note"><summary><p>（03–07 分钟在白板画「选范围 → 生成 → 获取 → 核对」。请一位学员带工单乙，另一位带跨期重开的工单走到结果。）</p></summary></details><p>经办选月份和已获授权的园区，系统按申请时点生成快照，说明用途、月份和快照时间。工单乙符合筛选条件时保留记录和空编号，给出缺失提示，交给约定角色核实。跨期重开的工单在 11 月 3 日仍为处理中，按练习口径排除。交给财务的是当前业务快照，固定结算版本须另行确认。</p><details class="teaching-note"><summary><p>（07–10 分钟让学员在路径上贴「没有匹配」「下载前撤权」「生成失败」。逐一检查是否有可观察的结果和下一步。）</p></summary></details><p>无匹配要能区分为零记录。撤权后按园区授权规则和练习规则拒绝下载，提示按新授权申请。生成失败给出状态、申请标识及下一步，重试建新申请并重新确定快照。首版至少保留这些保护和异常去向。自动匹配、全面数据治理可以等规则及投入明确再排，自动结算、资产系统回写和不可变月度账本另行调研。</p><p>把一次正常任务走到可以交接。经办拿到文件后，能说清文件取的是什么时间、包含哪个授权范围，并把缺号交给明确的角色。查不到的项留待核，不能把未核的编号当成已确认。若某一步只能说「后面他们自己处理」，请写清交什么、谁接收、没有回音时谁跟进。这个边界写稳以后，研发才能判断哪些步骤归系统，哪些由业务继续做。</p><details class="teaching-note"><summary><p>（10–13 分钟拆开两类验证。请学员给每类写一个最小回查动作。）</p></summary></details><p>导出能力用固定输入检查，至少验证授权、月份边界、重开、空结果及失败。字段完整性另查，按现状和试点任务记录编号缺失数与总数，记清相同的园区、月份和状态口径。编号不齐可以提示并协作核实，不能宣告字段已补全。若发现越权即暂停。若同类任务中的复制和补查负担没有改善，或总用时仅靠把工作转移给班组下降，就复核优先级。收益目标和时间阈值等基线及可行性确认后再定。</p><p><a id="13002000-划完首版写下一步怎么验"></a></p></section>
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做划完首版写下一步怎么验">选做：划完首版，写下一步怎么验</h2><details class="teaching-note"><summary><p>（13–14 分钟说明。14–17 分钟个人填表，17–19 分钟两人分别走正常与异常，19–20 分钟修订。）</p></summary></details><p>写首版、后续版和范围外。选一个经办任务，给缺号或失败写去向。分别写一个导出验收和一个字段完整性检查，注明责任和何时暂停。手头证据不足就把决定记待确认。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-交一份能讨论的范围决策">交一份能讨论的范围决策</h2><details class="teaching-note"><summary><p>（展示 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A05_%E8%8C%83%E5%9B%B4%E5%86%B3%E7%AD%96_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">范围决策参考样件</a> 第三课。找一项被漏掉的边界，请学员分别说明影响。）</p></summary></details><p>只做「选择并下载」仍缺空结果、撤权和失败状态。先补一个用户看到的结果。再检查「缺号交给业务」有没有写找谁。责任人暂未确定时，把它列为试点前待确认，并说明没有处理渠道就先暂停对应范围。</p><details class="teaching-note"><summary><p>（最后一分钟收范围决策的范围、风险与复议条件。课后完成方案协商工作坊范围协商及模型与范围检查自查，提交业务模型、范围决策供下一批写需求。）</p></summary></details><p>功能需求表达会拿这个范围写成研发与测试能读懂的需求条目。把已选方案、所依据的规则和仍待确认的三处一起带过去。</p><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">招聘助手模拟材料</a>，课后接力任务见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.html">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>首版先取一批招聘专员手动指定的简历，完成岗位说明比对、看理由和留下复核判断，可以独立检验是否省力。自动收集要另测能否接入以及覆盖范围。</p>
+</blockquote><p><strong>选做练习</strong></p><p>沿完整初筛流程标出首版、后续和未知项。写一条最小可检验的学习目标，并注明什么证据会促使团队调整首版边界。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K05_%E6%96%B9%E6%A1%88%E6%AF%94%E8%BE%83%E4%B8%8E%E4%BC%98%E5%85%88%E7%BA%A7.html">方案比较与优先级 · 核心知识</a></p><p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M05_%E6%96%B9%E6%A1%88%E6%AF%94%E8%BE%83%E4%B8%8E%E4%BC%98%E5%85%88%E7%BA%A7.html">方案比较与优先级 · 教学设计</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A05_%E8%8C%83%E5%9B%B4%E5%86%B3%E7%AD%96_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">范围决策 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A05_%E8%8C%83%E5%9B%B4%E5%86%B3%E7%AD%96_%E5%AD%A6%E5%91%98%E9%A1%B5.html">范围决策 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/revisions/L05.03/">候选讲稿（修订参考）：把范围切成能验证的首版</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M05/L05.03_%E6%8A%8A%E8%8C%83%E5%9B%B4%E5%88%87%E6%88%90%E8%83%BD%E9%AA%8C%E8%AF%81%E7%9A%84%E9%A6%96%E7%89%88.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

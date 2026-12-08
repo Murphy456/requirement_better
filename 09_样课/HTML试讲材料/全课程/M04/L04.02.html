@@ -1,0 +1,93 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>状态、数据与规则怎样互相约束 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M04/L04.02_状态数据与规则怎样互相约束.md"><meta name="history-source-sha256" content="6dd7d86e184c662692b45b9189b913e36e59ac0a173a9b3d81ba19d4e4e7c0ae"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>状态、数据与规则怎样互相约束</h1><p class="meta">调查分析 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-维修做完后工单算关闭了吗">「维修做完」后，工单算关闭了吗</a></li><li><a href="#03001300-把事件状态和字段写在同一行">把事件、状态和字段写在同一行</a></li><li><a href="#13002000-选做完成最小模型">选做：完成最小模型</a></li><li><a href="#20002500-用一条不合法操作讲评">用一条不合法操作讲评</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><h3>维修班组的说明</h3><p>“完工之后还有主管确认。关闭的单如果又出问题，主管会重新打开。我们希望能处理返修，不想为了月底报表把状态锁死。”</p><p>这是角色陈述；重新打开的权限、事件记录和月份规则仍需和业务负责人确认。</p><p><a></a></p><h3>跨期重开的工单记录</h3><p>跨期重开的工单属于A园区，2026-10-30 16:00+08:00关闭；2026-11-02 09:00+08:00经主管批准重新打开；至2026-11-03 10:00+08:00仍在处理中。财务经办提出：“我上周看过的10月记录，今天会不会不一样？”</p><p>这暴露出两个不同任务：查询当前业务快照，与形成不可变的月度结算记录。材料没有证明首版必须同时承担这两项任务。</p><p><a></a></p><h3>本课引用的模拟协商后的规则</h3><div class="table-wrap" tabindex="0"><table><thead>
+<tr>
+<th>条目</th>
+<th>规则</th>
+<th>来源与性质</th>
+</tr>
+</thead><tbody><tr>
+<td>申请、生成与下载的权限规则</td>
+<td>数据按当前授权园区限制；申请、生成和下载都检查权限；下载时范围失效则拒绝整个文件并提示重新申请</td>
+<td>园区授权规则，控制细化为教学决定</td>
+</tr><tr>
+<td>月份边界规则</td>
+<td>月份按Asia/Shanghai；起点为选月1日00:00，终点为次月1日00:00，左闭右开</td>
+<td>财务经办的访谈摘录月份诉求，具体口径为教学决定</td>
+</tr><tr>
+<td>申请时点的状态筛选规则</td>
+<td>导出以申请快照时刻为准，选择当时为已关闭且最近一次关闭时间在选月的工单</td>
+<td>维修班组的说明、跨期重开的工单记录后协商的教学决定</td>
+</tr><tr>
+<td>工单重开与历史保留规则</td>
+<td>主管可将已关闭工单重新打开为处理中；清空当前最近关闭时间，历史关闭事件另行保留；再次关闭时写入新的最近关闭时间</td>
+<td>维修班组的说明支持需要，具体状态处理为教学决定</td>
+</tr><tr>
+<td>缺失资产编号的处理规则</td>
+<td>资产编号缺失保持为空，并标记missing_asset；禁止猜测补值；补录由业务协作处理</td>
+<td>一次工单核对观察、五行工单记录后的教学决定</td>
+</tr></tbody></table></div></section><article><p><a id="l0402-状态数据与规则怎样互相约束"></a></p>
+
+<p>维修完成以后还要主管确认，工单才算关闭。状态、关闭时间与重开事件要一起解释，本课用同一条记录检查它们是否相容。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>准备维修班组的说明、跨期重开的工单记录和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%AD%A6%E5%91%98%E9%A1%B5.html">业务模型学员页</a> 第二课。先让学员回忆工单事件，再发申请、生成与下载的权限规则、月份边界规则、申请时点的状态筛选规则、工单重开与历史保留规则、缺失资产编号的处理规则练习假设。卡上的细化规则是模拟协商口径，用来让全班按同一条件走读。</p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-维修做完后工单算关闭了吗">「维修做完」后，工单算关闭了吗</h2><details class="teaching-note"><summary><p>（板书「维修完成」「主管确认」。给 45 秒写二者之间可能发生的事。请一人回读维修班组的说明。）</p></summary></details><p>班组报告完工之后还有确认。这意味着「已完成」与「已关闭」在当前练习中值得分开。前者可以等主管处理，后者才有一次关闭时间。若报表把两种状态当一回事，同一行就会被不同的人判断成不同结果。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-把事件状态和字段写在同一行">把事件、状态和字段写在同一行</h2><details class="teaching-note"><summary><p>（03–06 分钟发练习卡。板书三条：处理中 → 已完成，已完成 → 已关闭，已关闭 → 处理中。请学员给每条补事件与角色。）</p></summary></details><p>按练习假设，维修班组提交处理结果，工单进入已完成。主管确认时才进入已关闭，同时记录本次关闭时间。主管批准重开后回到处理中，当前最近关闭时间清空，原关闭事件保存在历史中。再次关闭时写新的时间。请分别标记「当前字段」和「历史事件」，它们回答的是两件事。</p><details class="teaching-note"><summary><p>（06–09 分钟用两条非法转换检查条件。示范第一条，请学员补第二条。）</p></summary></details><p>普通经办要把已完成的单直接改成已关闭，条件没满足，状态和关闭时间都保持，给出拒绝理由。没有主管批准就要把已关闭的单改成处理中，同样保留原状态和字段。这里的处理结果是供本课演练的候选行为，后面会写成规格。假如你发现例外必须处理，先标具体事件和责任，再约业务负责人确认。</p><details class="teaching-note"><summary><p>（请一人用工单标识点名，另一人读事件。二人共同填一行记录。）</p></summary></details><p>工单标识与园区帮我们找对对象，状态告诉我们目前走到哪，时间字段说明本次关闭什么时候发生。试着在一条举例记录旁写上「原状态已完成，主管确认，进已关闭」。把允许动作的条件和动作结果分别写清。若只记「主管按钮变灰」，换了页面以后，研发和测试就无法知道什么操作应该拒绝。业务规则要写到不看界面也能判断。</p><details class="teaching-note"><summary><p>（09–13 分钟单独画一张导出规则表，写出字段来源。给 45 秒判断两个时间边界。）</p></summary></details><p>导出时先检查授权园区，再看申请被接受时的快照。该时点工单须为已关闭，当前最近关闭时间要落在所选月。十月在 Asia/Shanghai 的区间从 10 月 1 日 00:00 开始，计入起点，到 11 月 1 日 00:00 为止，终点要留给十一月。状态、园区、关闭时间都来自工单，权限来自授权记录，快照时间由申请记录给出。资产编号缺失时保留空值并标记，不能因为缺号就把合法匹配的工单悄悄剔除。</p><details class="teaching-note"><summary><p>（让学员在卡上圈出不匹配、缺号和无权三种情况。简要确认三者去向，详细规则带回练习。）</p></summary></details><p><a id="13002000-完成最小模型"></a></p></section>
+
+
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做完成最小模型">选做：完成最小模型</h2><details class="teaching-note"><summary><p>（13–14 分钟说明。14–17 分钟填表，17–19 分钟互查，19–20 分钟修订。）</p></summary></details><p>写两条有效转换和两条非法转换。再给最近关闭时间写来源、何时填和何时清空，用一句话定义十月区间。互查时一人扮系统读状态和事件，另一人只根据条件和字段推得下一状态。若推不出来，就补条件。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-用一条不合法操作讲评">用一条不合法操作讲评</h2><details class="teaching-note"><summary><p>（展示 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">业务模型参考样件</a> 第二课。用未获批准的重开验证状态和历史是否被误改。）</p></summary></details><p>有同学填的是「重开后删除原关闭日期」。要追问删的是哪里。按这里的假设，清空的是当前字段，历史上已发生的关闭事件仍留存。请在表中各写一行。再看你写的「完工即关闭」，是否保留了维修班组的说明提到的主管确认。</p><details class="teaching-note"><summary><p>（最后一分钟收一个非法转换和一条月份口径。）</p></summary></details><p>把这份表带到下一节。我们用跨期重开的工单从头走一次，看看同一个十月查询为何可能得到不同结果。</p><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">招聘助手模拟材料</a>，课后接力任务见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.html">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>系统说任务处理完成，招聘专员仍可能在核对一份简历。这两个完成状态属于不同对象。</p>
+</blockquote><p><strong>选做练习</strong></p><p>分别写任务状态和单份复核状态。以简历丁走一遍输入、输出、人工动作和下一状态，指出在哪一步记录岗位说明版本。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K04_%E4%B8%9A%E5%8A%A1%E5%BB%BA%E6%A8%A1%E4%B8%8E%E8%A7%84%E5%88%99.html">业务建模与规则 · 核心知识</a></p><p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M04_%E4%B8%9A%E5%8A%A1%E5%BB%BA%E6%A8%A1%E4%B8%8E%E8%A7%84%E5%88%99.html">业务建模与规则 · 教学设计</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">业务模型 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%AD%A6%E5%91%98%E9%A1%B5.html">业务模型 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/revisions/L04.02/">候选讲稿（修订参考）：状态、数据与规则怎样互相约束</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M04/L04.02_%E7%8A%B6%E6%80%81%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%A7%84%E5%88%99%E6%80%8E%E6%A0%B7%E4%BA%92%E7%9B%B8%E7%BA%A6%E6%9D%9F.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

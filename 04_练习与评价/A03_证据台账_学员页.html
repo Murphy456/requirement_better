@@ -1,0 +1,167 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>证据台账 · 学员页 · 需求工程</title><meta name="history-source" content="04_练习与评价/A03_证据台账_学员页.md"><meta name="history-source-sha256" content="2ae00c60c4aa0bfa00b54513251bcc14826d51a2f3397442f189554d710683a9"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>证据台账 · 学员页</h1><p class="meta">全程适用 · 练习与自查 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#第一课--从最近一次问起">第一课 · 从最近一次问起</a></li><li><a href="#第二课--对照三份材料">第二课 · 对照三份材料</a></li><li><a href="#第三课--保留初判再修订">第三课 · 保留初判，再修订</a></li><li><a href="#交给证据审查工作坊与调查成果检查的材料">交给证据审查工作坊与调查成果检查的材料</a></li></ol></details><article><p><a id="a03-证据台账--学员页"></a></p>
+
+<p>沿用问题简报的优先待查项。本页第一课记录提问，第二课写台账，第三课补假设与调查计划。上课只领取当前作答区和讲师发放的材料。自学者先提交本节初判，再翻看下一张卡。所有案例资料用于教学模拟。</p>
+<h2 id="第一课--从最近一次问起">第一课 · 从最近一次问起</h2>
+<p>写三个问题，覆盖任务如何开始、实际困难或替代办法、结果如何确认。挑一个回答追加追问。另写一项希望对方展示的材料，以及展示它是为了核实哪一步。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>对方原话或角色卡回答</th>
+<th>我的解释</th>
+<th>要查的材料或下一位角色</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><strong>经办角色卡，单独发给答题者</strong></p>
+<p>依据财务经办的访谈摘录、一次工单核对观察回答。你在 11 月 3 日上午准备 10 月核对材料，先选工单，再从列表复制到表格。遇到缺号时，联系班组查询，再和资产台账比对。对没有材料支持的原因、耗时或其他人的使用频率回答「不清楚」。答复属于演练。记录演练发现的提问缺口，不要给它新的案例证据 ID。</p>
+<h2 id="第二课--对照三份材料">第二课 · 对照三份材料</h2>
+<p><strong>五行工单记录小批量记录检查，观察记录和数据怎样互相校验发放</strong></p>
+<p>从一次核对材料方便取样，取得下表五行。未进行代表性抽样。时间均为 UTC+08:00。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>工单</th>
+<th>园区</th>
+<th>资产编号</th>
+<th>当前状态</th>
+<th>最近一次关闭时间</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>工单甲</td>
+<td>A</td>
+<td>A-001</td>
+<td>已关闭</td>
+<td>2026-10-05 10:00</td>
+</tr>
+<tr>
+<td>工单乙</td>
+<td>A</td>
+<td>缺失</td>
+<td>已关闭</td>
+<td>2026-10-08 15:00</td>
+</tr>
+<tr>
+<td>工单丙</td>
+<td>B</td>
+<td>B-003</td>
+<td>已关闭</td>
+<td>2026-10-11 09:00</td>
+</tr>
+<tr>
+<td>工单丁</td>
+<td>A</td>
+<td>缺失</td>
+<td>已完成</td>
+<td>无</td>
+</tr>
+<tr>
+<td>工单戊</td>
+<td>A</td>
+<td>A-005</td>
+<td>已关闭</td>
+<td>2026-10-31 23:59</td>
+</tr>
+</tbody></table></div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>条目</th>
+<th>材料位置和覆盖范围</th>
+<th>原话、记录或可观察事实</th>
+<th>当前支持的判断</th>
+<th>局限、冲突或来源依赖</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>财务经办的访谈摘录</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>一次工单核对观察</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>五行工单记录</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>把「全公司 40% 的工单缺编号」改成样本范围内可核查的表述。再写一个最小核查动作。课后将园区授权规则、维修班组的说明补进台账。</p>
+<h2 id="第三课--保留初判再修订">第三课 · 保留初判，再修订</h2>
+<p>先写「我目前是否认可受控导出能减少返工，依据是什么，什么发现会让我改判」。留下初判的原文，再读跨期重开的工单记录。</p>
+<p><strong>跨期重开的工单记录跨期重开的记录，如何处理暂时不知道的事情初判保存后发放</strong></p>
+<blockquote>
+<p>跨期重开的工单属于A园区，2026-10-30 16:00+08:00关闭；2026-11-02 09:00+08:00经主管批准重新打开；至2026-11-03 10:00+08:00仍在处理中。财务经办提出：“我上周看过的10月记录，今天会不会不一样？”</p>
+</blockquote>
+<p>在证据台账添一条跨期重开的工单记录记录，在问题简报标一处需要修订的原判断。比较「用途和月份口径」与「减少复制工作」两个待查问题，注明先查哪个及理由，把排第一的假设填入下表。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>优先假设</th>
+<th>支持线索</th>
+<th>什么结果会推翻它</th>
+<th>验证动作与材料</th>
+<th>负责人角色</th>
+<th>发现不同结果时改变的决定</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>如使用 AI 拟定追问，说明它帮你写了哪些问题，回到原材料核查。提交时把推断和待查项留在单独的栏目。</p>
+<p><a id="交给-w1-与-g1-的材料"></a></p>
+<h2 id="交给证据审查工作坊与调查成果检查的材料">交给证据审查工作坊与调查成果检查的材料</h2>
+<p>提交修订后的问题简报和证据台账，带上初判、材料来源、至少一项反例及可执行的调查安排。任选一个关键结论，请同伴按编号回到原始出处，并请他指出证据可能不够的一步。用 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/01_%E9%98%B6%E6%AE%B5%E4%BB%BB%E5%8A%A1.html#%E9%98%B6%E6%AE%B5%E9%97%A8">调查成果检查检查条件</a> 修订后，把跨期重开的工单记录和未确认的月份、状态规则带入业务建模与规则。需要复核原始记录时，可在初判与修订完成后查看<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/01_%E5%8E%9F%E5%A7%8B%E6%9D%90%E6%96%99.html">案例材料全文</a>。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

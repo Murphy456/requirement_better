@@ -1,0 +1,66 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>把方法迁移到陌生业务 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M10/L10.02_把方法迁移到陌生业务.md"><meta name="history-source-sha256" content="2a47da8894043e2e64e7d98f1f5f532b36642a791fb76adcc74c0377dd2da69f"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>把方法迁移到陌生业务</h1><p class="meta">全程适用 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-换一个业务先别换名词">换一个业务，先别换名词</a></li><li><a href="#03001300-找到这个业务独有的约束">找到这个业务独有的约束</a></li><li><a href="#13002000-选做七分钟选择方法">选做：七分钟选择方法</a></li><li><a href="#20002500-写下移用方法时改了什么">写下移用方法时改了什么</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><p>此题与参考分析公开，用于课堂短练习和自主练习，不能作为结课30%的陌生情境计分题。完整演练可按90分钟进行；若另做完整演练，属于选修补充时间，不挤占正式计分任务。</p><p>基础材料：行政负责人抱怨“总有人订了会议室不来”；两处办公室开放时间不同；访客接待有固定安排；缺少可靠使用统计。预约系统目前只有创建和取消功能。</p><p>补充教学规则：办公室A工作日09:00—18:00开放，办公室B工作日08:00—20:00开放；访客接待预约由行政确认。以上是模拟规则，不代表行业规范。爽约释放阈值、签到方式与延长规则未定。</p><p>交付一份精简需求包，覆盖全部8个评分维度：问题与范围、证据及未知、最小状态/规则模型、两种以上方案、关键功能与质量条件、正常和异常验收、追踪及变更影响、效果计划。可复用模板，但应说明删减理由。</p><p>完整演练时可在第60分钟注入变更：“重要访客预约不得因未签到而自动释放。”学员需说明它改变什么、与原方案是否冲突、谁应决定。不能直接把所有预约都设成永久保留。</p><p>本题允许没有唯一方案。评价者检查学员是否识别已知与未知、是否会按情境调整，而不是是否写出某个预设阈值。闭卷与开放资料方式由班级决定，但前后测应保持可比较条件。</p></section><article><p><a id="l1002-把方法迁移到陌生业务"></a></p>
+
+<p>行政报告有人订会议室却不到场，办公室开放时间和访客规则又不同。本课换到公开预约情境，按争议选方法，不照搬工单的字段和阈值。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<p>使用公开会议室预约练习和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A10_%E7%BB%BC%E5%90%88%E4%BA%A4%E4%BB%98_%E5%AD%A6%E5%91%98%E9%A1%B5.html">综合交付包学员页</a> 第二课。本课是方法选择练习。结课计分题须由讲师另备首次发放的等难变式。</p>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-换一个业务先别换名词">换一个业务，先别换名词</h2><details class="teaching-note"><summary><p>（投屏行政负责人的需求「总有人订了会议室不来」。给 45 秒请学员写：现有材料够不够支持自动预约？）</p></summary></details><p>也许大家确实缺空间，也许空房被预约占住，还有可能是人找不到哪间能用。我们有行政方的报告，完整使用统计仍缺。先选值得查的冲突，再决定画哪张图，没必要把工单的每个字段搬过来。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-找到这个业务独有的约束">找到这个业务独有的约束</h2><details class="teaching-note"><summary><p>（03–06 分钟发公开材料。两位学员各找一个事实与一个未知。）</p></summary></details><p>办公室 A、B 的开放时间不同，访客预约由行政确认。目前系统只支持创建和取消。签到方式、延长、释放阈值都还未定。可以问最近一次找不到房是什么情况，能否拿到预约与实际占用的可比记录。材料不足时就保留几个原因假设，别把热门时段和未到场算成同一问题。</p><details class="teaching-note"><summary><p>（06–10 分钟让一组画状态，另一组写条件表。比一比它们各能解决什么。）</p></summary></details><p>如果只要判断某时段能否预订，可以写一小张地点、时间、冲突和访客条件表。如果要决定签到、超时释放与延长怎么办，画「已预约 → 在用」和「取消或释放」的状态更有用。访客预约可能需要行政处理，暂未约定的阈值留待确认。有同学建议再画导出快照流程。请说清它在这项任务里用于哪个决定，回答不上来就先略去。</p><details class="teaching-note"><summary><p>（10–13 分钟给出两种候选：行政提醒与人工协调，或增加预约签到和释放规则。让学员各补一个例外和一个验证口径。）</p></summary></details><p>如果行政已提醒，但到场与实际占用查不到，先查记录从哪里来，再谈自动释放。验收可以检查 A 办公室过开放时间、同一房间同一时段冲突、访客是否需要确认。效果看实际使用与协调负担，说明分母和时间窗。预约次数增加，可能只是提醒让人更勤快地创建记录。</p><details class="teaching-note"><summary><p>（给同一小组两种输入：A 办公室工作日 17:30–18:00 与 18:00–18:30，均假设房间无重叠且没有访客要求。请学员用选择的模型推一次。）</p></summary></details><p>先根据所选时段检查开放时间。后一段超出 A 办公室公布的时段，应拒绝并说明何时开放。前一段仍要核查其他规则，这一例仅检查时间限制。若有人用发起预约的时刻判断，会把「提前申请明天的房间」和「在关闭时段使用房间」混为一谈。用一个反例就能发现这个区别。</p><p>再问预约没签到多久才释放。材料里没有阈值。请写要找谁核实和拿什么记录。例如行政确认访客流程，现场人员提供预约与占用差异。把决策放回具体工作。</p><p><a id="13002000-七分钟选择方法"></a></p></section>
+
+
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做七分钟选择方法">选做：七分钟选择方法</h2><details class="teaching-note"><summary><p>（13–14 分钟说明，14–17 分钟写选择，17–19 分钟互查，19–20 分钟修订。）</p></summary></details><p>写一个待查问题、一种模型及省略理由、一条业务特有的规则、一条可观察的验收。再给一个无需新增软件的做法。时间够就补一句如何取占用基线。今天完成小练习即可。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-写下移用方法时改了什么">写下移用方法时改了什么</h2><details class="teaching-note"><summary><p>（展示 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A10_%E7%BB%BC%E5%90%88%E4%BA%A4%E4%BB%98_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">综合交付包参考样件</a> 第二课。追问一次访客需要行政确认时谁该参与决定。）</p></summary></details><p>你可以选规则表，也可以先用状态草图。说明选它是为了解决什么争议。如果阈值或确认规则还没问到，不急着把题目写成一份可上线规格。正式计分另发陌生业务，要独立完成八个维度。九十分钟包括第六十分钟注入的变更，课程的这次短练习不占那段时间。</p><details class="teaching-note"><summary><p>（最后一分钟交方法选择及一项不适用的旧做法。）</p></summary></details><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">招聘助手模拟材料</a>，课后接力任务见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.html">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>换成「采购方筛供应商材料」，先写对照对象是什么。资格说明相当于岗位说明，资质材料相当于简历，最后的判断要回查证据。</p>
+</blockquote><p><strong>选做练习</strong></p><p>给陌生情境写一个可迁移的追问、一个需要重新验证的假设和一条可观察的验收。简历案例的评分与性能数字留在原情境。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K10_%E6%95%88%E6%9E%9C%E8%AF%84%E4%BB%B7%E4%B8%8E%E8%BF%81%E7%A7%BB.html">效果评价与迁移 · 核心知识</a></p><p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M10_%E6%95%88%E6%9E%9C%E8%AF%84%E4%BB%B7%E4%B8%8E%E8%BF%81%E7%A7%BB.html">效果评价与迁移 · 教学设计</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A10_%E7%BB%BC%E5%90%88%E4%BA%A4%E4%BB%98_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">综合交付 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A10_%E7%BB%BC%E5%90%88%E4%BA%A4%E4%BB%98_%E5%AD%A6%E5%91%98%E9%A1%B5.html">综合交付 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/revisions/L10.02/">候选讲稿（修订参考）：把方法迁移到陌生业务</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M10/L10.02_%E6%8A%8A%E6%96%B9%E6%B3%95%E8%BF%81%E7%A7%BB%E5%88%B0%E9%99%8C%E7%94%9F%E4%B8%9A%E5%8A%A1.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

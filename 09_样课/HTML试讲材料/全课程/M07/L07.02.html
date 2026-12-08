@@ -1,0 +1,97 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>数据、权限和接口也是业务需求 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M07/L07.02_数据权限和接口也是业务需求.md"><meta name="history-source-sha256" content="b5ff3fdcd6bf48848ebd12660882f6ea9afdba40e62cd27d2f5198218959a51b"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>数据、权限和接口也是业务需求</h1><p class="meta">验证交付 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-一格空白为什么要写需求">一格空白为什么要写需求</a></li><li><a href="#03001300-从字段字典推到接口和授权">从字段字典推到接口和授权</a></li><li><a href="#13002000-选做做两行字典和两项保护判断">选做：做两行字典和两项保护判断</a></li><li><a href="#20002500-用两个异常检查表能不能用">用两个异常检查表能不能用</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><h3>园区授权规则</h3><p>本教学案例设定：财务经办只能取得自己当前获授权园区的数据。跨园区材料由另一个有相应权限的角色处理。工单的联系人姓名与电话不属于本次核对所需字段。授权变化必须及时影响下载权限。</p><p>这是模拟的组织规则，不是对现实法律或所有企业政策的陈述。</p><p><a></a></p><h3>本课引用的模拟协商后的规则</h3><div class="table-wrap" tabindex="0"><table><thead>
+<tr>
+<th>条目</th>
+<th>规则</th>
+<th>来源与性质</th>
+</tr>
+</thead><tbody><tr>
+<td>申请、生成与下载的权限规则</td>
+<td>数据按当前授权园区限制；申请、生成和下载都检查权限；下载时范围失效则拒绝整个文件并提示重新申请</td>
+<td>园区授权规则，控制细化为教学决定</td>
+</tr><tr>
+<td>缺失资产编号的处理规则</td>
+<td>资产编号缺失保持为空，并标记missing_asset；禁止猜测补值；补录由业务协作处理</td>
+<td>一次工单核对观察、五行工单记录后的教学决定</td>
+</tr></tbody></table></div><h3>本课引用的需求条目</h3><div class="table-wrap" tabindex="0"><table><thead>
+<tr>
+<th>条目</th>
+<th>需求与可观察行为</th>
+<th>依据</th>
+<th>验收</th>
+</tr>
+</thead><tbody><tr>
+<td>文件格式与缺失值要求</td>
+<td>输出无宏XLSX，含下述字段；无匹配记录时仍输出表头及0条记录说明；资产缺失按缺失资产编号的处理规则表达；标识字段作为文本保留前导零</td>
+<td>财务经办的访谈摘录、五行工单记录、缺失资产编号的处理规则</td>
+<td>资产编号缺失的检查、零匹配记录的检查</td>
+</tr><tr>
+<td>三阶段授权检查要求</td>
+<td>申请、生成、下载时检查权限；任一环节权限不足则终止或拒绝相应动作；不得下载已越权文件；提示重新选择范围申请</td>
+<td>园区授权规则、申请、生成与下载的权限规则</td>
+<td>授权有效时的正常导出、无权申请的检查、下载前撤权的检查、生成中撤权的检查</td>
+</tr></tbody></table></div></section><article><p><a id="l0702-数据权限和接口也是业务需求"></a></p>
+
+<p>资产编号缺失不能填零，更不能按设备名猜一个；授权来源不可用也不能当作已有权限。本课从字段含义推到外部依赖和异常行为。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>准备文件格式与缺失值要求、三阶段授权检查要求、申请、生成与下载的权限规则、缺失资产编号的处理规则、工单乙和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%AD%A6%E5%91%98%E9%A1%B5.html">质量与依赖清单学员页</a> 第二课。对照同一申请的申请、生成和下载阶段。</p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-一格空白为什么要写需求">一格空白为什么要写需求</h2><details class="teaching-note"><summary><p>（投屏「工单乙的资产编号留空、填 0、按设备名猜一个」。留 45 秒，让学员分别说这三份文件会让读者理解成什么。）</p></summary></details><p>填零以后，经办可能以为这是台账里有效的编号。按名称猜值，可能把一台设备认成另一台。先给字段定义来源和用途，知道什么时候缺，再决定缺失如何显示和交接。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-从字段字典推到接口和授权">从字段字典推到接口和授权</h2><details class="teaching-note"><summary><p>（03–06 分钟展示三行字典：工单标识、资产编号、快照时点。让学员每行说一个缺失处理。）</p></summary></details><p>工单标识来自工单系统，是唯一标识。若缺失，生成不能成功。资产编号是工单数据里的资产引用，可为空；按缺失资产编号的处理规则标缺号，交接给约定角色核实。快照时点记录申请被接受的时间，全文件一致，含时区。最近关闭时间有自己的定义和来源，也不会因快照时间改变成同一列。字段字典还要说明哪些字段可以输出、由谁确认口径。园区授权规则已排除联系人姓名和电话。</p><details class="teaching-note"><summary><p>（06–09 分钟画三阶段权限矩阵。让学员指出何时是拒绝申请，何时已经有文件但不能下载。）</p></summary></details><p>提交申请时，用当前授权检查所选园区。生成时检查授权，撤权后终止相应生成，不能留下可下载结果。下载时再检查当前范围，已生成文件范围失效就拒绝整个文件并提示重新申请。信息管理角色要确认权限数据来自哪里、何时更新。若到试点仍无法可靠判定授权，先不用真实数据。</p><details class="teaching-note"><summary><p>（09–13 分钟演练外部授权信息不可用。请学员写一个业务上允许的结果，再和候选处理比较。）</p></summary></details><p>只写「调用权限接口」没有说明接口异常时怎么办。可以先写需要取得什么信息：当前用户、园区、可判断的授权范围与生效时间。如果拿不到能验证范围的结果，候选处理是暂不完成对应动作，提示经办稍后处理，并保留可查的申请状态。具体提示、查询失败能否重试与怎样恢复，找信息管理和交付确认。实现不用先定协议。业务要先说清未知状态下哪些动作不能发生。</p><p>补一条日志口径，便于核对这次申请的责任与结果，例如记录申请编号、范围、申请者标识、快照时间、行数和结果。日志里不复制导出数据，保留期限待确认。</p><p>再看字典里「空值」该不该统一。资产编号为空时，经办仍知道是哪张工单，也可找人核实。工单标识为空，连核查对象都指不出来，就不能按成功文件给经办。把两种结果单独写，测试才会分别准备样例。拿到授权范围，却没有获准输出的字段，也应按字段口径处理。经办能看见某张工单，并不意味着其他任务所需的信息都可以随文件发出。</p><p><a id="13002000-做两行字典和两项保护判断"></a></p></section>
+
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做做两行字典和两项保护判断">选做：做两行字典和两项保护判断</h2><details class="teaching-note"><summary><p>（13–14 分钟说明，14–17 分钟写，17–19 分钟交换走读，19–20 分钟修改。）</p></summary></details><p>给资产编号和快照时点填写来源、含义、空值和访问范围。分别描述生成中撤权、下载前撤权的结果。再写授权来源不可用时的候选动作和确认角色。互查时回看工单乙是否被错误补值。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-用两个异常检查表能不能用">用两个异常检查表能不能用</h2><details class="teaching-note"><summary><p>（展示 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">质量与依赖清单参考样件</a> 第二课。先让另一人按表描述撤权和缺号的不同结果。）</p></summary></details><p>缺号应明确是一个可核实的数据问题。授权失效会改变是否还能向经办提供文件，所以它要单独作为权限情境。请补清处理责任与权限来源，别让外部接口的默认行为替业务做决定。</p><details class="teaching-note"><summary><p>（最后一分钟提交一个字段规则、一条权限判断及一项仍待协商的接口行为。）</p></summary></details><p>下一课从能讨论的功能走到能开始的试点，看看切换和回退前谁要做哪些准备。</p><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">招聘助手模拟材料</a>，课后接力任务见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.html">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>简历内容来自平台，岗位要求来自指定版本，授权来自岗位分配。哪一份数据失效，会改变哪一个系统动作？</p>
+</blockquote><p><strong>选做练习</strong></p><p>为岗位说明版本、证据引用和当前岗位授权填写数据字典。走读授权来源不可用的场景，写一条课堂中的保守处理候选及其确认人。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K07_%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%BF%87%E6%B8%A1.html">质量数据与过渡 · 核心知识</a></p><p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M07_%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%BF%87%E6%B8%A1.html">质量数据与过渡 · 教学设计</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">质量与依赖 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%AD%A6%E5%91%98%E9%A1%B5.html">质量与依赖 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/revisions/L07.02/">候选讲稿（修订参考）：数据、权限和接口也是业务需求</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M07/L07.02_%E6%95%B0%E6%8D%AE%E6%9D%83%E9%99%90%E5%92%8C%E6%8E%A5%E5%8F%A3%E4%B9%9F%E6%98%AF%E4%B8%9A%E5%8A%A1%E9%9C%80%E6%B1%82.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

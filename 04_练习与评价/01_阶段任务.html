@@ -1,0 +1,110 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>阶段任务与通过条件 · 需求工程</title><meta name="history-source" content="04_练习与评价/01_阶段任务.md"><meta name="history-source-sha256" content="eb2097b64280834e96b3f10b99cca31dabbbd2120296c0a3cdfb415d1c3c69a4"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>阶段任务与通过条件</h1><p class="meta">全程适用 · 练习与自查 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#阶段门">阶段门</a></li><li><a href="#修订机制">修订机制</a></li></ol></details><article>
+<p>所有任务围绕同一个需求包持续修订；不是每节课新填一套表。原始输入见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/00_%E6%A1%88%E4%BE%8B%E8%AF%B4%E6%98%8E.html">案例说明</a>。十份阶段成果用于过程反馈，综合项目与迁移任务构成结课成绩。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>成果</th>
+<th>输入</th>
+<th>必须提交</th>
+<th>如何检查</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A01_%E9%9C%80%E6%B1%82%E5%B1%82%E6%AC%A1%E5%9B%BE_%E5%AD%A6%E5%91%98%E9%A1%B5.html">需求层次图</a></td>
+<td>财务经办的访谈摘录、园区授权规则</td>
+<td>原话、分层、关系、未知、反例</td>
+<td>分类有理由，未知未变成事实</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A02_%E9%97%AE%E9%A2%98%E7%AE%80%E6%8A%A5_%E5%AD%A6%E5%91%98%E9%A1%B5.html">问题简报</a></td>
+<td>目标范围与干系人用需求层次图和财务经办的访谈摘录、一次工单核对观察、园区授权规则、维修班组的说明完成初版。获取证据与不确定性结合五行工单记录、跨期重开的工单记录修订</td>
+<td>目标、范围、角色、责任、指标口径</td>
+<td>谁的问题、什么影响、谁决定均可回答</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A03_%E8%AF%81%E6%8D%AE%E5%8F%B0%E8%B4%A6_%E5%AD%A6%E5%91%98%E9%A1%B5.html">证据台账</a></td>
+<td>财务经办的访谈摘录、一次工单核对观察、园区授权规则、维修班组的说明、五行工单记录、跨期重开的工单记录</td>
+<td>证据标识、出处、判断、限制、冲突、验证计划</td>
+<td>每个关键结论能回到材料，至少讨论一条反证</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%AD%A6%E5%91%98%E9%A1%B5.html">业务模型</a></td>
+<td>问题简报、证据台账</td>
+<td>现状与目标流程、状态、字段、规则和异常</td>
+<td>同一工单在不同模型中的解释一致</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A05_%E8%8C%83%E5%9B%B4%E5%86%B3%E7%AD%96_%E5%AD%A6%E5%91%98%E9%A1%B5.html">范围决策</a></td>
+<td>问题简报、证据台账、业务模型</td>
+<td>两种以上方案、取舍、首版边界与验证</td>
+<td>说明必要约束、依赖、残留问题和复议条件</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A06_%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E5%8C%85_%E5%AD%A6%E5%91%98%E9%A1%B5.html">功能需求包</a></td>
+<td>业务模型、范围决策</td>
+<td>有编号的要求、来源、行为、异常和责任</td>
+<td>陌生读者能预测关键场景的结果</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%AD%A6%E5%91%98%E9%A1%B5.html">质量与依赖清单</a></td>
+<td>业务模型、范围决策、功能需求包</td>
+<td>质量指标、数据、权限、接口、过渡安排</td>
+<td>指标可测，依赖有责任，未知未隐去</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A08_%E8%AF%84%E5%AE%A1%E9%AA%8C%E6%94%B6%E5%8C%85_%E5%AD%A6%E5%91%98%E9%A1%B5.html">评审验收包</a></td>
+<td>功能需求包、质量与依赖清单</td>
+<td>正常与异常验收、评审问题、版本和结论</td>
+<td>每条关键需求有对应检查，阻断项不假装已通过</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A09_%E5%8F%98%E6%9B%B4%E5%BD%B1%E5%93%8D_%E5%AD%A6%E5%91%98%E9%A1%B5.html">变更影响记录变更影响</a></td>
+<td>需求层次图、问题简报、证据台账、业务模型、范围决策、功能需求包、质量与依赖清单、评审验收包、回写台账并自动结算的变更请求</td>
+<td>追踪关系、受影响对象、决定与回归范围</td>
+<td>不只估工时，解释数据和责任变化</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A10_%E7%BB%BC%E5%90%88%E4%BA%A4%E4%BB%98_%E5%AD%A6%E5%91%98%E9%A1%B5.html">综合交付包综合交付</a></td>
+<td>需求层次图、问题简报、证据台账、业务模型、范围决策、功能需求包、质量与依赖清单、评审验收包、变更影响记录</td>
+<td>索引、关键证据链、效果计划与个人反思</td>
+<td>可解释取舍与局限，能应对新的反例</td>
+</tr>
+</tbody></table></div>
+<h2 id="阶段门">阶段门</h2>
+<p>调查成果检查（获取证据与不确定性后）：问题有边界，关键结论有出处，假设与事实分开，调查计划能降低当前决策风险。未通过则先补证据或缩小结论。提交修订后的问题简报、证据台账，并保留跨期重开的工单记录发放前后的判断。讲评可对照 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A02_%E9%97%AE%E9%A2%98%E7%AE%80%E6%8A%A5_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">问题简报样件</a>和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A03_%E8%AF%81%E6%8D%AE%E5%8F%B0%E8%B4%A6_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">证据台账样件</a>。</p>
+<p>模型与范围检查（方案比较与优先级后）：关键模型相容，至少比较两种方案，首版能完成完整任务，范围外事项及必要约束已记录。未通过则先修订模型和范围。阶段检查可参考 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">业务模型样件</a>和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A05_%E8%8C%83%E5%9B%B4%E5%86%B3%E7%AD%96_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">范围决策样件</a>。交给功能需求表达的材料须说明已选方案、来源规则、关键异常及待确认条件。</p>
+<p>规格与评审检查（需求确认与验收后）：关键行为与验收可判断，数据与质量依赖有处理办法，生产阻断项已解决或明确暂缓相应发布。课程作业允许提交待确认清单并获得分析能力分，但有阻断项的需求包不能被标为“可生产上线”。用 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A08_%E8%AF%84%E5%AE%A1%E9%AA%8C%E6%94%B6%E5%8C%85_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">评审验收包样件</a>逐条回查。交给追踪基线与变更的材料包含功能需求包、质量与依赖清单、评审验收包的版次、适用范围、场景链接、评审决定及未决项。</p>
+<p>综合与迁移检查（效果评价与迁移后）：需求包具有完整追踪、变更和效果验证计划；综合与迁移成绩满足<a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">量规</a>要求。对尚未取得的真实数据保留未知和取证计划。按 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A10_%E7%BB%BC%E5%90%88%E4%BA%A4%E4%BB%98_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">综合交付包样件</a>检查索引与个人回答，并收齐独立迁移作品。综合与迁移检查同时核对调查成果检查、模型与范围检查、规格与评审检查记录及<a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html#%E9%80%9A%E8%BF%87%E6%9D%A1%E4%BB%B6">评分通过条件</a>。</p>
+<h2 id="修订机制">修订机制</h2>
+<p>未通过某门时，反馈必须指出具体缺陷、影响和补交内容。学员保留原版与修订版，解释改变依据。允许按同一标准再次评审；“重交过一次”不自动扣分。截止与补交次数由实际班级安排，不在知识库伪设已确定日期。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

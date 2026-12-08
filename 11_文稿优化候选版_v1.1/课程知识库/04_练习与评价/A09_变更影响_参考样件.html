@@ -1,0 +1,149 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>变更影响 · 参考样件与讲评 · 需求工程</title><meta name="history-source" content="11_文稿优化候选版_v1.1/课程知识库/04_练习与评价/A09_变更影响_参考样件.md"><meta name="history-source-sha256" content="82555e47eb0017748c1c8ab2b785450c4cf64b47a95a17cc15784684b64f2de0"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="candidate"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">候选讲稿 · 修订参考</p><h1>变更影响 · 参考样件与讲评</h1><p class="meta">全程适用 · 练习与自查 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#第一课--顺着和倒着追">第一课 · 顺着和倒着追</a></li><li><a href="#第二课--回写台账并自动结算的变更请求差异与回归">第二课 · 回写台账并自动结算的变更请求差异与回归</a></li><li><a href="#第三课--版本状态与决定">第三课 · 版本、状态与决定</a></li></ol></details><article><p><a id="a09-变更影响--参考样件与讲评"></a></p>
+
+<p>使用 v0.1 教学样稿。回写台账并自动结算的变更请求在变更影响如何分析发放，由学员先作答，再对照<a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/04_%E5%8F%98%E6%9B%B4%E4%B8%8E%E6%95%88%E6%9E%9C%E9%AA%8C%E8%AF%81.html">案例变更材料</a>及本页第二课。</p>
+<h2 id="第一课--顺着和倒着追">第一课 · 顺着和倒着追</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>关系</th>
+<th>样件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>从目标正查</td>
+<td>减轻核对准备负担的目标要减少核对准备负担。财务经办的访谈摘录和一次工单核对观察提供现行做法，园区授权规则限定授权。受控快照导出的首版提议给出首版选择，月份边界规则、申请时点的状态筛选规则细化筛选，按申请时点生成工单快照规定行为，授权有效时的正常导出用五行工单记录验证当前结果</td>
+</tr>
+<tr>
+<td>从场景倒查</td>
+<td>下载前撤权的检查检查下载前撤权，验证三阶段授权检查要求和申请、生成与下载的权限规则，往上回到园区授权规则</td>
+</tr>
+<tr>
+<td>由共享规则扩大检查</td>
+<td>三阶段授权检查要求的三阶段检查还关联无权申请的检查无权申请、生成中撤权的检查生成中撤权与授权有效时的正常导出正常成功。授权有效时的正常导出也验证按申请时点生成工单快照的筛选</td>
+</tr>
+<tr>
+<td>缺口</td>
+<td>找不到「自动发送报表」的证据或决定时保留待查。请需求负责人核对记录或从候选范围移除</td>
+</tr>
+</tbody></table></div>
+<p>关联应有版次或出处。目标到场景的路径保留关系含义，验收成功证明特定行为，在效果评价与迁移再取业务效果证据。</p>
+<p><a id="第二课--cr-01-差异与回归"></a></p>
+<h2 id="第二课--回写台账并自动结算的变更请求差异与回归">第二课 · 回写台账并自动结算的变更请求差异与回归</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>影响</th>
+<th>确定变化</th>
+<th>待核问题及责任</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>范围与状态</td>
+<td>从准备核对材料延伸到写台账和自动标记结算</td>
+<td>财务及业务负责人确认结算规则、谁能决定、与关闭和重开是否独立</td>
+</tr>
+<tr>
+<td>数据与权限</td>
+<td>由授权读出增加跨系统写入</td>
+<td>台账与信息管理角色确认写入主体、可写对象、字段映射及审核要求</td>
+</tr>
+<tr>
+<td>接口与质量</td>
+<td>要处理重复触发、部分失败、恢复和审计</td>
+<td>交付评估一致性、恢复和可追查性，财务确认各异常的可接受结果</td>
+</tr>
+<tr>
+<td>计划及验证</td>
+<td>既有范围和新行为需区分</td>
+<td>拟写入时，另列权限不足、重复请求、单边成功后恢复和重开场景。交付与测试根据依赖选择旧场景回归</td>
+</tr>
+</tbody></table></div>
+<p>可先维持受控快照导出的首版提议并单独调研，代价是近期没有自动回写；也可先验证证据充分的子范围，补齐结算及写入责任后再决定是否实施。示例建议暂缓批准写入，业务负责人会同相关角色确认所需记录、规则和代价后复议。</p>
+<p>如果改动共用授权，回查无权申请的检查、下载前撤权的检查、生成中撤权的检查及授权有效时的正常导出。影响状态或时点去看跨期重开与快照用途的检查；影响重试或记录去看失败后新建申请的检查。新写入的验收与旧导出的回归分别列明。仅同意调研时保留原需求范围，也不把原场景记成已复测。</p>
+<h2 id="第三课--版本状态与决定">第三课 · 版本、状态与决定</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>状态</th>
+<th>责任及证据</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>候选</td>
+<td>提出者记录需求和来源，需求负责人登记</td>
+</tr>
+<tr>
+<td>已确认</td>
+<td>业务负责人据情境、规则与范围决定并记录适用版本</td>
+</tr>
+<tr>
+<td>已排期</td>
+<td>交付负责人核对资源、依赖和风险后记录计划</td>
+</tr>
+<tr>
+<td>已交付</td>
+<td>交付团队给出交付版本及条目关系</td>
+</tr>
+<tr>
+<td>已验证</td>
+<td>测试或业务代表给出对应版本、场景及结果，明确验证的是行为还是效果</td>
+</tr>
+<tr>
+<td>已撤回</td>
+<td>有权限的决定角色记录原因、影响与替代项，保留原记录</td>
+</tr>
+</tbody></table></div>
+<p>v0.1 教学样稿可用于走读，真实试点待核查授权来源、质量条件和保留期限。回写台账并自动结算的变更请求候选，允许开展调研。后续批准范围变化时，保留旧版本，建立新版本及批准记录，附重新验证的条目和场景。例外的临时暂停也注明角色、条件和恢复依据。</p>
+<p>供讲评的两条记录：</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象</th>
+<th>当前处理</th>
+<th>责任、依据与后续</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>v0.1 的受控快照导出的首版提议</td>
+<td>保留原范围与试点暂缓条件</td>
+<td>业务负责人引用评审验收包评审，现阶段可继续课堂走读</td>
+</tr>
+<tr>
+<td>「每日自动发送报表」候选</td>
+<td>假设撤回</td>
+<td>假定业务负责人经查无使用安排，决定撤回。保留原条目、决定记录及影响说明。若收到可核查的新需要再提候选</td>
+</tr>
+</tbody></table></div>
+<p>撤回行是课堂补充示例。回写台账并自动结算的变更请求仍处于候选，允许调研。</p>
+<p>按 <a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">追踪与演进维度</a> 讲评。让学员指出每项影响是由哪条关系得出、需要什么证据才能恢复或改变决定。课中能提出暂缓且有充分理由即可得相应能力分。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

@@ -1,0 +1,76 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>基线和版本怎样支持协作 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M09/L09.03_基线和版本怎样支持协作.md"><meta name="history-source-sha256" content="0924a332af227797ed7ad76c6296c10827cc66b3562773917d2e716e10e63d68"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>基线和版本怎样支持协作</h1><p class="meta">持续改进 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-已经确认确认了哪一步">「已经确认」确认了哪一步</a></li><li><a href="#03001300-保存一个能回去查的版本">保存一个能回去查的版本</a></li><li><a href="#13002000-选做给状态变化写证据">选做：给状态变化写证据</a></li><li><a href="#20002500-用两条记录区分决定">用两条记录区分决定</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><h3>本课引用的模拟协商后的规则</h3><div class="table-wrap" tabindex="0"><table><thead>
+<tr>
+<th>条目</th>
+<th>规则</th>
+<th>来源与性质</th>
+</tr>
+</thead><tbody><tr>
+<td>申请、生成与下载的权限规则</td>
+<td>数据按当前授权园区限制；申请、生成和下载都检查权限；下载时范围失效则拒绝整个文件并提示重新申请</td>
+<td>园区授权规则，控制细化为教学决定</td>
+</tr></tbody></table></div></section><article><p><a id="l0903-基线和版本怎样支持协作"></a></p>
+
+<p>会议上说“已确认”，可能只确认了用途，也可能已经确认范围。本课分开状态、版本和发布条件，让接手的人查到当时的约定。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<p>带上评审验收包的评审记录、回写台账并自动结算的变更请求分析和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A09_%E5%8F%98%E6%9B%B4%E5%BD%B1%E5%93%8D_%E5%AD%A6%E5%91%98%E9%A1%B5.html">变更影响记录学员页</a> 第三课。案例 v0.1 供教学走读。允许走读、范围确认、实际排期和生产发布各有决定记录。</p>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-已经确认确认了哪一步">「已经确认」确认了哪一步</h2><details class="teaching-note"><summary><p>（投屏「上周已确认自动回写，这周要上线」。给 45 秒，请学员写出最想找的两份记录。）</p></summary></details><p>先查被确认的到底是用途、范围还是研究任务。再找哪一版、谁负责排期、有哪些不能发布的条件。如果找不到，会议上点过头还不能当作上线承诺。今天用两张短表说明状态和版本各管什么。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-保存一个能回去查的版本">保存一个能回去查的版本</h2><details class="teaching-note"><summary><p>（03–06 分钟写出版本号、条目范围、决策记录、适用条件。回查评审验收包的 v0.1 结论。）</p></summary></details><p>可以把课程样件标为 v0.1，仅用于走读。评审验收包记录带数据试点暂缓，授权来源、质量条件和保留期限仍待核实。实际批准的需求基线需要有明确版本、审批记录和适用范围。确认后变更照常发生，写清原因、影响和决定，再形成新的参考版本。旧文件留着，就知道当时测试的是哪套行为。</p><details class="teaching-note"><summary><p>（06–10 分钟画出六个状态。请学员用现有角色说明谁能改。）</p></summary></details><p>提出后为候选。业务负责人核实理由、范围与风险，可记录已确认。交付负责人确认资源和依赖，才排入计划。功能进入指定交付后记录已交付，测试与业务按约定提交证据，才能记录相应行为已验证。「已验证」要说明验的是哪一类结果。若需要观察业务效果，留给效果评价与迁移单独记。发现不要做时，可按责任权限撤回，注明原因、影响与被替代的版本。</p><details class="teaching-note"><summary><p>（10–13 分钟演练回写台账并自动结算的变更请求分期建议和一条例外。）</p></summary></details><p>例如说「建议另起台账调研」。回写台账并自动结算的变更请求仍是候选，调研有单独安排。已有 v0.1 的教学范围和待试点条件保持原记录。若后续改申请、生成与下载的权限规则，要在新版本注明关联的需求与验收，并按影响重审，不能把旧版本里的测试结果直接贴过来。遇到紧急缩小试点范围，也先记谁在什么条件下决定、哪些人已收到通知，之后补审查和恢复条件。</p><details class="teaching-note"><summary><p>（把一次有条件确认的记录拆开。请学员给业务范围与交付计划分别贴状态。）</p></summary></details><p>例如业务负责人确认「首版只做核对准备」，这是范围决定。交付团队还在检查授权来源时，发布时间不能从这句推出。写成「范围已确认，排期待依赖核实」，并把能继续做的课堂走读、原型和待试点条件标在记录里。以后即使交付完成，也要把验收的版本和结果记清楚。</p><p>再问撤回怎么写。以另一个课堂候选为例。「每日自动发送报表」经业务负责人确认没有当前使用安排，可以撤回。保留原条目、撤回理由和重新提出的条件。回写台账并自动结算的变更请求则继续作为候选调研。三周后有新材料，负责人可以直接回查两项不同决定。</p><p><a id="13002000-给状态变化写证据"></a></p></section>
+
+
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做给状态变化写证据">选做：给状态变化写证据</h2><details class="teaching-note"><summary><p>（13–14 分钟说明，14–17 分钟填表，17–19 分钟互查，19–20 分钟修订。）</p></summary></details><p>选一个条目，给六类状态写允许转换的角色和证据。再为回写台账并自动结算的变更请求写一句当前状态、一项未决条件和后续版本怎么标。互查者追问「业务已确认以后，谁能承诺交付日期」。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-用两条记录区分决定">用两条记录区分决定</h2><details class="teaching-note"><summary><p>（展示 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A09_%E5%8F%98%E6%9B%B4%E5%BD%B1%E5%93%8D_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">变更影响记录参考样件</a> 第三课，用一条撤回记录和一条保留记录讲评。）</p></summary></details><p>如果删掉候选，后续没人知道为什么没做。保留撤回动作与原理由，必要时关联替代项。效果评价与迁移引用这个版本的功能与验收，另外收试点效果证据。到结课时，别人就能分清哪些要求已经交付、哪些验证过、哪些仍需拿到业务结果。</p><details class="teaching-note"><summary><p>（最后一分钟收状态、角色、版本和重审条件。）</p></summary></details><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">招聘助手模拟材料</a>，课后接力任务见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.html">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>同一个简历甲可以同时存在两套判断。招聘专员打开历史时，要能知道当时用过哪一版。</p>
+</blockquote><p><strong>选做练习</strong></p><p>拟一个课堂基线，列岗位说明版本、对应规则、结果和验收样本。发布 v2 时分别处理已有结果与新任务，并记录生效点和复核责任。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K09_%E8%BF%BD%E8%B8%AA%E5%9F%BA%E7%BA%BF%E4%B8%8E%E5%8F%98%E6%9B%B4.html">追踪基线与变更 · 核心知识</a></p><p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M09_%E8%BF%BD%E8%B8%AA%E5%9F%BA%E7%BA%BF%E4%B8%8E%E5%8F%98%E6%9B%B4.html">追踪基线与变更 · 教学设计</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A09_%E5%8F%98%E6%9B%B4%E5%BD%B1%E5%93%8D_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">变更影响 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A09_%E5%8F%98%E6%9B%B4%E5%BD%B1%E5%93%8D_%E5%AD%A6%E5%91%98%E9%A1%B5.html">变更影响 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/revisions/L09.03/">候选讲稿（修订参考）：基线和版本怎样支持协作</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M09/L09.03_%E5%9F%BA%E7%BA%BF%E5%92%8C%E7%89%88%E6%9C%AC%E6%80%8E%E6%A0%B7%E6%94%AF%E6%8C%81%E5%8D%8F%E4%BD%9C.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

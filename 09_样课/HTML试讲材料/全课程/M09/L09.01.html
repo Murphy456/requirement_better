@@ -1,0 +1,178 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>让需求的来龙去脉可查 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M09/L09.01_让需求的来龙去脉可查.md"><meta name="history-source-sha256" content="4fc8f4fc5f2be3b1ed04f99fccbe4404b04b97efbc94e82a03462fb43a5007d7"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>让需求的来龙去脉可查</h1><p class="meta">持续改进 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-从一条验收往回找">从一条验收往回找</a></li><li><a href="#03001300-用两条路径说明关系">用两条路径说明关系</a></li><li><a href="#13002000-选做一个顺查一个倒查">选做：一个顺查，一个倒查</a></li><li><a href="#20002500-用关系解释一次复核">用关系解释一次复核</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><h3>财务经办的访谈摘录</h3><p>“每到月底就想有个导出Excel。我现在从几个页面复制，再去找资产编号。你们加个按钮，我自己整理也行。”</p><p>记录类型：角色陈述。已知她提出导出；未知使用频率、实际耗时、适用人员范围及导出能减少多少返工。不能从一句话推出所有财务人员都有相同需要。</p><p><a></a></p><h3>园区授权规则</h3><p>本教学案例设定：财务经办只能取得自己当前获授权园区的数据。跨园区材料由另一个有相应权限的角色处理。工单的联系人姓名与电话不属于本次核对所需字段。授权变化必须及时影响下载权限。</p><p>这是模拟的组织规则，不是对现实法律或所有企业政策的陈述。</p><p><a></a></p><h3>五行工单记录</h3><p>教学抽样从一次核对材料中取出5行，按下表记录。样本为方便取样，不能推断总体比例。</p><div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>工单</th>
+<th>园区</th>
+<th>资产编号</th>
+<th>当前状态</th>
+<th>最近一次关闭时间</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>工单甲</td>
+<td>A</td>
+<td>A-001</td>
+<td>已关闭</td>
+<td>2026-10-05 10:00+08:00</td>
+</tr>
+<tr>
+<td>工单乙</td>
+<td>A</td>
+<td>缺失</td>
+<td>已关闭</td>
+<td>2026-10-08 15:00+08:00</td>
+</tr>
+<tr>
+<td>工单丙</td>
+<td>B</td>
+<td>B-003</td>
+<td>已关闭</td>
+<td>2026-10-11 09:00+08:00</td>
+</tr>
+<tr>
+<td>工单丁</td>
+<td>A</td>
+<td>缺失</td>
+<td>已完成</td>
+<td>无</td>
+</tr>
+<tr>
+<td>工单戊</td>
+<td>A</td>
+<td>A-005</td>
+<td>已关闭</td>
+<td>2026-10-31 23:59+08:00</td>
+</tr>
+</tbody></table></div><p>初步问题：即使导出功能实现，缺失的资产编号仍会导致人工处理。字段补录责任需协商；不能从5条记录声称“全公司40%数据有问题”。</p><p><a></a></p><h3>本课引用的模拟协商后的规则</h3><div class="table-wrap" tabindex="0"><table><thead>
+<tr>
+<th>条目</th>
+<th>规则</th>
+<th>来源与性质</th>
+</tr>
+</thead><tbody><tr>
+<td>申请、生成与下载的权限规则</td>
+<td>数据按当前授权园区限制；申请、生成和下载都检查权限；下载时范围失效则拒绝整个文件并提示重新申请</td>
+<td>园区授权规则，控制细化为教学决定</td>
+</tr><tr>
+<td>月份边界规则</td>
+<td>月份按Asia/Shanghai；起点为选月1日00:00，终点为次月1日00:00，左闭右开</td>
+<td>财务经办的访谈摘录月份诉求，具体口径为教学决定</td>
+</tr><tr>
+<td>申请时点的状态筛选规则</td>
+<td>导出以申请快照时刻为准，选择当时为已关闭且最近一次关闭时间在选月的工单</td>
+<td>维修班组的说明、跨期重开的工单记录后协商的教学决定</td>
+</tr></tbody></table></div><h3>本课引用的需求条目</h3><div class="table-wrap" tabindex="0"><table><thead>
+<tr>
+<th>条目</th>
+<th>需求与可观察行为</th>
+<th>依据</th>
+<th>验收</th>
+</tr>
+</thead><tbody><tr>
+<td>按申请时点生成工单快照</td>
+<td>获授权财务经办选择月份和授权范围内园区；系统按月份边界规则、申请时点的状态筛选规则生成申请时点一致的业务快照；记录月份、园区与snapshot_at</td>
+<td>受控快照导出的首版提议、申请、生成与下载的权限规则、月份边界规则、申请时点的状态筛选规则、工单重开与历史保留规则</td>
+<td>授权有效时的正常导出、月份起止边界的检查、跨期重开与快照用途的检查</td>
+</tr><tr>
+<td>三阶段授权检查要求</td>
+<td>申请、生成、下载时检查权限；任一环节权限不足则终止或拒绝相应动作；不得下载已越权文件；提示重新选择范围申请</td>
+<td>园区授权规则、申请、生成与下载的权限规则</td>
+<td>授权有效时的正常导出、无权申请的检查、下载前撤权的检查、生成中撤权的检查</td>
+</tr></tbody></table></div><h3>本课引用的验收场景</h3><div class="table-wrap" tabindex="0"><table><thead>
+<tr>
+<th>条目</th>
+<th>前提 Given</th>
+<th>事件 When</th>
+<th>结果 Then</th>
+</tr>
+</thead><tbody><tr>
+<td>授权有效时的正常导出</td>
+<td>经办仅有A园区权限且在申请、生成、下载时持续有效；五行工单记录为快照数据</td>
+<td>申请A园区10月导出，生成后下载</td>
+<td>成功下载，结果含工单甲、工单乙、工单戊，不含B园区工单丙及未关闭工单丁</td>
+</tr><tr>
+<td>无权申请的检查</td>
+<td>经办只获A园区权限</td>
+<td>尝试申请B园区数据</td>
+<td>申请被拒绝，不产生B园区可下载内容</td>
+</tr><tr>
+<td>下载前撤权的检查</td>
+<td>A园区文件已生成，经办随后被撤销A权限</td>
+<td>请求下载旧文件</td>
+<td>拒绝下载整个文件，说明授权变化并提示重新申请</td>
+</tr><tr>
+<td>跨期重开与快照用途的检查</td>
+<td>经办有A园区权限；11月3日10:00（+08:00）时跨期重开的工单已重开且仍在处理中</td>
+<td>此时申请10月导出</td>
+<td>不包含跨期重开的工单；页面与文件均说明快照时间及非月度结算用途</td>
+</tr><tr>
+<td>生成中撤权的检查</td>
+<td>A园区申请已接受，生成尚未提供可下载文件</td>
+<td>撤销A园区授权，使变化在生成阶段检查中可见</td>
+<td>终止对应生成，无可下载结果，并提示按当前授权重新申请</td>
+</tr></tbody></table></div></section><article><p><a id="l0901-让需求的来龙去脉可查"></a></p>
+
+<p>下载前撤权为什么要拒绝整个文件？本课从这个结果反查需求、授权规则和原始材料，再正向找出同一规则影响的其他场景。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>准备范围决策的范围决策、功能需求包、质量与依赖清单、评审验收包、案例规则和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A09_%E5%8F%98%E6%9B%B4%E5%BD%B1%E5%93%8D_%E5%AD%A6%E5%91%98%E9%A1%B5.html">变更影响记录学员页</a> 第一课。用 v0.1 教学样件走读。回写台账并自动结算的变更请求留待变更影响如何分析发放。</p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-从一条验收往回找">从一条验收往回找</h2><details class="teaching-note"><summary><p>（投屏「下载前已撤权，拒绝整个文件」。给 45 秒让学员写一句：这是谁要求的，改变了哪条规则会需要重新检查？）</p></summary></details><p>知道场景的结果只是第一步。下一个接手的人还得知道它从哪里来。假设我们把当前授权改为申请时授权，他该重新检查哪些东西？能沿着资料来回找到答案，才叫做有用的追踪。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-用两条路径说明关系">用两条路径说明关系</h2><details class="teaching-note"><summary><p>（03–06 分钟写减轻核对准备负担的目标、受控快照导出的首版提议、月份边界规则/申请时点的状态筛选规则、按申请时点生成工单快照、授权有效时的正常导出。请学员给各段补一个关系动词。）</p></summary></details><p>减轻核对准备负担的目标要减少授权园区财务经办的核对准备工作。财务经办的访谈摘录的经办陈述、这次观察支持调查跨页整理；园区授权规则给的是授权约束。受控快照导出的首版提议是在课堂假设下对首版的选择。它把目标落实为受控业务快照。月份边界规则、申请时点的状态筛选规则细化月份及状态筛选，按申请时点生成工单快照规定怎样生成，授权有效时的正常导出用五行工单记录检查 A 园区十月的可见结果。把「支持调查」「约束方案」「细化行为」「验证实例」写在箭头旁，别人就知道这些编号为什么在一起。</p><details class="teaching-note"><summary><p>（06–10 分钟从下载前撤权的检查倒推，再请学员从同一规则正推另一个场景。）</p></summary></details><p>下载前撤权的检查验证下载前撤权，往回找是三阶段授权检查要求和申请、生成与下载的权限规则，来源有园区授权规则。往前走，三阶段授权检查要求还关联无权申请的无权申请的检查、生成中撤权的生成中撤权的检查，以及权限有效时的正常场景授权有效时的正常导出。这样就能解释为什么改一条规则有时要复核多个场景。也能解释为什么授权有效时的正常导出可检验两条需求：它既看快照筛选，也看持续授权时的行为。</p><details class="teaching-note"><summary><p>（10–13 分钟举一个孤立条目，问该怎么补。）</p></summary></details><p>有人在文件里习惯写「每日自动发送报表」。查不到谁提出，也查不到在哪次决定纳入，就先标待查。也可能它来自一次已记录的现场决定，回头只需补出处。把空关系记录下来比先编一条链强。一件实现任务可以追到需求，但任务名称无法解释业务为什么要做。链上保留会影响判断的连接即可，不用把每一句话和每一份文档都连起来。</p><details class="teaching-note"><summary><p>（在白板分两列写「题目问什么」和「先找哪条关系」。请学员用同一张表换个方向查。）</p></summary></details><p>例如财务只说「十月里少了一张单」，先看跨期重开与快照用途的检查测了哪一种时点，再沿按申请时点生成工单快照找到当前状态和最近关闭时间。若它是在十一月重开，差异可能正符合规则。回到快照时点，才能讨论有无缺陷。反过来，若规则改成「按十月最后一日固定保存」，先从月份和快照规则向下找再测。测试不是为两个日期各点一次按钮，而是要明确这次更改会改变哪一次判断。</p><p>再试一下从证据走不到决定的情形。财务经办的访谈摘录证明有经办提过导出，但无法独立证明十月边界。边界来自模拟协商的月份边界规则。把来源类型写清，才能知道哪方有权重谈它。</p><p><a id="13002000-一个顺查一个倒查"></a></p></section>
+
+
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做一个顺查一个倒查">选做：一个顺查，一个倒查</h2><details class="teaching-note"><summary><p>（13–14 分钟说明，14–17 分钟填两行，17–19 分钟互查，19–20 分钟修订。）</p></summary></details><p>从减轻核对准备负担的目标走到按申请时点生成工单快照和授权有效时的正常导出，再从下载前撤权的检查反查三阶段授权检查要求、规则和来源，补它关联的其他权限场景。每条标版次或出处。互查者任选一个编号，说明这条连接能回答什么。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-用关系解释一次复核">用关系解释一次复核</h2><details class="teaching-note"><summary><p>（展示 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A09_%E5%8F%98%E6%9B%B4%E5%BD%B1%E5%93%8D_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">变更影响记录参考样件</a> 第一课。请两位用同一条规则分别顺着和逆着追。）</p></summary></details><p>两条链都正确也可能看见不同范围。如果一位只复核下载，另一位还找到了生成，通过规则的适用阶段就能解释差异。把要查的场景记在变更记录里，让下一课有现成的起点。</p><details class="teaching-note"><summary><p>（最后一分钟交一条完整链、一项还缺的关系和查找人。）</p></summary></details><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">招聘助手模拟材料</a>，课后接力任务见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.html">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>用人经理问「为什么推荐理由得标岗位说明条目？」从一个班上的模拟请求回查，能找到是哪个人、哪句话、哪项验收需要它。</p>
+</blockquote><p><strong>选做练习</strong></p><p>建立「用人经理的要求 → 角色需要 → 简历辅助比对候选要求 → 理由与原文对应的验收」链。给节点保留编号、版本或待确认状态，并试着从验收反向追踪。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K09_%E8%BF%BD%E8%B8%AA%E5%9F%BA%E7%BA%BF%E4%B8%8E%E5%8F%98%E6%9B%B4.html">追踪基线与变更 · 核心知识</a></p><p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M09_%E8%BF%BD%E8%B8%AA%E5%9F%BA%E7%BA%BF%E4%B8%8E%E5%8F%98%E6%9B%B4.html">追踪基线与变更 · 教学设计</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A09_%E5%8F%98%E6%9B%B4%E5%BD%B1%E5%93%8D_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">变更影响 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A09_%E5%8F%98%E6%9B%B4%E5%BD%B1%E5%93%8D_%E5%AD%A6%E5%91%98%E9%A1%B5.html">变更影响 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/revisions/L09.01/">候选讲稿（修订参考）：让需求的来龙去脉可查</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M09/L09.01_%E8%AE%A9%E9%9C%80%E6%B1%82%E7%9A%84%E6%9D%A5%E9%BE%99%E5%8E%BB%E8%84%89%E5%8F%AF%E6%9F%A5.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

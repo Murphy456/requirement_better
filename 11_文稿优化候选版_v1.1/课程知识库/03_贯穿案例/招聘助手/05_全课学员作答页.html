@@ -1,0 +1,1006 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>招聘助手学员作答页 · 需求工程</title><meta name="history-source" content="11_文稿优化候选版_v1.1/课程知识库/03_贯穿案例/招聘助手/05_全课学员作答页.md"><meta name="history-source-sha256" content="d9fcf67fc5d7a4820e9cf431b867d129c9de04841140e68c8b65193bdb2695f5"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="candidate"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">候选讲稿 · 修订参考</p><h1>招聘助手学员作答页</h1><p class="meta">全程适用 · 案例材料 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#一句诉求里有几层意思">一句诉求里有几层意思</a></li><li><a href="#从业务目标走到系统要求">从业务目标走到系统要求</a></li><li><a href="#需求分析中的事实与判断">需求分析中的事实与判断</a></li><li><a href="#把问题写到可以开始调查">把问题写到可以开始调查</a></li><li><a href="#找到真正需要参与决策的人">找到真正需要参与决策的人</a></li><li><a href="#界定范围和成功标准">界定范围和成功标准</a></li><li><a href="#访谈怎样问到具体经历">访谈怎样问到具体经历</a></li><li><a href="#观察记录和数据怎样互相校验">观察记录和数据怎样互相校验</a></li><li><a href="#如何处理暂时不知道的事情">如何处理暂时不知道的事情</a></li><li><a href="#用流程看见交接与返工">用流程看见交接与返工</a></li><li><a href="#状态数据与规则怎样互相约束">状态、数据与规则怎样互相约束</a></li><li><a href="#模型如何帮助发现遗漏">模型如何帮助发现遗漏</a></li><li><a href="#同一目标可以怎样实现">同一目标可以怎样实现</a></li><li><a href="#优先级怎样从意见变成决策">优先级怎样从意见变成决策</a></li><li><a href="#把范围切成能验证的首版">把范围切成能验证的首版</a></li><li><a href="#选择合适的表达粒度">选择合适的表达粒度</a></li><li><a href="#把正常路径和异常写清楚">把正常路径和异常写清楚</a></li><li><a href="#让需求能被共同评审">让需求能被共同评审</a></li><li><a href="#把快稳好用变成条件">把“快、稳、好用”变成条件</a></li><li><a href="#数据权限和接口也是业务需求">数据、权限和接口也是业务需求</a></li><li><a href="#上线前有哪些临时但必要的要求">上线前有哪些临时但必要的要求</a></li><li><a href="#检查写得对也检查需不需要">检查写得对，也检查需不需要</a></li><li><a href="#用实例写出可观察的验收条件">用实例写出可观察的验收条件</a></li><li><a href="#组织一次有结论的联合评审">组织一次有结论的联合评审</a></li><li><a href="#让需求的来龙去脉可查">让需求的来龙去脉可查</a></li><li><a href="#变更影响如何分析">变更影响如何分析</a></li><li><a href="#基线和版本怎样支持协作">基线和版本怎样支持协作</a></li><li><a href="#做完以后怎样知道有用">做完以后怎样知道有用</a></li><li><a href="#把方法迁移到陌生业务">把方法迁移到陌生业务</a></li><li><a href="#交付一个经得起追问的需求包">交付一个经得起追问的需求包</a></li></ol></details><article>
+<p>按课时发放当前作答区和讲师指定的材料卡。课堂情境及记录均为模拟。每次保留改稿位置，按模块整理十份阶段成果。</p>
+<p><a id="l0101"></a></p>
+<h2 id="一句诉求里有几层意思">一句诉求里有几层意思</h2>
+<p><strong>需求层次图 · 一句诉求里有几层意思</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>先写一句招聘专员报告的事和下一步。分别填目标、角色任务、候选能力和约束。收到招聘授权与使用规则后保留原句，在旁边写修订、出处和一个要找谁确认的问题。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>初判</th>
+<th>修订与出处</th>
+<th>待确认对象</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>原话中的事实</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>候选业务目标</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>招聘专员的任务</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>候选能力或实现</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>约束</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>下一条要查的问题</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0102"></a></p>
+<h2 id="从业务目标走到系统要求">从业务目标走到系统要求</h2>
+<p><strong>需求层次图 · 从业务目标走到系统要求</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>画目标、招聘专员任务、系统行为三格，为两条箭头写理由。加一条授权约束、一项待查条件，并写试点额外对照记录的候选结束条件。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0103"></a></p>
+<h2 id="需求分析中的事实与判断">需求分析中的事实与判断</h2>
+<p><strong>需求层次图 · 需求分析中的事实与判断</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>比较手动选入与平台许可范围内自动收集。写初选、支持它的材料、可推翻初选的观察和下一步，再完成需求层次图最后一版。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>材料／条件</th>
+<th>我的初判</th>
+<th>修改与理由</th>
+<th>下一步及责任</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0201"></a></p>
+<h2 id="把问题写到可以开始调查">把问题写到可以开始调查</h2>
+<p><strong>问题简报 · 把问题写到可以开始调查</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>把“初筛效率低”改成问题简报的现状段。写角色、事件、观察边界与一项可调查的解释，标出下一份应找的记录。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0202"></a></p>
+<h2 id="找到真正需要参与决策的人">找到真正需要参与决策的人</h2>
+<p><strong>问题简报 · 找到真正需要参与决策的人</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>写问题简报角色表。为「证据不足怎么复核」和「允许自动访问哪里」分别填写提供信息者、执行者、确认者与所需证据。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0203"></a></p>
+<h2 id="界定范围和成功标准">界定范围和成功标准</h2>
+<p><strong>问题简报 · 界定范围和成功标准</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>在问题简报写纳入范围、暂缓事项、一项结果指标及分母、基线获取办法和待确认角色。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0301"></a></p>
+<h2 id="访谈怎样问到具体经历">访谈怎样问到具体经历</h2>
+<p><strong>证据台账 · 访谈怎样问到具体经历</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>独立写三问，覆盖事件开始、返回详情的触发和找到之后的动作。交换扮演，各追问一次，留下原话、解释和下一步核查。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>记录项</th>
+<th>我写下的内容</th>
+<th>出处或待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>开场</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>沿回答追问</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>对方原话</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>我的解释</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>最小核查</td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0302"></a></p>
+<h2 id="观察记录和数据怎样互相校验">观察记录和数据怎样互相校验</h2>
+<p><strong>证据台账 · 观察记录和数据怎样互相校验</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>给招聘专员的访谈摘录、一次初筛观察记录、五行初筛记录各写一行出处、支持和局限。写清 2/5 与 1/4 的分母，修订全称结论，再写一项最小核查。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>出处</th>
+<th>支持什么</th>
+<th>还不能回答什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>五行初筛记录</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>招聘专员的访谈摘录</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>一次初筛观察记录</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>全五行比例</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>已完成行比例</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>最小核查</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0303"></a></p>
+<h2 id="如何处理暂时不知道的事情">如何处理暂时不知道的事情</h2>
+<p><strong>证据台账 · 如何处理暂时不知道的事情</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>先保存旧结果可否沿用的初判，再记录岗位说明更新后的复核记录改了哪一句。问题简报补一个调查优先项，证据台账写反证、材料和决定角色。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>材料／条件</th>
+<th>我的初判</th>
+<th>修改与理由</th>
+<th>下一步及责任</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0401"></a></p>
+<h2 id="用流程看见交接与返工">用流程看见交接与返工</h2>
+<p><strong>业务模型 · 用流程看见交接与返工</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>画现状与候选流程各一条，标责任、交接材料和返回详情动作。再分别走一次证据不足和读取失败，写谁接手。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0402"></a></p>
+<h2 id="状态数据与规则怎样互相约束">状态、数据与规则怎样互相约束</h2>
+<p><strong>业务模型 · 状态、数据与规则怎样互相约束</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>在业务模型写任务与单份复核两种对象各一条候选状态转换，并写触发、条件、结果字段和一项不允许的跳转。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0403"></a></p>
+<h2 id="模型如何帮助发现遗漏">模型如何帮助发现遗漏</h2>
+<p><strong>业务模型 · 模型如何帮助发现遗漏</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>用简历甲走“回看 v1”“明确用 v2 重评”两条路径，再用撤权复查。记录一个模型冲突、修订和确认角色。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0501"></a></p>
+<h2 id="同一目标可以怎样实现">同一目标可以怎样实现</h2>
+<p><strong>范围决策 · 同一目标可以怎样实现</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>以同一批初筛为目标，比三套方案各省哪一步、留下什么工作、依赖与验证。至少给一个无需开发的办法。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0502"></a></p>
+<h2 id="优先级怎样从意见变成决策">优先级怎样从意见变成决策</h2>
+<p><strong>范围决策 · 优先级怎样从意见变成决策</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>把岗位授权、理由可回查、评分排序和自动收集放进范围决策。写取舍、依据、可开始的工作、进入试点的条件和一个复议证据。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>功能或约束</th>
+<th>暂定安排</th>
+<th>依据和负责角色</th>
+<th>开始或复议的条件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>岗位授权</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>理由回查</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>评分排序</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>自动收集</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0503"></a></p>
+<h2 id="把范围切成能验证的首版">把范围切成能验证的首版</h2>
+<p><strong>范围决策 · 把范围切成能验证的首版</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>写范围决策首版范围、范围外、一次完整任务和暂停条件。用示例简历检查结束点和人工作用。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0601"></a></p>
+<h2 id="选择合适的表达粒度">选择合适的表达粒度</h2>
+<p><strong>功能需求包 · 选择合适的表达粒度</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>选角色任务、规则、功能条目各一种表达。给简历辅助比对候选要求写前提、行为、输出及一个能反查的依据。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0602"></a></p>
+<h2 id="把正常路径和异常写清楚">把正常路径和异常写清楚</h2>
+<p><strong>功能需求包 · 把正常路径和异常写清楚</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>写正常、证据不足、读取失败、撤权再访问四种场景。每条有前提、可见结果和下一步，重试语义待确认。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0603"></a></p>
+<h2 id="让需求能被共同评审">让需求能被共同评审</h2>
+<p><strong>功能需求包 · 让需求能被共同评审</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>与同伴交换功能需求包，作者不补充。按同一场景各写预期，再修一条歧义，并为未决口径写确认人和依据。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0701"></a></p>
+<h2 id="把快稳好用变成条件">把“快、稳、好用”变成条件</h2>
+<p><strong>质量与依赖清单 · 把“快、稳、好用”变成条件</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>先写计时起点和终点。分别算全部受理任务与截止时完成任务的比例。写可复现条款，注明条件、失败归属、观察截止和业务结果怎样另测。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>统计或条件</th>
+<th>我的写法</th>
+<th>证据或待确认对象</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>全部有效并受理任务</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>截至 60 秒已完成任务</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>起止与环境</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>规模与负载</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>分母与截止</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>另测的业务效果</td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0702"></a></p>
+<h2 id="数据权限和接口也是业务需求">数据、权限和接口也是业务需求</h2>
+<p><strong>质量与依赖清单 · 数据、权限和接口也是业务需求</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>为岗位说明版本、证据出处、岗位授权各写来源、业务含义、缺失后果和责任。分清授权失效、读取失败及证据不足。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0703"></a></p>
+<h2 id="上线前有哪些临时但必要的要求">上线前有哪些临时但必要的要求</h2>
+<p><strong>质量与依赖清单 · 上线前有哪些临时但必要的要求</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>写两条启动前准备、完成证据与责任，再写暂停、替代工作、已有结果处置与恢复条件。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0801"></a></p>
+<h2 id="检查写得对也检查需不需要">检查写得对，也检查需不需要</h2>
+<p><strong>评审验收包 · 检查写得对，也检查需不需要</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>为同一需求写三行检查计划，分别检查表达、业务适用与实现，写依据、参与者和目前不能下的结论。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0802"></a></p>
+<h2 id="用实例写出可观察的验收条件">用实例写出可观察的验收条件</h2>
+<p><strong>评审验收包 · 用实例写出可观察的验收条件</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>写正常、待核对、撤权后再次查看三组给定、操作、结果，并关联来源。加一个尚需确认的时点。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0803"></a></p>
+<h2 id="组织一次有结论的联合评审">组织一次有结论的联合评审</h2>
+<p><strong>评审验收包 · 组织一次有结论的联合评审</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>模拟招聘专员、交付、测试短评审。区分原因错引与自动接入未知的去向，交版本、决定、暂停动作、责任与复审证据。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0901"></a></p>
+<h2 id="让需求的来龙去脉可查">让需求的来龙去脉可查</h2>
+<p><strong>变更影响记录 · 让需求的来龙去脉可查</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>在变更影响记录建理由和授权两条链。每条写来源、任务或约束、需求、验收及版本，再从后一节点反查。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0902"></a></p>
+<h2 id="变更影响如何分析">变更影响如何分析</h2>
+<p><strong>变更影响记录 · 变更影响如何分析</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>为岗位说明修订版提议写差异、受影响规则和材料、处理选项、决定者、复议条件与两条回归场景。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l0903"></a></p>
+<h2 id="基线和版本怎样支持协作">基线和版本怎样支持协作</h2>
+<p><strong>变更影响记录 · 基线和版本怎样支持协作</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>写需求包版次、岗位说明版次、生效点与状态记录。演示回看、重评、在途各一项决策，注明判断证据与责任。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l1001"></a></p>
+<h2 id="做完以后怎样知道有用">做完以后怎样知道有用</h2>
+<p><strong>综合交付包 · 做完以后怎样知道有用</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>为综合交付包写技术输出、使用行为、工作结果三层观察。给基线、分母、可比条件、质量观察和改决定的条件。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l1002"></a></p>
+<h2 id="把方法迁移到陌生业务">把方法迁移到陌生业务</h2>
+<p><strong>综合交付包 · 把方法迁移到陌生业务</strong></p>
+<p>先领会议室基础材料，再领公开变更卡。</p>
+<p>先用现有预约、爽约和开放时间信息选一张小模型，写人工方案、验收和一项需调查的问题。访客变更发出后改一条规则。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>写作项</th>
+<th>我的初判</th>
+<th>变更后怎样写</th>
+<th>待核依据</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>问题</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>最小模型</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>人工方案</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>候选验收</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>变更影响</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><a id="l1003"></a></p>
+<h2 id="交付一个经得起追问的需求包">交付一个经得起追问的需求包</h2>
+<p><strong>综合交付包 · 交付一个经得起追问的需求包</strong></p>
+<p>自学可选做本段，参考讲评另列；授课时由讲师分次发放材料。</p>
+<p>两人轮换 90 秒短答，交一页索引，一条从目标到验收的证据链，一个变更反例和一项效果限制。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>对象或动作</th>
+<th>我的判断或写法</th>
+<th>依据／待确认</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

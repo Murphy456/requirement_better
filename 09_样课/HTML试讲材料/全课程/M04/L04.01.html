@@ -1,0 +1,66 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>用流程看见交接与返工 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M04/L04.01_用流程看见交接与返工.md"><meta name="history-source-sha256" content="d08e5b38f8778ecb835faa72fabc2775ee697f73966ccfdc041aa45cf507a807"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>用流程看见交接与返工</h1><p class="meta">调查分析 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-找到流程里被省掉的一步">找到流程里被省掉的一步</a></li><li><a href="#03001300-把现状和目标分别画出来">把现状和目标分别画出来</a></li><li><a href="#13002000-选做画一条交接与一条异常">选做：画一条交接与一条异常</a></li><li><a href="#20002500-用图回答一个具体问题">用图回答一个具体问题</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><h3>一次工单核对观察</h3><p>模拟观察窗口为2026-11-03上午的一次工作过程：经办选择10月工单，复制列表到本地表格，发现部分工单没有资产编号，联系班组查询，再比对资产台账。记录没有连续计时，也没有覆盖其他经办人员。可证明案例中存在这些步骤，不能据此计算平均耗时。</p><p><a></a></p></section><article><p><a id="l0401-用流程看见交接与返工"></a></p>
+
+<p>工单核对中，经办遇到缺号会向班组查询，再比对台账。本课沿交接画流程，区分已经观察到的步骤与候选改进。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>准备一次工单核对观察、问题简报修订稿、证据台账台账和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%AD%A6%E5%91%98%E9%A1%B5.html">业务模型学员页</a>。只发第一课作答区。白板留出财务经办、维修班组、台账三个位置，图中区分观察与推演。</p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-找到流程里被省掉的一步">找到流程里被省掉的一步</h2><details class="teaching-note"><summary><p>（投屏「选十月工单 → 复制列表 → 核对」。请学员读一次工单核对观察，用 45 秒找到图里遗漏的交接。收两条回答。）</p></summary></details><p>照这张图做，遇到缺资产编号，经办就只能停在「核对」这格。观察记录里她做了什么？她联系班组查询，再和资产台账比对。我们把这段加回去，并且标出哪一步需要等另一个人给材料。后面谈改进就能说清楚，究竟要少复制一次，还是少等一次答复。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-把现状和目标分别画出来">把现状和目标分别画出来</h2><details class="teaching-note"><summary><p>（03–06 分钟带学员沿一次工单核对观察逐步复述，将节点写进责任角色所在位置。）</p></summary></details><p>从财务经办选择 10 月工单开始，观察窗口止于与台账比对。一次工单核对观察没有跟踪这批材料怎样审批，也没记录财务结算。右边留一处「后续待查」，图到这里就停。左边记输入是工单列表，右边记输出是当前比对到的信息。班组手里有什么资料，记录里交代得不够，画箭头时可以写「查编号」，具体来源等访问班组再补。</p><details class="teaching-note"><summary><p>（06–09 分钟把「缺号」加为分支。用两张课堂测试纸分别写「编号齐全」和「向班组查仍未查到」，让学员指图走一遍。）</p></summary></details><p>一次工单核对观察只观察到缺号后联系班组。编号齐全时直接比对、查不到时挂起等处理，可以画成测试分支，旁边注明是课堂推演。你画出返回箭头时要解释返回哪儿、由谁接手。若图上写「系统自动生成缺号」，请指出编号从哪个权威记录取得。找不到来源，就留空并记待核对，不能靠流程图补出一个编号。</p><details class="teaching-note"><summary><p>（拿一张空白纸当作交接给班组的记录。请一人扮经办，另一人扮班组。）</p></summary></details><p>如果纸上只有「帮我查一下」，班组还要追问是哪一张工单。可以在候选流程里写明查询至少带工单标识，回复要能回到编号来源。现在只需标出谁送出、谁接到，以及对方需要什么。一次工单核对观察没记这次来回等了多久。在后续访谈里，我们再问等待发生在哪里、查不到怎样结束。这些信息比给图里每一格都画一只钟更有用。</p><details class="teaching-note"><summary><p>（09–13 分钟在另一侧画一条较短的候选目标流程。请一人说明它保留了哪次交接。）</p></summary></details><p>假如首版提供授权范围内的工单快照，财务经办可以先选择月份和园区，系统输出材料与缺号提示，经办仍要拿着缺号清单找相应角色核实。前半段可能少了复制，缺号处理还是业务协作。台账可否直接提供匹配能力、查不到由谁接手，仍有待查。把目标流程另画，标明候选，旁边写「拟减少选择范围后的复制工作，待用任务记录验证」。</p><p><a id="13002000-画一条交接与一条异常"></a></p></section>
+
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做画一条交接与一条异常">选做：画一条交接与一条异常</h2><details class="teaching-note"><summary><p>（13–14 分钟交代任务。14–17 分钟个人画，17–19 分钟交换走读，19–20 分钟修订。独学者用第二张测试纸检查自己的图。）</p></summary></details><p>请先按一次工单核对观察画现状，写明起止和负责角色，至少保留一条人工交接。再画短版候选目标，找一个缺号分支。观察过的步骤标一次工单核对观察，推演标候选。互看时问「谁接到什么东西才开始」「查不到时工作停在哪里」。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-用图回答一个具体问题">用图回答一个具体问题</h2><details class="teaching-note"><summary><p>（展示 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">业务模型参考样件</a> 第一课。找两图对同一个缺号输入的不同描述，沿箭头走完。）</p></summary></details><p>有人把流程末尾写成「财务结算完成」。请先把终点收回到材料能说明的地方。也有人两图都保留了班组交接，却觉得没有改进。回头看沿路少了哪些动作，把改进放到可观察的步骤上。等实际试点确认再写结果。</p><details class="teaching-note"><summary><p>（最后一分钟提交一处交接、异常及其依据，保留一个待确认字段。）</p></summary></details><p>下一节我们盯住同一张工单。流程能说明它交给了谁，接下来要确认何时算关闭，重开时哪个字段会变。</p><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">招聘助手模拟材料</a>，课后接力任务见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.html">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>在初筛里，翻回详情可能发生在招聘专员摘录证据时，也可能发生在用人经理复核时。画出工作交给谁再看返工。</p>
+</blockquote><p><strong>选做练习</strong></p><p>画出「打开岗位说明→取得简历→摘证→招聘专员复核→交主管讨论」的泳道。给证据不足和平台读取失败各加一条路径，并写清谁接手。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K04_%E4%B8%9A%E5%8A%A1%E5%BB%BA%E6%A8%A1%E4%B8%8E%E8%A7%84%E5%88%99.html">业务建模与规则 · 核心知识</a></p><p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M04_%E4%B8%9A%E5%8A%A1%E5%BB%BA%E6%A8%A1%E4%B8%8E%E8%A7%84%E5%88%99.html">业务建模与规则 · 教学设计</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">业务模型 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%AD%A6%E5%91%98%E9%A1%B5.html">业务模型 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/revisions/L04.01/">候选讲稿（修订参考）：用流程看见交接与返工</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M04/L04.01_%E7%94%A8%E6%B5%81%E7%A8%8B%E7%9C%8B%E8%A7%81%E4%BA%A4%E6%8E%A5%E4%B8%8E%E8%BF%94%E5%B7%A5.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

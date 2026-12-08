@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>上线前有哪些临时但必要的要求 · 需求工程</title><meta name="history-source" content="10_完整讲稿/M07/L07.03_上线前有哪些临时但必要的要求.md"><meta name="history-source-sha256" content="4d50a93f7fdad526d2fb23ea0421af198499207bbb4a2ec1cb4431b2aff916b1"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>上线前有哪些临时但必要的要求</h1><p class="meta">验证交付 · 课程讲解 · 教学模拟</p><p class="muted">原授课预算 25 分钟；自学按需阅读，练习选做。</p></header><div class="presentation-tools"><button id="presentation-toggle" aria-pressed="false">分段投屏</button><div id="slide-navigation" hidden><button id="previous" aria-label="上一段">上一段</button><span id="page-count" aria-live="polite"></span><button id="next" aria-label="下一段">下一段</button></div><span class="muted">默认全文阅读；讲师提示可按需展开。</span></div><details class="toc"><summary>本页目录</summary><ol><li><a href="#00000300-功能做出来周一谁能用">功能做出来，周一谁能用</a></li><li><a href="#03001300-列依赖切换检查和回退">列依赖、切换检查和回退</a></li><li><a href="#13002000-选做写一张切换前能用的清单">选做：写一张切换前能用的清单</a></li><li><a href="#20002500-给未决项一个可执行去向">给未决项一个可执行去向</a></li><li><a href="#选做换成招聘初筛场景">选做：换成招聘初筛场景</a></li></ol></details><section class="lesson-materials"><h2 id="lesson-materials">本课用到的材料</h2><h3>园区授权规则</h3><p>本教学案例设定：财务经办只能取得自己当前获授权园区的数据。跨园区材料由另一个有相应权限的角色处理。工单的联系人姓名与电话不属于本次核对所需字段。授权变化必须及时影响下载权限。</p><p>这是模拟的组织规则，不是对现实法律或所有企业政策的陈述。</p><p><a></a></p></section><article><p><a id="l0703-上线前有哪些临时但必要的要求"></a></p>
+
+<p>系统能生成文件，试点仍可能缺可靠授权、补号渠道或回退办法。本课找出上线前临时但必要的准备，并写清何时结束。</p>
+<p>本课案例、对话和数字均为教学模拟；练习供自学者选做。授课时间表用于备课，不是阅读限时。</p>
+<details class="teaching-note"><summary><p>准备范围决策的首版范围、质量与依赖清单初稿与 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%AD%A6%E5%91%98%E9%A1%B5.html">质量与依赖清单学员页</a> 第三课。假设要在 A 园区先试。课堂列准备和回退条件，不把任何未决项当作已批准。</p></summary></details>
+<section class="lesson-section" tabindex="-1" data-time="00:00–03:00"><h2 id="00000300-功能做出来周一谁能用">功能做出来，周一谁能用</h2><details class="teaching-note"><summary><p>（投屏「下周一替换旧的核对准备方式」。请学员用 45 秒列一个需要在当天之前核对的条件。）</p></summary></details><p>第一位财务经办还没配权限，或者拿到文件却不知道缺号找谁，测试里的成功路径就走不起来。过渡要求要写清从现状转到试点谁做什么，做到哪个结果才能开始。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="03:00–13:00"><h2 id="03001300-列依赖切换检查和回退">列依赖、切换检查和回退</h2><details class="teaching-note"><summary><p>（03–06 分钟分别写一次性工作和长期要求。请两人举例。）</p></summary></details><p>首次试点要确认 A 园区账号范围，校验关键字段与既有台账的对应关系，用演练教经办识别快照时点和缺号标记。完成后这些准备工作可结束。以后每次申请都要检查权限，系统也要继续提供可看见的失败原因。把一次性准备和长期运行的责任分别写。</p><details class="teaching-note"><summary><p>（06–10 分钟在板书加「角色、完成标准、未完成影响」。用一项历史兼容问题作示范。）</p></summary></details><p>如果试点时要用旧台账，先抽样核对现有工单与资产标识能否对应。历史编号映射只有实际发现影响当前任务才列为必要工作。不能默认搬所有历史记录。实在缺数据，可缩小试点范围、做一个受控样本，或恢复人工核对。还要确定授权来源、数据核对责任、测量环境和文件及日志期限。没确认的一项要说明能否在受控演练下先验证，什么条件下不能用真实数据。</p><details class="teaching-note"><summary><p>（10–13 分钟给一张事件卡「试点发现输出包含另一个园区的数据」。请一人扮现场负责人说明第一步。）</p></summary></details><p>先暂停受影响范围，停止继续出文件，用原有获授权的人工核对流程维持工作。已生成的材料受访问和保留规则约束，限制再次取得，按确认的保留和处置方案处理。不能只说删掉重来。记录受影响的申请、处置者和状态，确认纠正后再评估恢复。</p><p>这里也需要区分暂停和日常失败。一件普通任务失败可以按条目重试。出现越权或边界无法判明，要提升到试点层面处理。每个触发条件写明谁可下暂停决定、重开前要核对什么。</p><p>在清单后面写一行操作顺序。先用合成样本演练核对、授权变化和失败。再请业务看样件是否可用，检验责任能否到人。未决条件补齐后，再安排受控试点。哪一步缺条件就说明能继续验证什么，哪些动作要暂缓。例如保留期限未确认时，可以先用合成材料复核状态和说明，真实文件如何保留则交给业务和信息管理决定。这样一项未决不必让所有工作一起停。</p><p><a id="13002000-写一张切换前能用的清单"></a></p></section>
+
+
+
+
+
+
+
+
+
+<section class="lesson-section" tabindex="-1" data-time="13:00–20:00"><h2 id="13002000-选做写一张切换前能用的清单">选做：写一张切换前能用的清单</h2><details class="teaching-note"><summary><p>（13–14 分钟说明，14–17 分钟填写，17–19 分钟交换演练，19–20 分钟修改。）</p></summary></details><p>选两项一次性准备，各写责任、完成证据和未完成影响。再选一项长期要求，给出一个暂停条件、临时替代路径和恢复条件。互查时问已生成的资料怎么记录。</p></section>
+
+
+<section class="lesson-section" tabindex="-1" data-time="20:00–25:00"><h2 id="20002500-给未决项一个可执行去向">给未决项一个可执行去向</h2><details class="teaching-note"><summary><p>（展示 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">质量与依赖清单参考样件</a> 第三课。比较「培训一下」和「经办可用演练单解释三个结果」。）</p></summary></details><p>口径可以具体写成经办能复述快照时点、能识别缺号、知道撤权后应重新申请。实测环境和保留期限还未定时，把相关代表、完成证据和下一次评审写出来。这样需求确认与验收才能区分可评的需求和还不能启动的试点。</p><details class="teaching-note"><summary><p>（最后一分钟交两项准备、一个阻断项和一条回退路径。带功能需求包和质量与依赖清单进入需求确认与验收。）</p></summary></details><p><a id="招聘助手课堂示例"></a></p></section>
+
+
+
+
+<details class="alternate-case"><summary><section class="lesson-section" tabindex="-1" data-time=""><h2 id="选做换成招聘初筛场景">选做：换成招聘初筛场景</h2><p>这段使用另一套教学模拟。关注同一种判断方法，业务规则仍按招聘材料单独核对。材料见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.html">招聘助手模拟材料</a>，课后接力任务见<a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/04_%E5%85%A8%E8%AF%BE%E7%A8%8B%E7%A4%BA%E4%BE%8B%E4%B8%8E%E6%8E%A5%E5%8A%9B%E4%BB%BB%E5%8A%A1.html">成果表</a>。</p><p><strong>讲师可这样讲</strong></p><blockquote>
+<p>一次性准备可以是试点岗位的授权核对和模拟样本评审。试点开始后，招聘专员每次复核仍要能追查所用的岗位说明。</p>
+</blockquote><p><strong>选做练习</strong></p><p>按一次性和长期运行分两栏，给每项写责任人和完成证据。设一个暂停并回到人工初筛的条件，以及恢复前的复核步骤。</p></section></summary></details>
+
+
+
+
+
+</article><aside class="reading-materials"><h2>配套资料与版本参考</h2><p><a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K07_%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%BF%87%E6%B8%A1.html">质量数据与过渡 · 核心知识</a></p><p><a href="/requirement_better/02_%E8%AF%BE%E7%A8%8B%E6%A8%A1%E5%9D%97/M07_%E8%B4%A8%E9%87%8F%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%BF%87%E6%B8%A1.html">质量数据与过渡 · 教学设计</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">评分量规与评分校准 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">质量与依赖 · 参考样件与讲评 · 练习与自查</a></p><p><a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A07_%E8%B4%A8%E9%87%8F%E4%B8%8E%E4%BE%9D%E8%B5%96_%E5%AD%A6%E5%91%98%E9%A1%B5.html">质量与依赖 · 学员页 · 练习与自查</a></p><p><a href="/requirement_better/course/revisions/L07.03/">候选讲稿（修订参考）：上线前有哪些临时但必要的要求</a></p><p><a href="https://github.com/Murphy456/requirement_better/blob/main/10_%E5%AE%8C%E6%95%B4%E8%AE%B2%E7%A8%BF/M07/L07.03_%E4%B8%8A%E7%BA%BF%E5%89%8D%E6%9C%89%E5%93%AA%E4%BA%9B%E4%B8%B4%E6%97%B6%E4%BD%86%E5%BF%85%E8%A6%81%E7%9A%84%E8%A6%81%E6%B1%82.md">查看 Markdown 源文件</a></p></aside></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

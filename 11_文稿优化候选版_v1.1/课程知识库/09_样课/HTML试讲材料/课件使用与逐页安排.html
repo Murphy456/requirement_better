@@ -1,0 +1,182 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>三节样课投屏与逐页安排 · 需求工程</title><meta name="history-source" content="11_文稿优化候选版_v1.1/课程知识库/09_样课/HTML试讲材料/课件使用与逐页安排.md"><meta name="history-source-sha256" content="805bbede880987e9a8d185e760c77dd369401a936e596566f3b1790f32eaad54"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="candidate"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">候选讲稿 · 修订参考</p><h1>三节样课投屏与逐页安排</h1><p class="meta">全程适用 · 样课说明 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#打开和分发">打开和分发</a></li><li><a href="#一句诉求里有几层意思">一句诉求里有几层意思</a></li><li><a href="#观察记录和数据怎样互相校验">观察记录和数据怎样互相校验</a></li><li><a href="#把快稳好用变成条件">把“快、稳、好用”变成条件</a></li></ol></details><article>
+<p>本页按当前讲稿的授课时段生成。读者默认连续阅读；讲师可按需进入分段投屏，原预算不作为阅读限时。</p>
+<h2 id="打开和分发">打开和分发</h2>
+<ol>
+<li>在线打开课文或下载 HTML。页面初始显示全文，讲师提示单独展开。</li>
+<li>点击“分段投屏”后，用上一段、下一段或左右方向键切换；按 Escape 返回全文。需要全屏时使用浏览器菜单。</li>
+<li>练习可选做，参考资料从课文取得。性能阈值的比较使用纸笔或白板，按讲稿保留原候选值。</li>
+</ol>
+<p><a id="s01--l0101-一句诉求里有几层意思"></a></p>
+<h2 id="一句诉求里有几层意思"><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/S01-%E6%8B%86%E8%A7%A3%E6%8B%9B%E8%81%98%E8%AF%89%E6%B1%82.html">一句诉求里有几层意思</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>原授课时段</th>
+<th>本段主题</th>
+<th>讲师组织提示</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00:00–03:00</td>
+<td>一句诉求里有几层意思？</td>
+<td>只发招聘专员的访谈摘录和空白作答区。留 60 秒，各写两句。并排展示两种初判，留 20 秒圈词。</td>
+</tr>
+<tr>
+<td>03:00–05:00</td>
+<td>她说过什么？我们加了什么？</td>
+<td>先听学员说出处，再开三张卡。</td>
+</tr>
+<tr>
+<td>05:00–09:00</td>
+<td>目标、需要、能力和约束</td>
+<td>白板留四行。每次只展开一行。招聘授权与使用规则等到第 9 分钟。</td>
+</tr>
+<tr>
+<td>09:00–13:00</td>
+<td>一条授权规则，会改掉哪一行？</td>
+<td>约第 9 分钟揭示招聘授权与使用规则，静读 45 秒。请两人分别说岗位范围和输出限制，第 12 分钟问自动接入。</td>
+</tr>
+<tr>
+<td>13:00–20:00</td>
+<td>选做：把判断写清，再请同伴追问</td>
+<td>1 分钟说明、2 分 30 秒独写、2 分钟互查、1 分 30 秒修订。保持讲评收起。</td>
+</tr>
+<tr>
+<td>20:00–23:00</td>
+<td>假如有人写「低于 60 分自动淘汰」</td>
+<td>先听一份原答，再揭示讲评。</td>
+</tr>
+<tr>
+<td>23:00–25:00</td>
+<td>写两句，带走一项待查问题</td>
+<td>最后一分钟独立提交。样课观察两份原稿和修订稿。</td>
+</tr>
+</tbody></table></div>
+<p><a id="s02--l0302-观察记录和数据怎样互相校验"></a></p>
+<h2 id="观察记录和数据怎样互相校验"><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/S02-%E5%88%A4%E8%AF%BB%E7%AE%80%E5%8E%86%E8%AF%81%E6%8D%AE.html">观察记录和数据怎样互相校验</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>原授课时段</th>
+<th>本段主题</th>
+<th>讲师组织提示</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00:00–03:00</td>
+<td>五份简历记录，能说明什么？</td>
+<td>只发五行初筛记录。先读待核查句，给 60 秒找表行，比例答案保持折叠。</td>
+</tr>
+<tr>
+<td>03:00–09:00</td>
+<td>分母一变，问题也变了</td>
+<td>03–06 分钟找空白并改词。06–09 分钟先预测再切换分母。</td>
+</tr>
+<tr>
+<td>09:00–11:00</td>
+<td>三份材料，各支持哪一句话？</td>
+<td>约第 9 分钟发招聘专员的访谈摘录、一次初筛观察记录。问能否确认三种材料相互独立。</td>
+</tr>
+<tr>
+<td>11:00–13:00</td>
+<td>简历乙的空白，出现在哪里？</td>
+<td>先听一种空白原因，再展开核查建议。</td>
+</tr>
+<tr>
+<td>13:00–20:00</td>
+<td>选做：写三条可回查的证据台账</td>
+<td>交代 1 分钟、独写 3 分钟、互查 2 分钟、改稿 1 分钟。</td>
+</tr>
+<tr>
+<td>20:00–23:00</td>
+<td>为结论写清证据的边界</td>
+<td>先听一条修订再揭示样件。追问自动收集是否省时还需要什么。</td>
+</tr>
+<tr>
+<td>23:00–25:00</td>
+<td>交一条判断，再交一个核查动作</td>
+<td>最后一分钟交一句判断和一个动作。岗位说明更新后的复核记录留给下节。</td>
+</tr>
+</tbody></table></div>
+<p><a id="s03--l0701-把快稳好用变成条件"></a></p>
+<h2 id="把快稳好用变成条件"><a href="/requirement_better/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/09_%E6%A0%B7%E8%AF%BE/HTML%E8%AF%95%E8%AE%B2%E6%9D%90%E6%96%99/S03-%E9%AA%8C%E6%94%B6%E7%AD%9B%E6%9F%A5%E6%80%A7%E8%83%BD.html">把“快、稳、好用”变成条件</a></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>原授课时段</th>
+<th>本段主题</th>
+<th>讲师组织提示</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00:00–03:00</td>
+<td>把「要快」写成可验收的要求</td>
+<td>读模拟原话“打分最好两秒”，给 45 秒写两端，再收两种答案。</td>
+</tr>
+<tr>
+<td>03:00–06:00</td>
+<td>从哪儿计时，测多少批？</td>
+<td>发整批简历处理的性能候选要求条款，先遮住台账。请一人手指起止，再分别读负载、样本和条件。</td>
+</tr>
+<tr>
+<td>06:00–08:00</td>
+<td>四组任务，哪些该进分母？</td>
+<td>才发台账，留 60 秒独算。只听分子、分母，继续遮答案。</td>
+</tr>
+<tr>
+<td>08:00–10:00</td>
+<td>同一份台账，两种比例</td>
+<td>在纸上或白板分别写下候选阈值 94% 和 97%，先预测再计算；比较结束后回到原候选的 95%。</td>
+</tr>
+<tr>
+<td>10:00–13:00</td>
+<td>提交 50 份简历，怎么处理？</td>
+<td>出 50 份的反例，先听实验条件，再问超过后的行为。</td>
+</tr>
+<tr>
+<td>13:00–20:00</td>
+<td>选做：写一条别人能复现的质量要求</td>
+<td>说明 1 分钟，独写 3 分钟，业务和测试互查 2 分钟，修订 1 分钟。</td>
+</tr>
+<tr>
+<td>20:00–23:00</td>
+<td>出分很快，招聘专员还要翻回去吗？</td>
+<td>先请一人举系统更快但复核仍久的例子，再开讲评。</td>
+</tr>
+<tr>
+<td>23:00–25:00</td>
+<td>下次要观察哪项业务结果？</td>
+<td>最后一分钟交一项要观察的结果和采集办法。</td>
+</tr>
+</tbody></table></div>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

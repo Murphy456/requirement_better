@@ -1,0 +1,121 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>需求确认与验收 · 需求工程</title><meta name="history-source" content="02_课程模块/M08_需求确认与验收.md"><meta name="history-source-sha256" content="d8da58c89b1dca8084eb1868d871d6827cd40d7eb7cccf0402fc9e14ce0ba2ba"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>需求确认与验收</h1><p class="meta">全程适用 · 教学设计 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#检查写得对也检查需不需要">检查写得对，也检查需不需要</a></li><li><a href="#用实例写出可观察的验收条件">用实例写出可观察的验收条件</a></li><li><a href="#组织一次有结论的联合评审">组织一次有结论的联合评审</a></li><li><a href="#阶段提交与反馈">阶段提交与反馈</a></li></ol></details><article><p><a id="m08-需求确认与验收"></a></p>
+
+<p>条文清楚、工作需要得到支持、实现符合约定，是三类不同检查。三课写出实例并组织有结论的联合评审。授课按三课、每课 25 分钟组织；自学可直接打开下方完整讲稿，练习选做。</p>
+<p>课前准备 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A08_%E8%AF%84%E5%AE%A1%E9%AA%8C%E6%94%B6%E5%8C%85_%E5%AD%A6%E5%91%98%E9%A1%B5.html">学员页</a> 和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A08_%E8%AF%84%E5%AE%A1%E9%AA%8C%E6%94%B6%E5%8C%85_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">参考样件</a>，先发作答区，再出示当节示例。方法见 <a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K08_%E9%9C%80%E6%B1%82%E7%A1%AE%E8%AE%A4%E4%B8%8E%E9%AA%8C%E6%94%B6.html">核心知识</a>、<a href="/requirement_better/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/T07_%E8%AF%84%E5%AE%A1%E4%B8%8E%E9%AA%8C%E6%94%B6.html">工作模板</a>，概念出处见 <a href="/requirement_better/07_%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/01_%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0.html">表达检查与需要确认的术语说明、验收场景写法说明</a>。</p>
+<p><a id="l0801-检查写得对也检查需不需要"></a></p>
+<h2 id="检查写得对也检查需不需要">检查写得对，也检查需不需要</h2>
+<p>能区分表达质量、业务需要与实现验收，为每项找参与角色和证据。 <a href="/requirement_better/course/lessons/L08.01/index.html">完整讲稿</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>活动与产出</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00–03</td>
+<td>对「能生成，但不好用」分别拟追问。</td>
+</tr>
+<tr>
+<td>03–13</td>
+<td>拿按申请时点生成工单快照同做口径盲读、财务走任务及按五行工单记录判断实现结果。</td>
+</tr>
+<tr>
+<td>13–20</td>
+<td>写三类检查各一问、一角色、一证据，互查匹配度。</td>
+</tr>
+<tr>
+<td>20–25</td>
+<td>把「整体通过」改为有条件的结论。</td>
+</tr>
+</tbody></table></div>
+<p>已验证单一行为没有覆盖实际业务效果。出处不够时写后续证据。</p>
+<p><a id="l0802-用实例写出可观察的验收条件"></a></p>
+<h2 id="用实例写出可观察的验收条件">用实例写出可观察的验收条件</h2>
+<p>能用前提、事件、结果复现授权变化和跨期反例。 <a href="/requirement_better/course/lessons/L08.02/index.html">完整讲稿</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>活动与产出</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00–03</td>
+<td>补「正确下载」的动作前条件。</td>
+</tr>
+<tr>
+<td>03–13</td>
+<td>走授权有效时的正常导出成功、生成中和下载前撤权以及跨期重开的工单；补月界的可比前提。</td>
+</tr>
+<tr>
+<td>13–20</td>
+<td>写三条实例并关联条目，互相检查能否复现。</td>
+</tr>
+<tr>
+<td>20–25</td>
+<td>补另一个权限阶段、其他异常，测量条件引用质量与依赖清单。</td>
+</tr>
+</tbody></table></div>
+<p>下载前撤权的检查是已生成后，生成中撤权的检查是生成中，保持结果与检查阶段一致。</p>
+<p><a id="l0803-组织一次有结论的联合评审"></a></p>
+<h2 id="组织一次有结论的联合评审">组织一次有结论的联合评审</h2>
+<p>能登记冲突、阻断和建议，给出带版本、决定者和复审范围的结果。 <a href="/requirement_better/course/lessons/L08.03/index.html">完整讲稿</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>活动与产出</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00–03</td>
+<td>问「整体通过」缺哪个可执行信息。</td>
+</tr>
+<tr>
+<td>03–13</td>
+<td>让业务、交付、测试走同一输入，再按影响分级未决项，示范版本和复审约定。</td>
+</tr>
+<tr>
+<td>13–20</td>
+<td>做短评审，写一项阻断、一项建议和有条件的结论。</td>
+</tr>
+<tr>
+<td>20–25</td>
+<td>收结论及重审范围，课后完成联合评审工作坊与规格与评审检查复核。</td>
+</tr>
+</tbody></table></div>
+<p>可以同意继续课堂走读并暂缓带数据试点。实际基线和上线需要对应决定与证据。</p>
+<h2 id="阶段提交与反馈">阶段提交与反馈</h2>
+<p>提交三类检查计划、关键需求的验收场景、已定与未决事项及版本记录。参加 <a href="/requirement_better/00_%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1/04_%E6%95%99%E5%AD%A6%E4%B8%8E%E8%AF%95%E7%82%B9%E6%96%B9%E6%A1%88.html">联合评审工作坊联合评审</a>，按 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/01_%E9%98%B6%E6%AE%B5%E4%BB%BB%E5%8A%A1.html#%E9%98%B6%E6%AE%B5%E9%97%A8">规格与评审检查</a> 复核。把功能需求包、质量与依赖清单、评审验收包、适用范围与重审条件交追踪基线与变更。 评价锚点见 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">确认与验收维度</a>。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

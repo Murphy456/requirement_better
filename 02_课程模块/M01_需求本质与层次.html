@@ -1,0 +1,168 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>需求本质与层次 · 需求工程</title><meta name="history-source" content="02_课程模块/M01_需求本质与层次.md"><meta name="history-source-sha256" content="53d3dfd0f955cb95ef933821655f73a843731131a698a59844f8aed6fe664b19"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>需求本质与层次</h1><p class="meta">全程适用 · 教学设计 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#一句诉求里有几层意思">一句诉求里有几层意思</a></li><li><a href="#从业务目标走到系统要求">从业务目标走到系统要求</a></li><li><a href="#需求分析中的事实与判断">需求分析中的事实与判断</a></li><li><a href="#模块成果及反馈">模块成果及反馈</a></li></ol></details><article><p><a id="m01-需求本质与层次"></a></p>
+
+<p>把口头请求拆成目标、角色工作、候选能力和约束，再用补充材料修订第一判断。三课共同完成一份需求层次图。授课按三课、每课 25 分钟组织；自学可直接打开下方完整讲稿，练习选做。</p>
+<p>配套资料：<a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K01_%E9%9C%80%E6%B1%82%E6%9C%AC%E8%B4%A8%E4%B8%8E%E5%B1%82%E6%AC%A1.html">需求本质与层次核心知识</a> · <a href="/requirement_better/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/T01_%E9%97%AE%E9%A2%98%E5%AE%9A%E4%B9%89%E4%B8%8E%E8%A7%92%E8%89%B2.html">问题定义与角色</a> · <a href="/requirement_better/07_%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/01_%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0.html">需求与设计分类说明和需求工程术语资料</a>。</p>
+<p>课前准备 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A01_%E9%9C%80%E6%B1%82%E5%B1%82%E6%AC%A1%E5%9B%BE_%E5%AD%A6%E5%91%98%E9%A1%B5.html">需求层次图学员页</a> 和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A01_%E9%9C%80%E6%B1%82%E5%B1%82%E6%AC%A1%E5%9B%BE_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">需求层次图参考样件</a>。合班可两人互查，自学时以材料原文回查自己的结论。讲师将材料卡按课堂用时逐张投放，参考样件在作答后显示。三课都使用同一模拟案例。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>课时</th>
+<th>学员要完成的判断</th>
+<th>对需求层次图的改动</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/requirement_better/course/lessons/L01.01/index.html">一句诉求里有几层意思</a></td>
+<td>原话能支持哪项判断，新规则会改动什么</td>
+<td>记原话、分类、权限约束和待问事项，保留初判</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/course/lessons/L01.02/index.html">从业务目标走到系统要求</a></td>
+<td>一项能力如何支撑角色任务，又如何服务目标</td>
+<td>补两条可解释的关联，标明依据和待确认的过渡工作</td>
+</tr>
+<tr>
+<td><a href="/requirement_better/course/lessons/L01.03/index.html">需求分析中的事实与判断</a></td>
+<td>哪种做法在什么条件下成立，什么证据会让自己改判</td>
+<td>记录候选方案、反证、验收与效果观察，提交需求层次图</td>
+</tr>
+</tbody></table></div>
+<p><a id="l0101-一句诉求里有几层意思"></a></p>
+<h2 id="一句诉求里有几层意思">一句诉求里有几层意思</h2>
+<p><strong>学习目标</strong>　给定一条口头请求，学员能区分候选目标、角色需要、系统能力、提出的方案和约束，并根据补充规则修订范围。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>讲师及学员活动</th>
+<th>材料与检查</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00–03 分钟</td>
+<td>先读请求，写一项已知判断和一项初步行动。两人分享</td>
+<td>只发财务经办的访谈摘录。圈出没有材料支撑的「每月都要」「全部」</td>
+</tr>
+<tr>
+<td>03–13 分钟</td>
+<td>示范区分原话、解释和待问项。拆解目标、角色需要、候选能力和约束。约第 9 分钟发新材料，让学员先找它改变的行</td>
+<td>园区授权规则。检查当前园区范围、联系人字段与授权变化对下载的影响</td>
+</tr>
+<tr>
+<td>13–20 分钟</td>
+<td>独立填写、互查、修订需求层次图，保留修改痕迹</td>
+<td>学员页第一课。至少一项未知须注明去问谁</td>
+</tr>
+<tr>
+<td>20–25 分钟</td>
+<td>对照参考样件讲评。独立写出被园区授权规则改动的一项判断和一个问题</td>
+<td>参考样件第一课。写「全量」或「Excel 已确定」时，请学员找出处并修订</td>
+</tr>
+</tbody></table></div>
+<p>看到「用户真正需要的是效率」时，继续问哪个角色、哪段工作、预期少做哪一步。当学员把 Excel 写成约束时，请他说明接收方与用途，所需信息暂缺则标为待确认。</p>
+<p><a id="l0102-从业务目标走到系统要求"></a></p>
+<h2 id="从业务目标走到系统要求">从业务目标走到系统要求</h2>
+<p><strong>学习目标</strong>　学员能给出业务目标、角色工作、候选系统要求之间的关系，说明每条关系的依据，并识别一项有条件的过渡工作。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>讲师及学员活动</th>
+<th>材料与检查</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00–03 分钟</td>
+<td>比较一条候选目标和一条系统要求，补出中间的角色工作</td>
+<td>需求层次图第一版。学员须写到财务拿到文件后的动作</td>
+</tr>
+<tr>
+<td>03–13 分钟</td>
+<td>讲解四类需求，示范三格关系。加入资产编号缺失的反例，再讨论历史编号映射这一课堂假设</td>
+<td>财务经办的访谈摘录、园区授权规则和第一版需求层次图。用反例定位哪一条关联需补证据</td>
+</tr>
+<tr>
+<td>13–20 分钟</td>
+<td>写两条关联的理由，附一项约束和一个待确认条件。互问材料从哪里来、找谁确认</td>
+<td>学员页第二课。若提出过渡需求，附触发与结束条件</td>
+</tr>
+<tr>
+<td>20–25 分钟</td>
+<td>讲评「目标直接接按钮」与「全量迁移」两类错误。交出一条关联和最需验证处</td>
+<td>参考样件第二课。过渡安排保留假设或待确认状态</td>
+</tr>
+</tbody></table></div>
+<p>交付团队可以讨论实现。业务角色要能先确认月份口径、核对字段和缺失处理。学员写出一条箭头后，要求他讲出为什么能连上。历史编号映射只作为课堂示例。</p>
+<p><a id="l0103-需求分析中的事实与判断"></a></p>
+<h2 id="需求分析中的事实与判断">需求分析中的事实与判断</h2>
+<p><strong>学习目标</strong>　学员能说明两种候选做法的适用条件，写出一项可改变选择的证据，并分别给出系统行为验收与业务效果观察的例子。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>讲师及学员活动</th>
+<th>材料与检查</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00–03 分钟</td>
+<td>各自选按需生成、定时预生成或暂缓，保留理由</td>
+<td>先发方案卡。若全班同选，追问什么情况会改选</td>
+</tr>
+<tr>
+<td>03–13 分钟</td>
+<td>讲清需要、价值、约束、设计与验收。约第 9 分钟发两张假设卡，示范如何据条件调整选择</td>
+<td>财务经办的访谈摘录、园区授权规则、课堂假设卡。两案都须处理当前授权和撤权下载</td>
+</tr>
+<tr>
+<td>13–20 分钟</td>
+<td>写暂定判断、改判条件、核实对象与证据，补一项验收和一项效果观察</td>
+<td>学员页第三课。互查条件和行动能否连得起来</td>
+</tr>
+<tr>
+<td>20–25 分钟</td>
+<td>比较不同选择、检查需求层次图、交给目标范围与干系人一条调查问题</td>
+<td>参考样件第三课。接受有依据的 A、B 或暂缓</td>
+</tr>
+</tbody></table></div>
+<p>若学员写「能下载就说明需求有效」，请分别写出可验收的下载行为，以及要在真实工作中观察的变化。若写「先做两个」，请指出新增的触发、数据范围和维护成本，继续追问哪一种工作最需要支持。</p>
+<h2 id="模块成果及反馈">模块成果及反馈</h2>
+<p>学员交一份需求层次图，至少有一项有出处的约束、一条可解释的需求关联、一处有原因的修订、一个改判条件，以及下一步要调查的问题。用 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">问题与范围维度</a> 做形成性反馈。</p>
+<ul>
+<li>只交功能列表时，补写角色、工作情境和范围。</li>
+<li>关联说不清时，让学员用一次具体工作检验箭头两端。</li>
+<li>把假设写成证据时，回查材料编号，改为候选或待确认，并约定核实对象。</li>
+<li>尚未提出合理反例时，换用另一张课堂假设卡，说明原判断需要改动的位置。</li>
+</ul>
+<p>目标范围与干系人从需求层次图的调查问题起笔。跨期重开记录在获取证据与不确定性初判后发放，再在业务建模与规则用来检验流程和状态规则。材料顺序见 <a href="/requirement_better/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/00_%E6%A1%88%E4%BE%8B%E8%AF%B4%E6%98%8E.html">贯穿案例</a>。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

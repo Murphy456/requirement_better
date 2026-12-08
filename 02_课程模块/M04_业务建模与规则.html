@@ -1,0 +1,121 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>业务建模与规则 · 需求工程</title><meta name="history-source" content="02_课程模块/M04_业务建模与规则.md"><meta name="history-source-sha256" content="887d001bf95ad84e32bbbc5da69981ef4d981940c19b661bbbe09aafe6dedc99"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>业务建模与规则</h1><p class="meta">全程适用 · 教学设计 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#用流程看见交接与返工">用流程看见交接与返工</a></li><li><a href="#状态数据与规则怎样互相约束">状态、数据与规则怎样互相约束</a></li><li><a href="#模型如何帮助发现遗漏">模型如何帮助发现遗漏</a></li><li><a href="#阶段提交与反馈">阶段提交与反馈</a></li></ol></details><article><p><a id="m04-业务建模与规则"></a></p>
+
+<p>同一张工单在流程、状态表和字段表里应有相容的解释。三课用缺号与跨期重开的记录检查模型。授课按三课、每课 25 分钟组织；自学可直接打开下方完整讲稿，练习选做。</p>
+<p>课前准备 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%AD%A6%E5%91%98%E9%A1%B5.html">学员页</a> 和 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.html">参考样件</a>，按时投放作答区与当节材料。方法见 <a href="/requirement_better/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K04_%E4%B8%9A%E5%8A%A1%E5%BB%BA%E6%A8%A1%E4%B8%8E%E8%A7%84%E5%88%99.html">核心知识</a> 和 <a href="/requirement_better/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/T03_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B%E4%B8%8E%E8%A7%84%E5%88%99.html">工作模板</a>，概念来源见 <a href="/requirement_better/07_%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/01_%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0.html">需求工程术语资料、需求工程基础课程目录</a>。</p>
+<p><a id="l0401-用流程看见交接与返工"></a></p>
+<h2 id="用流程看见交接与返工">用流程看见交接与返工</h2>
+<p>能分别画出现状和候选目标流程，保留一个人工交接与一个异常分支。 <a href="/requirement_better/course/lessons/L04.01/index.html">完整讲稿</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>课堂活动与检查</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00–03</td>
+<td>从一次工单核对观察找遗漏的交接。</td>
+</tr>
+<tr>
+<td>03–13</td>
+<td>沿观察窗口建现状，走缺号与未查到分支，以候选快照画目标。</td>
+</tr>
+<tr>
+<td>13–20</td>
+<td>两张小图互查，标明一次工单核对观察与推演。</td>
+</tr>
+<tr>
+<td>20–25</td>
+<td>用一个缺号输入走读，并记录责任或来源缺口。</td>
+</tr>
+</tbody></table></div>
+<p>讲评重点。将观察终点写成已结算时，回到一次工单核对观察重新收窄。把尚未观察的分支和新做法标为候选。</p>
+<p><a id="l0402-状态数据与规则怎样互相约束"></a></p>
+<h2 id="状态数据与规则怎样互相约束">状态、数据与规则怎样互相约束</h2>
+<p>能给有效和非法转换写条件、责任与结果，并说明当前字段、历史事件和月份边界。 <a href="/requirement_better/course/lessons/L04.02/index.html">完整讲稿</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>课堂活动与检查</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00–03</td>
+<td>区分班组完工与主管确认。</td>
+</tr>
+<tr>
+<td>03–13</td>
+<td>投放练习规则卡，示范有效转换、非法动作、清空当前时间与保留历史，演算月界。</td>
+</tr>
+<tr>
+<td>13–20</td>
+<td>填状态及字段表，互相只按模型推导。</td>
+</tr>
+<tr>
+<td>20–25</td>
+<td>收一个非法转换和一条月份口径，用未获批准的重开讲评。</td>
+</tr>
+</tbody></table></div>
+<p>讲评重点。如果重开删除了原历史记录，指出当前字段与历史事件各自的职责。核对时区与起止边界。</p>
+<p><a id="l0403-模型如何帮助发现遗漏"></a></p>
+<h2 id="模型如何帮助发现遗漏">模型如何帮助发现遗漏</h2>
+<p>能用跨期重开的工单推导两个假设时点的输出，指出跨模型冲突和确认责任。 <a href="/requirement_better/course/lessons/L04.03/index.html">完整讲稿</a></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>课堂活动与检查</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00–03</td>
+<td>先独立判断 11 月 3 日申请十月快照。</td>
+</tr>
+<tr>
+<td>03–13</td>
+<td>沿跨期重开的工单记录时间线走读流程、状态和规则，再检查「十月已结算」表述。</td>
+</tr>
+<tr>
+<td>13–20</td>
+<td>填写两次查询和一处冲突，与同伴找分歧。</td>
+</tr>
+<tr>
+<td>20–25</td>
+<td>交两行走读及一项待确认，作为方案比较与优先级方案讨论的依据。</td>
+</tr>
+</tbody></table></div>
+<p>讲评重点。参考条件设两次都具备 A 园区授权。10 月 31 日仅做假设查询，不能写成真实导出记录。</p>
+<h2 id="阶段提交与反馈">阶段提交与反馈</h2>
+<p>提交现状与候选目标流程、最小状态和字段表、月份和授权规则，以及跨期重开的工单的交叉核对。交给方案比较与优先级时把固定月度结算用途和未定责任保留为待确认。按量规核对模型的状态、字段和规则能否解释同一输入。课内用短句和表格演算，课后补全规则、字段出处及异常。 评价锚点见 <a href="/requirement_better/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/02_%E8%AF%84%E5%88%86%E9%87%8F%E8%A7%84.html">业务一致性维度</a>。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>

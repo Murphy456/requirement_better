@@ -1,0 +1,152 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>变更影响 · 学员页 · 需求工程</title><meta name="history-source" content="04_练习与评价/A09_变更影响_学员页.md"><meta name="history-source-sha256" content="2926a075d9dac3e9a9fc2b14bd689206078266577ad51b50473a74c8c1d8b6c7"><style>:root{color-scheme:light;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#203a30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0;font-size:18px;line-height:1.9}a{color:#28634c;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #a15f28;outline-offset:4px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:3}.reading-site-nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px max(20px,calc((100vw - 920px)/2));border-bottom:1px solid #d4dfd6;background:#edf3ee;font-size:15px}.history-frame{width:calc(100% - 40px);max-width:880px;margin:auto;padding:34px 0 70px}header{padding:16px 0 30px;border-bottom:1px solid #d4dfd6;margin-bottom:28px}h1{font-family:"Noto Serif CJK SC",serif;font-size:clamp(30px,5vw,44px);line-height:1.4;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:27px;line-height:1.5;margin:42px 0 18px;scroll-margin-top:24px}h3{font-size:21px;line-height:1.6;margin:30px 0 16px}p{margin:16px 0}.eyebrow,.meta,.muted{color:#607269;font-size:14px}.eyebrow{letter-spacing:.08em;font-weight:700}article{padding:0 0 20px}blockquote{margin:25px 0;padding:6px 20px;border-left:3px solid #a7774f;background:#f3eee3}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.8}th,td{padding:12px 14px;border:1px solid #d5dfd7;text-align:left;vertical-align:top;min-width:110px}th{background:#edf3ee}.table-wrap{max-width:100%;overflow:auto;margin:24px 0;background:#fff}.table-wrap:focus-visible{outline-offset:0}pre{padding:18px;background:#edf1ec;overflow:auto;font-size:14px}code{overflow-wrap:anywhere}.toc,details.teaching-note,details.alternate-case{border:1px solid #cbdacf;border-radius:8px;background:#fff;padding:14px 18px;margin:22px 0;font-size:15px}summary{cursor:pointer;font-weight:700;color:#345c46}.toc li{margin:7px 0}.teaching-note p{margin:12px 0 4px}.lesson-materials{padding:2px 22px 15px;background:#eef3ed;border:1px solid #d4e0d3;border-radius:9px;margin:24px 0 40px}.lesson-materials h2{font-size:23px;margin-top:24px}.lesson-materials h3{font-size:19px}.lesson-materials p,.lesson-materials li{font-size:16px}.reading-materials{padding-top:12px;border-top:1px solid #cbdacf;font-size:15px}.presentation-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:22px 0}#slide-navigation{display:flex;align-items:center;gap:12px}#slide-navigation[hidden]{display:none}button{font:inherit;font-size:15px;border:1px solid #9bb8a5;border-radius:6px;background:#fff;color:#25523b;padding:7px 13px;cursor:pointer}button:disabled{opacity:.4}.history-diagram{margin:24px auto;background:white;border:1px solid #d1ded4;border-radius:8px;padding:16px}.history-diagram svg{display:block;width:100%;max-height:700px}.history-diagram figcaption{font-size:14px;color:#607269}.state-transitions{font-size:16px}footer{padding:24px 20px;border-top:1px solid #d4dfd6;font-size:13px;text-align:center;color:#607269}.presenting .lesson-materials,.presenting .toc,.presenting .alternate-case,.presenting .reading-materials,.presenting header .muted{display:none}.presenting .history-frame{max-width:1160px}.presenting .lesson-section{font-size:clamp(20px,2.2vw,28px);line-height:1.9}.presenting .lesson-section h2{font-size:clamp(28px,3.4vw,46px)}.presenting .lesson-section p{margin:24px 0}.presenting .lesson-section[hidden]{display:none}@media(max-width:600px){body{font-size:17px}.history-frame{width:calc(100% - 36px);padding-top:22px}h2{font-size:24px}.reading-site-nav{font-size:14px;gap:8px 16px}.lesson-materials{padding:0 15px 10px}th,td{padding:10px 12px;min-width:120px}.presentation-tools .muted{width:100%}}@media print{.reading-site-nav,.presentation-tools,.toc,.teaching-note{display:none}.lesson-section[hidden]{display:block!important}body{background:white}.history-frame{width:100%;max-width:none}}
+.presenting article>p,.presenting article>.teaching-note{display:none}
+</style></head><body data-version="baseline"><a class="skip" href="#reading">跳到正文</a><nav class="reading-site-nav"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/course/">系统课程</a><a href="/requirement_better/course/materials/">课程资料</a><a href="/requirement_better/course/revisions/">讲稿修订参考</a></nav><main class="history-frame" id="reading"><header><p class="eyebrow">需求工程 · 系统课程</p><h1>变更影响 · 学员页</h1><p class="meta">全程适用 · 练习与自查 · 教学模拟</p></header><details class="toc"><summary>本页目录</summary><ol><li><a href="#第一课--顺查和倒查">第一课 · 顺查和倒查</a></li><li><a href="#第二课--变更卡与影响">第二课 · 变更卡与影响</a></li><li><a href="#第三课--给状态变化留记录">第三课 · 给状态变化留记录</a></li></ol></details><article><p><a id="a09-变更影响--学员页"></a></p>
+
+<p>从范围决策的范围决定、功能需求包条目、质量与依赖清单依赖和评审验收包场景起步，完成追踪、变更及版本记录。以 <a href="/requirement_better/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/T08_%E8%BF%BD%E8%B8%AA%E5%8F%98%E6%9B%B4%E4%B8%8E%E6%95%88%E6%9E%9C.html">追踪变更与效果</a> 为底稿。课堂上先发第一课作答区，回写台账并自动结算的变更请求由讲师在变更影响如何分析发放。</p>
+<h2 id="第一课--顺查和倒查">第一课 · 顺查和倒查</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>目标或场景起点</th>
+<th>证据或约束</th>
+<th>规则或决定</th>
+<th>需求及版次</th>
+<th>验收场景</th>
+<th>这条连接能说明什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>减轻核对准备负担的目标</td>
+<td></td>
+<td></td>
+<td>按申请时点生成工单快照</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>下载前撤权的检查</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>倒查下载前撤权的检查后，再从同一需求找其他适用场景。对一个暂时找不到来由的条目，注明要向谁查什么。一个验收可对应多个需求，关系应能说明实际检查了什么。</p>
+<h2 id="第二课--变更卡与影响">第二课 · 变更卡与影响</h2>
+<p><strong>回写台账并自动结算的变更请求变更卡，变更影响如何分析发放</strong></p>
+<blockquote>
+<p>“既然都导出了，顺手把处理结果回写资产台账，再自动标记已结算吧。”</p>
+</blockquote>
+<p>以上为模拟角色提出的请求。将它与受控快照导出的首版提议的原范围对照，先描述差异，再写影响。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>影响对象</th>
+<th>已确定的变化</th>
+<th>尚待核实</th>
+<th>负责确认角色</th>
+<th>需求、测试或交付影响</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>目标和范围</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>状态和规则</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>数据、权限和接口</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>质量、恢复和试点</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>写至少两种处理，包括代价、待查条件和决定角色。列一项新行为须补的验收与一项可能受改动影响的旧回归，注明理由。记录暂定建议与何时复议。</p>
+<h2 id="第三课--给状态变化留记录">第三课 · 给状态变化留记录</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="表格，可左右滚动"><table>
+<thead>
+<tr>
+<th>状态转换或撤回</th>
+<th>谁能决定</th>
+<th>依据、验证或完成证据</th>
+<th>影响或例外</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>候选 → 已确认</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>已确认 → 已排期</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>已排期 → 已交付</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>已交付 → 已验证</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>撤回</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>对工单核对案例写一条版本记录，包含适用范围、决定、未决事项、保留的旧版和重审范围。若暂缓生产，明示允许的活动。提交追踪矩阵、变更分析与版本规则，效果评价与迁移以此说明已处理和仍待验证的部分。</p>
+</article></main><footer>需求工程课程 · 文稿与网页检查不代表真实读者效果</footer><script>(() => {
+  const toggle=document.getElementById('presentation-toggle');
+  if(!toggle)return;
+  const slides=[...document.querySelectorAll('article .lesson-section[data-time]:not([data-time=""])')];
+  const previous=document.getElementById('previous'), next=document.getElementById('next');
+  const navigation=document.getElementById('slide-navigation'), counter=document.getElementById('page-count');
+  let enabled=false,index=0;
+  function show(focus=false){
+    slides.forEach((slide,i)=>{slide.hidden=enabled&&i!==index;});
+    previous.disabled=index===0;next.disabled=index===slides.length-1;
+    counter.textContent=`${index+1} / ${slides.length}`;
+    if(enabled&&focus){slides[index]?.focus();window.scrollTo(0,0);}
+  }
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;document.body.classList.toggle('presenting',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));toggle.textContent=enabled?'返回全文阅读':'分段投屏';
+    navigation.hidden=!enabled;show(enabled);
+  });
+  function move(delta){index=Math.max(0,Math.min(slides.length-1,index+delta));show(true);}
+  previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  document.addEventListener('keydown',event=>{
+    if(!enabled||event.ctrlKey||event.altKey||event.metaKey||event.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(event.key==='ArrowRight'||event.key==='PageDown'){event.preventDefault();move(1);}
+    if(event.key==='ArrowLeft'||event.key==='PageUp'){event.preventDefault();move(-1);}
+    if(event.key==='Escape')toggle.click();
+  });
+  show();
+})();
+</script></body></html>
