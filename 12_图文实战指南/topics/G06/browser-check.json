@@ -13,6 +13,43 @@
       "overflow": false,
       "answer_toggle": true,
       "toc": "#part-1",
+      "keyboard_focus": {
+        "active": true,
+        "outline": "solid",
+        "outline_width": 3
+      },
+      "table_scroll": [
+        {
+          "client": 352,
+          "scroll": 480,
+          "left": 32
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        },
+        {
+          "client": 352,
+          "scroll": 480,
+          "left": 32
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        }
+      ],
       "width": 390
     },
     {
@@ -21,6 +58,43 @@
       "overflow": false,
       "answer_toggle": true,
       "toc": "#part-1",
+      "keyboard_focus": {
+        "active": true,
+        "outline": "solid",
+        "outline_width": 3
+      },
+      "table_scroll": [
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        }
+      ],
       "width": 1280
     }
   ],
@@ -46,8 +120,10 @@
   ],
   "screenshots": {
     "checks/chromium-390-top.jpg": "17ee6a28846799a34fe984f103cbffcbee85ddd5b2f9bdf1ff0f4d5d8f40ba87",
+    "checks/chromium-390-keyboard.jpg": "a746e067324105922da7d2188a9baad35015130a20bacee281d288189c39ca97",
     "checks/chromium-390-diagram.jpg": "1b901e219400d2ec664a651e7428ade9cf4818fb550e65f239c78339d7fc4174",
     "checks/chromium-1280-top.jpg": "d22427c7562a2015d241ebe0d43adcf53ab6106b098efbde912818a75165073f",
+    "checks/chromium-1280-keyboard.jpg": "8bb26fcb6159fb20d7751f0d742cab510b2d3587dcd25092b15b07ffb5cc9752",
     "checks/chromium-1280-diagram.jpg": "fae384035eb0700e39b186fb403bbbd963e00c378d926489db34a0099fb2677e",
     "checks/chromium-summary-01.jpg": "4d272ec202258082d7480bf49debc04d40e7ccbefd7de44a26190413f3502b05",
     "checks/chromium-summary-02.jpg": "2adb2d9c4c0076d41696a88c264e2f09a4b735f6cd71a1d526d58ee4f1d48e3b",

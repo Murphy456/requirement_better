@@ -5,7 +5,7 @@
   "real_device": false,
   "published": false,
   "reader_validated": false,
-  "article_sha256": "4730f2577cb9b64c7f99812666e9eac416b86fea428e83066289472e0b2c9ca8",
+  "article_sha256": "d8c015e09dfef5a57fdeeebd6ca115b88aaffd158b39826625533efffbdb3826",
   "viewports": [
     {
       "client_width": 390,
@@ -13,6 +13,38 @@
       "overflow": false,
       "answer_toggle": true,
       "toc": "#part-1",
+      "keyboard_focus": {
+        "active": true,
+        "outline": "solid",
+        "outline_width": 3
+      },
+      "table_scroll": [
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        },
+        {
+          "client": 352,
+          "scroll": 480,
+          "left": 32
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        }
+      ],
       "width": 390
     },
     {
@@ -21,6 +53,38 @@
       "overflow": false,
       "answer_toggle": true,
       "toc": "#part-1",
+      "keyboard_focus": {
+        "active": true,
+        "outline": "solid",
+        "outline_width": 3
+      },
+      "table_scroll": [
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        }
+      ],
       "width": 1280
     }
   ],
@@ -58,8 +122,8 @@
     {
       "file": "cards/full-03.png",
       "html": "cards/full-03.html",
-      "png_sha256": "a5ad8c1d4d6cc1c0bef4aa3a5679cf5cec4ed51169ed1a9aa96e7ebc802d64e8",
-      "html_sha256": "4fa154f78d1860ef4bbad9d1a0d72b5bc148df74ba0887cb7a95f6e3db08645a"
+      "png_sha256": "4f534694937c51413b50fd0889a7f0c5c6f469cec2f9b9f6dec72bc0779fd058",
+      "html_sha256": "fa8ca52760fc8d1659c79fc20769b378fd9a5b6565510ec92bd70a869895ec60"
     },
     {
       "file": "cards/full-04.png",
@@ -100,15 +164,17 @@
   ],
   "screenshots": {
     "checks/chromium-390-top.jpg": "db11d722b222b10db10d72c7b3b6ee6f4684fb7715992d586602b467a5563a03",
-    "checks/chromium-390-diagram.jpg": "6c83165cc0ef3c0a4ab50f1ac902ef42a698097f9d3727a30895545a600abda2",
+    "checks/chromium-390-keyboard.jpg": "75e4e5adaba91dea35f6d2ccf07488cea33a95cecc8068260a39d40e673f8904",
+    "checks/chromium-390-diagram.jpg": "fc07237931aaae15fdf435e86adf8d5b45ccd739996303c143e608e68fe1cd8c",
     "checks/chromium-1280-top.jpg": "72559b459f01260759b37fe771f8d591e4e3eee920e429a62ffbb2236daa4e55",
+    "checks/chromium-1280-keyboard.jpg": "77b6f6740ef2a07e41b3fac3567776d43c6fed5e936e4790454c5b153261d70a",
     "checks/chromium-1280-diagram.jpg": "d5412c670112ed85672285bdedbc2509f1664496b2f498fbe1b006f93dcf638f",
     "checks/chromium-summary-01.jpg": "525611bf62e34cb5e538b399b55189fa291421c65e4fc8fd088f5456ff9fbabd",
     "checks/chromium-summary-02.jpg": "a1b54278aaf3b88bd54a99f3afcf908718770ee2f358be83b56d0f5aad7b79f9",
     "checks/chromium-summary-03.jpg": "97cfd5da8b478c0d7c5b58eca50b9db69b5598853ab06cf0fb65e802dacfd3de",
     "checks/chromium-full-01.jpg": "182a453a61f8de428c14b576f83eee3059eb1a0ed5994a6aa79cdff6ab1d1aab",
     "checks/chromium-full-02.jpg": "5e1991718f2dc0bd8feeb8c0b15ff220ac355ad12d4040f4a42890e269bf848f",
-    "checks/chromium-full-03.jpg": "c6ed574adc523c2321f2e36df0ca64f6e7f612c88d07c74f2c054bb398c3d6a1",
+    "checks/chromium-full-03.jpg": "53d1d5726c1c482b828d0363201b77d98311274431e1015b22c1d0a4bcf365f8",
     "checks/chromium-full-04.jpg": "1e5e6b981ae29133ec27cd0b2f67e632f8fcdc8c67814c210d7fb08ffe86e402",
     "checks/chromium-full-05.jpg": "57e597d775bc5212d3991ceeeac5019eb702dc0e8d33a317cac78e3b6b6d789c",
     "checks/chromium-full-06.jpg": "e8287345fae75f65c3c943fad39330d57f44d1cab147d05399fe9bbf0c005ea0",

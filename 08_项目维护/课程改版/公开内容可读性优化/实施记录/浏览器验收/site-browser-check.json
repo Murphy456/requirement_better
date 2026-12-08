@@ -2,9 +2,9 @@
   "engine": "Playwright Chromium",
   "real_device": false,
   "reader_validated": false,
-  "source_commit": "b6c617d9ccd0e30e6c3819f96605fce2b6cc35a7",
+  "source_commit": "a5dec1eaa24df37d4a3c559a9e7ec851a04deea3",
   "build_info": {
-    "sourceCommit": "b6c617d9ccd0e30e6c3819f96605fce2b6cc35a7",
+    "sourceCommit": "a5dec1eaa24df37d4a3c559a9e7ec851a04deea3",
     "topicIds": [
       "G01",
       "G02",
@@ -73,6 +73,7 @@
         "T07_评审与验收.md",
         "T08_追踪变更与效果.md"
       ],
+      "old_guide_index_redirect": true,
       "full_gallery_images_loaded": 12
     },
     {
@@ -127,6 +128,7 @@
         "T07_评审与验收.md",
         "T08_追踪变更与效果.md"
       ],
+      "old_guide_index_redirect": true,
       "full_gallery_images_loaded": 12
     }
   ],

@@ -13,6 +13,38 @@
       "overflow": false,
       "answer_toggle": true,
       "toc": "#part-1",
+      "keyboard_focus": {
+        "active": true,
+        "outline": "solid",
+        "outline_width": 3
+      },
+      "table_scroll": [
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        },
+        {
+          "client": 352,
+          "scroll": 480,
+          "left": 32
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        }
+      ],
       "width": 390
     },
     {
@@ -21,6 +53,38 @@
       "overflow": false,
       "answer_toggle": true,
       "toc": "#part-1",
+      "keyboard_focus": {
+        "active": true,
+        "outline": "solid",
+        "outline_width": 3
+      },
+      "table_scroll": [
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        }
+      ],
       "width": 1280
     }
   ],
@@ -46,8 +110,10 @@
   ],
   "screenshots": {
     "checks/chromium-390-top.jpg": "d54cda9d8c7b106f26650ba6e2e4ba02fef09ababc966206df3119a7c89d424a",
+    "checks/chromium-390-keyboard.jpg": "ed882b17523c43119d2e6997acb4997d7641ba02437d3a0103900554ab0b2044",
     "checks/chromium-390-diagram.jpg": "b189e7c401953b43a8c356ece9a25ea89d16a63f68602d031291a400dfdff4c3",
     "checks/chromium-1280-top.jpg": "4b1826c7e191a9e0f29d5bbb235e4105ef916853f52aad2fd910a0dc70b3c454",
+    "checks/chromium-1280-keyboard.jpg": "ce9e8443f8e1efca23146172964651c3023f774ce7c5ac07f2ad90b8acda9610",
     "checks/chromium-1280-diagram.jpg": "63287b6db5af819a7692a2acf92638c6fa8acbb36da2fec17acb6edc0bfe373f",
     "checks/chromium-summary-01.jpg": "25be241ac526ca60d79fe2b2819e97934567b0a16507c751a3a71814caedfd39",
     "checks/chromium-summary-02.jpg": "40d9187691e48e6336b85db8cce8d9ba41fa361f302a3c9898684b015b6043d0",

@@ -13,6 +13,28 @@
       "overflow": false,
       "answer_toggle": true,
       "toc": "#part-1",
+      "keyboard_focus": {
+        "active": true,
+        "outline": "solid",
+        "outline_width": 3
+      },
+      "table_scroll": [
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        },
+        {
+          "client": 352,
+          "scroll": 352,
+          "left": 0
+        },
+        {
+          "client": 352,
+          "scroll": 360,
+          "left": 8
+        }
+      ],
       "width": 390
     },
     {
@@ -21,6 +43,28 @@
       "overflow": false,
       "answer_toggle": true,
       "toc": "#part-1",
+      "keyboard_focus": {
+        "active": true,
+        "outline": "solid",
+        "outline_width": 3
+      },
+      "table_scroll": [
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        },
+        {
+          "client": 838,
+          "scroll": 838,
+          "left": 0
+        }
+      ],
       "width": 1280
     }
   ],
@@ -46,8 +90,10 @@
   ],
   "screenshots": {
     "checks/chromium-390-top.jpg": "98c95767bfce5eccdd01d8eb9a7a954f89d23b922a5cf701744b9f4f9e083c97",
-    "checks/chromium-390-diagram.jpg": "6d89231f8d946a6755a692376e8a1f56793b04c1a29f30a15edc5ecc90101db9",
+    "checks/chromium-390-keyboard.jpg": "3d2f4844df4b3c3cfc3d16e705da2514f33f8def10bb1035efff09ce94d94fca",
+    "checks/chromium-390-diagram.jpg": "892e246991905418027362b496ebb2d49125e0848857b9c2a731c146e418d794",
     "checks/chromium-1280-top.jpg": "5ee2e69bce47361b01c7593a0b08b32adf5f254e2c3d7fdbde58f8884a94b276",
+    "checks/chromium-1280-keyboard.jpg": "f3b1888e3f62120339cec5f56b12fb6aa208fa54cdfc4446bb17a0fc325ea9f8",
     "checks/chromium-1280-diagram.jpg": "0bbae55a13bb800eadbbc4aab9c86d39740972d6de0a72ebdb2a9d948915bfaa",
     "checks/chromium-summary-01.jpg": "db921f7d0d1f919db471838d03e8330a7760fab045f1305a06e22dc77249080c",
     "checks/chromium-summary-02.jpg": "20e5e45465ca20fc67dc92adf89ff840a045d919265129d104194fed5eba7f30",
