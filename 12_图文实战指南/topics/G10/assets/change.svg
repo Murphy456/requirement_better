@@ -12,23 +12,23 @@
 <polyline points="695,100 710,100 710,780 695,780" fill="none" stroke="#53716a" stroke-width="3"/>
 <polygon points="695,780 709.0,786.0 709.0,774.0" fill="#53716a"/>
 <rect x="25" y="40" width="310" height="120" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="180.0" y="89.36000000000001" text-anchor="middle" font-size="28">T-old受理时选v1</text>
-<text x="180.0" y="128.56" text-anchor="middle" font-size="28">生效前仍运行</text>
+<text x="180.0" y="90.88" text-anchor="middle" font-size="24">已受理任务受理时选初版</text>
+<text x="180.0" y="124.47999999999999" text-anchor="middle" font-size="24">生效前仍运行</text>
 <rect x="390" y="40" width="305" height="120" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="542.5" y="89.36000000000001" text-anchor="middle" font-size="28">t_eff后新任务</text>
-<text x="542.5" y="128.56" text-anchor="middle" font-size="28">按确认策略选v2</text>
+<text x="542.5" y="90.88" text-anchor="middle" font-size="24">新标准生效时刻后新任务</text>
+<text x="542.5" y="124.47999999999999" text-anchor="middle" font-size="24">按确认策略选修订版</text>
 <rect x="25" y="350" width="310" height="120" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="180.0" y="399.35999999999996" text-anchor="middle" font-size="28">候选A：继续v1</text>
+<text x="180.0" y="399.35999999999996" text-anchor="middle" font-size="28">候选A：继续初版</text>
 <text x="180.0" y="438.55999999999995" text-anchor="middle" font-size="28">结果清楚标当时标准</text>
 <rect x="390" y="350" width="305" height="120" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="542.5" y="399.35999999999996" text-anchor="middle" font-size="28">候选B：暂停后重提</text>
-<text x="542.5" y="438.55999999999995" text-anchor="middle" font-size="28">新任务新结果标v2</text>
+<text x="542.5" y="400.12" text-anchor="middle" font-size="26">候选B：暂停后重提</text>
+<text x="542.5" y="436.52" text-anchor="middle" font-size="26">新任务新结果标修订版</text>
 <rect x="25" y="720" width="310" height="120" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="180.0" y="769.36" text-anchor="middle" font-size="28">历史结果保留依据</text>
 <text x="180.0" y="808.5600000000001" text-anchor="middle" font-size="28">看历史不自动换版</text>
 <rect x="390" y="720" width="305" height="120" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="542.5" y="769.36" text-anchor="middle" font-size="28">新评引用新标准</text>
 <text x="542.5" y="808.5600000000001" text-anchor="middle" font-size="28">不编造未确认分数</text>
-<text class="label" x="360" y="925" text-anchor="middle">图中政策均待确认；T-old只选适用的A或B</text>
-<text class="label" x="360" y="980" text-anchor="middle">固定JD版本，不固定访问授权；仍守当前权限</text>
+<text class="label" x="360" y="925" text-anchor="middle">图中政策均待确认；已受理任务只选适用的A或B</text>
+<text class="label" x="360" y="980" text-anchor="middle">固定岗位说明版本，不固定访问授权；仍守当前权限</text>
 </svg>

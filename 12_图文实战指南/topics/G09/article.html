@@ -4,41 +4,39 @@
 article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-height:1.5;margin:54px 0 20px;padding-top:16px;border-top:1px solid var(--line);font-family:"Noto Serif CJK SC",serif}article h3{font-size:21px;line-height:1.6;margin:30px 0 10px}p{margin:16px 0}strong{font-weight:750}blockquote{margin:24px 0;padding:4px 23px;border-left:3px solid var(--orange);background:#f6ebe2}ul,ol{padding-left:1.5em}li{margin:9px 0}code{background:#e9eeea;padding:2px 5px;border-radius:3px;font-size:.9em;overflow-wrap:anywhere}pre{overflow:auto;padding:20px;background:#e9eeea}figure{margin:32px 0;padding:16px 8px;background:#fffdfa;border:1px solid var(--line);border-radius:10px}figure svg{display:block;width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);line-height:1.7;padding:10px 14px 0}.table-wrap{overflow:auto;margin:28px 0;border:1px solid var(--line);border-radius:8px;background:#fffefa}table{width:100%;border-collapse:collapse;line-height:1.7;font-size:15px}th,td{vertical-align:top;text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);min-width:115px}th{background:var(--tint);font-weight:750}tr:last-child td{border-bottom:0}details{border:1px solid #b8cfc1;background:#fffefa;padding:20px;border-radius:9px;margin:28px 0}summary{font-weight:750;color:var(--accent);cursor:pointer}details[open] summary{margin-bottom:20px}.toc{background:#eeeee7;border-radius:8px;padding:16px 22px;margin:0 0 38px;font-size:14px}.toc summary{color:var(--muted)}.toc ol{margin:10px 0}.footer{padding:26px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer a{margin-right:16px}.topic-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.topic{padding:24px;background:#fffefa;border:1px solid var(--line);border-radius:9px;scroll-margin-top:20px}.topic h2{font-size:21px;line-height:1.6;margin:7px 0}.topic p{font-size:15px;color:var(--muted)}.status{font-size:12px;color:var(--accent)}.planned{color:#746c5b}.module-index{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;font-size:15px}.module-index>div{border-bottom:1px solid var(--line);padding:14px 0}.card-page{width:1080px;margin:0;background:var(--paper);font-size:31px;line-height:1.8}.card{width:1080px;padding:65px 72px 48px;background:var(--paper)}.card article{font-size:44px}.card h1{font-size:64px}.card h2{font-size:56px;margin:28px 0 26px;border-top:0;padding-top:0}.card h3{font-size:48px}.card p{margin:24px 0}.card .eyebrow{font-size:19px}.card .meta,.card .footer,.card figcaption{font-size:20px}.card table{font-size:40px}.card td,.card th{min-width:0;padding:16px 12px}.card .table-wrap{overflow:visible}.card details{display:block}.card details>summary{list-style:none}.card .summary-body{font-size:48px}.card .note{font-size:28px;color:var(--muted);margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.card .number{font-size:19px;color:var(--muted);float:right}.card-page .deck{font-size:30px}.card-page li{margin:18px 0}.card-page figure{padding:15px}
 @media(max-width:600px){body{font-size:17px;line-height:1.95}.frame{width:calc(100% - 36px)}.top{font-size:12px;padding:16px 0}header{padding-top:34px}.meta{font-size:11px}.subtitle{font-size:18px!important}.deck{padding:12px 15px;font-size:16px}.topic-list,.module-index{grid-template-columns:1fr}figure{padding:8px 0;margin:26px 0}figcaption{font-size:12px}table{font-size:14px}th,td{padding:11px 12px;min-width:120px}.toc{padding:15px 18px}article h2{margin-top:40px}details{padding:16px}}
 @media print{.top,.toc,.footer{display:none}body{background:white}header{padding-top:0}details{break-inside:avoid}figure,table{break-inside:avoid}}
-</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/categories/">领域分类</a><a href="/requirement_better/topics/G09/">专题介绍</a></nav><div class="frame"><nav class="top"><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">← 工作问题导航</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G09</div><h1>用样件验证需要，组织有结论的评审</h1><div class="subtitle">“看着不错”之后，还要知道该改哪一条。</div><div class="meta"><span>G09 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">从低保真结果草图走到模拟任务观察、需求修订和五个可重放场景，把评审结论落回具体条款。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">草图不用精致，任务要具体</a></li><li><a href="#part-2">一条观察，必须能回到一次动作</a></li><li><a href="#part-3">从草图回到要求，别只修一张图</a></li><li><a href="#part-4">三类检查，各有能回答的问题</a></li><li><a href="#part-5">正常、缺证、失败和撤权都要能重放</a></li><li><a href="#part-6">评审结束，要留下什么结论</a></li><li><a href="#part-7">选自己的一个任务，留下一条可回查修改</a></li><li><a href="#part-8">来源与版本关系</a></li></ol></details><article><p>评审会上说“这个分数很直观”，还不能告诉我们，HR 是否知道哪些经历需要核查。要验证这个需要，给读者一份具体材料和一个要完成的任务，比再问一次“你喜欢吗”更有用。</p>
-<p>本篇使用已经写成的 <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">G06 F01–F06</a>与 BR-G06-01–04。它们是课程候选要求，尚未实现成真实招聘产品。下面的草图、行为与修订也是教学演练，不能当作真实用户试用记录。</p>
+</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/#modules">全部文章</a><a href="/requirement_better/categories/M08/">需求确认与验收</a></nav><div class="frame"><header><div class="eyebrow">需求工程实战指南</div><h1>用样件验证需要，组织有结论的评审</h1><div class="subtitle">“看着不错”之后，还要知道该改哪一条。</div><div class="meta"><span>工作阶段：验证交付</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">从低保真结果草图走到模拟任务观察、需求修订和五个可重放场景，把评审结论落回具体条款。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">草图不用精致，任务要具体</a></li><li><a href="#part-2">一条观察，必须能回到一次动作</a></li><li><a href="#part-3">从草图回到要求，别只修一张图</a></li><li><a href="#part-4">三类检查，各有能回答的问题</a></li><li><a href="#part-5">正常、缺证、失败和撤权都要能重放</a></li><li><a href="#part-6">评审结束，要留下什么结论</a></li><li><a href="#part-7">选做：选自己的一个任务，留下一条可回查修改</a></li><li><a href="#part-8">来源与延伸阅读</a></li></ol></details><article><p>评审会上说“这个分数很直观”，还不能告诉我们，招聘专员是否知道哪些经历需要核查。要验证这个需要，给读者一份具体材料和一个要完成的任务，比再问一次“你喜欢吗”更有用。</p>
+<p>设想一个招聘助手：招聘专员手选当前有权查看的简历，助手按选定岗位说明给出支持状态、出处和待核问题，最后仍由人复核。材料读取失败与信息不足分开处理；看历史保留当时依据，主动重评才产生新结果。下面用这一组候选要求检验结果草图，草图和行为记录均为教学模拟。完整规格可延伸阅读<a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">《把需求写到别人能独立使用》</a>。</p>
 <h2 id="part-1">草图不用精致，任务要具体</h2>
-<p><strong>D-G09-01</strong> 给 CV-201@r1 做两份低保真结果草图。左侧 V0 故意缺条件：把支持分写成“总分”，用“自动最新”糊掉版本；右侧 V1 是修订候选，不规定最终页面必须照此摆放。</p>
-<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 780" role="img" aria-label="CV201结果草图V0缺口与V1修订，均为教学候选"><title>CV201结果草图V0缺口与V1修订，均为教学候选</title>
+<p><strong>结果草图对照</strong> 给示例简历（材料初版）做两份低保真结果草图。左侧初稿故意缺条件：把支持分写成“总分”，用“自动最新”糊掉版本；右侧修订稿是修订候选，不规定最终页面必须照此摆放。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 780" role="img" aria-label="同一简历的结果草图：初稿与修订稿"><title>同一简历的结果草图：初稿与修订稿</title>
 <style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
 <rect x="20" y="60" width="310" height="600" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="175.0" y="204.52" text-anchor="middle" font-size="26">V0：故意留缺口</text>
-<text x="175.0" y="240.92000000000002" text-anchor="middle" font-size="26"></text>
-<text x="175.0" y="277.32" text-anchor="middle" font-size="26">CV-201</text>
-<text x="175.0" y="313.72" text-anchor="middle" font-size="26">总分 60 / 100</text>
-<text x="175.0" y="350.12" text-anchor="middle" font-size="26"></text>
+<text x="175.0" y="277.32" text-anchor="middle" font-size="26">初稿：故意留缺口</text>
+<text x="175.0" y="313.71999999999997" text-anchor="middle" font-size="26">示例简历</text>
+<text x="175.0" y="350.12" text-anchor="middle" font-size="26">总分 60/100</text>
 <text x="175.0" y="386.52" text-anchor="middle" font-size="26">自动保持最新</text>
-<text x="175.0" y="422.91999999999996" text-anchor="middle" font-size="26"></text>
-<text x="175.0" y="459.32" text-anchor="middle" font-size="26">确认</text>
-<text x="175.0" y="495.72" text-anchor="middle" font-size="26"></text>
-<text x="175.0" y="532.12" text-anchor="middle" font-size="26">出处与待核被省略</text>
+<text x="175.0" y="422.91999999999996" text-anchor="middle" font-size="26">确认</text>
+<text x="175.0" y="459.32" text-anchor="middle" font-size="26">出处与待核被省略</text>
 <rect x="390" y="60" width="310" height="600" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="545.0" y="204.52" text-anchor="middle" font-size="26">V1：修订候选</text>
-<text x="545.0" y="240.92000000000002" text-anchor="middle" font-size="26"></text>
-<text x="545.0" y="277.32" text-anchor="middle" font-size="26">CV-201@r1 · JD v1</text>
-<text x="545.0" y="313.72" text-anchor="middle" font-size="26">支持60 / 待核40</text>
+<text x="545.0" y="168.12" text-anchor="middle" font-size="26">修订稿</text>
+<text x="545.0" y="204.52" text-anchor="middle" font-size="26">示例简历·材料初版</text>
+<text x="545.0" y="240.92000000000002" text-anchor="middle" font-size="26">岗位说明：初版</text>
+<text x="545.0" y="277.32" text-anchor="middle" font-size="26">支持：60/100</text>
+<text x="545.0" y="313.72" text-anchor="middle" font-size="26">待核权重：40</text>
 <text x="545.0" y="350.12" text-anchor="middle" font-size="26">SQL：原文与位置</text>
 <text x="545.0" y="386.52" text-anchor="middle" font-size="26">核验描述不足，待核</text>
 <text x="545.0" y="422.91999999999996" text-anchor="middle" font-size="26">核查问题与出处</text>
-<text x="545.0" y="459.32" text-anchor="middle" font-size="26">看当时依据</text>
-<text x="545.0" y="495.72" text-anchor="middle" font-size="26">重评另选新JD</text>
-<text x="545.0" y="532.12" text-anchor="middle" font-size="26">HR复核，不自动定名单</text>
+<text x="545.0" y="459.32" text-anchor="middle" font-size="26">查看当时依据</text>
+<text x="545.0" y="495.71999999999997" text-anchor="middle" font-size="26">重评另选新岗位说明</text>
+<text x="545.0" y="532.12" text-anchor="middle" font-size="26">招聘专员复核</text>
+<text x="545.0" y="568.52" text-anchor="middle" font-size="26">不自动决定名单</text>
 <text class="label" x="360" y="735" text-anchor="middle">任务：找核验依据、写下一核查动作、说清依据版本</text>
 </svg>
 <figcaption>同一材料的缺口草图与修订草图 · <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G09/assets/prototype.svg">查看原图</a></figcaption></figure>
-<p>给定任务：你是当前有权的 HR，JD v1，查看 CV-201@r1；SQL 原文是“用 SQL 汇总投放日报，按渠道生成周报”，核验仅写“维护基础报表”。请找到数据核验的依据，写出下一步要核什么，并说明自己看到的是哪版判断。任务不要求作录用决定。</p>
+<p>给定任务：你是当前有权的招聘专员，岗位说明初版，查看示例简历（材料初版）；SQL 原文是“用 SQL 汇总投放日报，按渠道生成周报”，核验仅写“维护基础报表”。请找到数据核验的依据，写出下一步要核什么，并说明自己看到的是哪版判断。任务不要求作录用决定。</p>
 <p>不要先告诉执行者该点哪个位置。关心的是能否识别信息不足、找到出处与版本，以及如何解释分数。真实演练还应取得参与者同意并按需要处理材料；这里没有真实参与者。</p>
 <h2 id="part-2">一条观察，必须能回到一次动作</h2>
-<p><strong>D-G09-02 是作者构造的模拟行为记录</strong>，不是实际浏览器操作或真人录音，也未测真实耗时。</p>
+<p><strong>以下行为记录由作者构造</strong>，不是实际浏览器操作或真人录音，也未测真实耗时。</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
@@ -48,47 +46,47 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 </thead>
 <tbody><tr>
-<td>OBS-G09-01</td>
-<td>模拟角色先看 V0 的60，写“核验能力不符合”，没有回原文</td>
+<td>误读支持分的记录</td>
+<td>模拟角色先看初稿的60，写“核验能力不符合”，没有回原文</td>
 <td>草图可能诱导把支持分当业务结论；不能估计真实用户误解比例</td>
 </tr>
 <tr>
-<td>OBS-G09-02</td>
+<td>找不到核查线索的记录</td>
 <td>被问出处时沿草图找总分，答不出要补问什么</td>
-<td>只改标题可能还不足，待核信息需能引出核查动作；不证明所有 HR 都需同一措辞</td>
+<td>只改标题可能还不足，待核信息需能引出核查动作；不证明所有招聘专员都需同一措辞</td>
 </tr>
 <tr>
-<td>OBS-G09-03</td>
-<td>看到“自动最新”，认为上次结果已按JD v2更新</td>
-<td>读取历史与重评被混同；任务条件仍是v1，不能凭草图承诺新版分数</td>
+<td>误读历史版本的记录</td>
+<td>看到“自动最新”，认为上次结果已按岗位说明修订版更新</td>
+<td>读取历史与重评被混同；任务条件仍是初版，不能凭草图承诺新版分数</td>
 </tr>
 </tbody></table></div>
-<p>初判是“把60改叫支持分即可”。OBS-02提醒我们，读者还需要知道下一步查什么。因此 V1 除了分开支持60/100与待核40，也呈现原文、位置和一个由信息不足引出的核查问题。问题不是替候选人编经历，而是邀请 HR 补证。</p>
+<p>初判是“把60改叫支持分即可”。找不到核查线索的记录提醒我们，读者还需要知道下一步查什么。因此修订稿除了分开支持60/100与待核40，也呈现原文、位置和一个由信息不足引出的核查问题。问题不是替候选人编经历，而是邀请招聘专员补证。</p>
 <p>这是一次有依据的案头修订，还需真正读者演练验证。若对方实际上更关心多份材料间的切换，应另查任务，不能把本篇的草图当唯一正确界面。</p>
 <h2 id="part-3">从草图回到要求，别只修一张图</h2>
-<p>以下增加两条 <strong>候选细化要求</strong>。G06 原义务继续有效，不把本篇新内容回写成早已批准的规则。</p>
+<p>以下增加两条 <strong>候选细化要求</strong>。《把需求写到别人能独立使用》原要求继续有效，不把本篇新内容回写成早已批准的规则。</p>
 <p><a id="req-g09-01"></a></p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
 <th>新要求</th>
-<th>对应旧义务与修订原因</th>
+<th>对应旧要求与修订原因</th>
 <th>当前候选承诺</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>REQ-G09-01 待核后的核查线索</td>
-<td>G06 F02/F04、BR02/03；由OBS-01/02引出</td>
+<td>待核后的核查线索</td>
+<td>《把需求写到别人能独立使用》交付条目结果/留下人工复核依据、缺证与教学评分规则；由支持分误读与核查线索缺失记录引出</td>
 <td>已读取但支持不足时，除待核、原文与出处外，给出由缺口引出的核查问题，明确这不等于确认不满足；读取失败不生成这类基于内容的判断</td>
 </tr>
 <tr>
-<td>REQ-G09-02 明确重评的版本提示</td>
-<td>G06 F05/F06、BR01/04；由OBS-03引出</td>
-<td>HR有权并主动选择已生效新JD重评时，发起前说明当时版本、新选版本、将新建结果及旧依据保留；读取历史本身不触发重评</td>
+<td>明确重评的版本提示</td>
+<td>《把需求写到别人能独立使用》读取历史结果/明确发起重评、授权与版本规则；由误读历史版本的记录引出</td>
+<td>招聘专员有权并主动选择已生效新岗位说明重评时，发起前说明当时版本、新选版本、将新建结果及旧依据保留；读取历史本身不触发重评</td>
 </tr>
 </tbody></table></div>
-<p>CV-201@r1 的核查问题可写：“是否做过明细与汇总的核验？可提供哪项实际任务或记录？”它只是一个候选问法。若业务使用固定待办清单，也能满足引出核查行动的目的，不必强制采用生成式问句。</p>
-<p>新义务不能只在“设计说明”里出现。后面的验收要能发现：返回了待核却没有下一动作，或重评提示看不出将使用哪一版。</p>
+<p>示例简历（材料初版）的核查问题可写：“是否做过明细与汇总的核验？可提供哪项实际任务或记录？”它只是一个候选问法。若业务使用固定待办清单，也能满足引出核查行动的目的，不必强制采用生成式问句。</p>
+<p>新要求不能只在“设计说明”里出现。后面的验收要能发现：返回了待核却没有下一动作，或重评提示看不出将使用哪一版。</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 930" role="img" aria-label="观察、要求、验收与复审的可追溯链"><title>观察、要求、验收与复审的可追溯链</title>
 <style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
 <polyline points="360.0,140 360.0,280" fill="none" stroke="#53716a" stroke-width="3"></polyline>
@@ -98,16 +96,16 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <polyline points="360.0,620 360.0,760" fill="none" stroke="#53716a" stroke-width="3"></polyline>
 <polygon points="360.0,760 366.0,746.0 354.0,746.0" fill="#53716a"></polygon>
 <rect x="190" y="40" width="340" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="360.0" y="79.36000000000001" text-anchor="middle" font-size="28">OBS：具体行为</text>
+<text x="360.0" y="79.36000000000001" text-anchor="middle" font-size="28">具体行为</text>
 <text x="360.0" y="118.56" text-anchor="middle" font-size="28">误解发生在哪里</text>
 <rect x="190" y="280" width="340" height="100" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="360.0" y="319.35999999999996" text-anchor="middle" font-size="28">REQ：修订义务</text>
+<text x="360.0" y="319.35999999999996" text-anchor="middle" font-size="28">修订要求</text>
 <text x="360.0" y="358.55999999999995" text-anchor="middle" font-size="28">正常与边界怎样改变</text>
 <rect x="190" y="520" width="340" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="360.0" y="559.36" text-anchor="middle" font-size="28">AC：固定输入预期</text>
+<text x="360.0" y="559.36" text-anchor="middle" font-size="28">固定输入预期</text>
 <text x="360.0" y="598.5600000000001" text-anchor="middle" font-size="28">能复现也能判不符合</text>
 <rect x="190" y="760" width="340" height="100" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="360.0" y="799.36" text-anchor="middle" font-size="28">REV：复审与决定</text>
+<text x="360.0" y="799.36" text-anchor="middle" font-size="28">复审与决定</text>
 <text x="360.0" y="838.5600000000001" text-anchor="middle" font-size="28">解决了哪层，哪层待验</text>
 </svg>
 <figcaption>从具体观察到要求、验收和复审 · <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G09/assets/review.svg">查看原图</a></figcaption></figure>
@@ -143,7 +141,7 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <p>本篇实际完成的是教学条款与草图的案头检查；课程 HTML 的浏览器检查只验证阅读成品，不是招聘软件实现验证。评审报告必须写清这一区别。</p>
 <h2 id="part-5">正常、缺证、失败和撤权都要能重放</h2>
 <p><a id="acceptance-g09"></a></p>
-<p>以下为 <strong>AC-G09-01–05 当前候选验收集</strong>。所有输入是教学材料，结果是可走读预期，尚无招聘系统实测“通过”记录。F和BR均指G06实际存在的样件。</p>
+<p>以下为 <strong>五种候选验收场景当前候选验收集</strong>。所有输入是教学材料，结果是可走读预期，尚无招聘系统实测“通过”记录。F和BR均指《把需求写到别人能独立使用》实际存在的样件。</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
@@ -153,34 +151,34 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 </thead>
 <tbody><tr>
-<td>AC-G09-01：当前有权，JDv1，CV-201@r2 含SQL与明确核验片段</td>
+<td>补证充分场景：当前有权，岗位说明初版，示例简历（材料补证版）含SQL与明确核验片段</td>
 <td>发起比对、查看结果</td>
-<td>支持100/100、待核0，两条出处对应r2；仍由HR复核，不自动进名单。F02/F04、BR03；不是录用承诺</td>
+<td>支持100/100、待核0，两条出处对应材料补证版；仍由招聘专员复核，不自动进名单。交付条目结果/留下人工复核依据、教学评分规则；不是录用承诺</td>
 </tr>
 <tr>
-<td>AC-G09-02：当前有权，JDv1，CV-201@r1 含SQL、仅“维护基础报表”</td>
+<td>缺证场景：当前有权，岗位说明初版，示例简历（材料初版）含SQL、仅“维护基础报表”</td>
 <td>查看核验条目并写下一动作</td>
-<td>支持60/100、待核40；已读与待核可辨认，原文位置可回查，有基于缺口的核查线索，不判“不满足”。F02/F04、REQ-G09-01</td>
+<td>支持60/100、待核40；已读与待核可辨认，原文位置可回查，有基于缺口的核查线索，不判“不满足”。交付条目结果/留下人工复核依据、待核线索要求</td>
 </tr>
 <tr>
-<td>AC-G09-03：批次已受理，CV-201本次不可读，另一份仍运行</td>
+<td>读取失败场景：批次已受理，示例简历本次不可读，另一份仍运行</td>
 <td>查看单份与批次去向</td>
-<td>此份留版本、失败原因及下一步，无评分或内容判断；整批仍运行。允许重试时重核当前授权并另留记录。F01/F03、BR01/02/04</td>
+<td>此份留版本、失败原因及下一步，无评分或内容判断；整批仍运行。允许重试时重核当前授权并另留记录。受理批次/说明读取失败与重试、授权、缺证失败与版本规则</td>
 </tr>
 <tr>
-<td>AC-G09-04：旧结果存在，岗位授权其后已撤回</td>
+<td>撤权访问场景：旧结果存在，岗位授权其后已撤回</td>
 <td>再开旧链接</td>
-<td>拒绝本次读取，不展示受保护理由或片段；不能以历史存在为放行理由。F05、BR01</td>
+<td>拒绝本次读取，不展示受保护理由或片段；不能以历史存在为放行理由。读取历史结果、授权规则</td>
 </tr>
 <tr>
-<td>AC-G09-05：当前有权，旧结果JDv1，新JDv2已生效</td>
-<td>先读旧结果；再主动选择v2并确认重评</td>
-<td>只读时仍展示当时v1；重评前辨认v1与v2及新增结果提示；确认后新结果标v2，旧结果保留v1。F05/F06、REQ-G09-02；不在这里虚构v2分数</td>
+<td>明确重评场景：当前有权，旧结果岗位说明初版，新岗位说明修订版已生效</td>
+<td>先读旧结果；再主动选择修订版并确认重评</td>
+<td>只读时仍展示当时初版；重评前辨认初版与修订版及新增结果提示；确认后新结果标修订版，旧结果保留初版。读取历史结果/明确发起重评、重评版本提示要求；不在这里虚构修订版分数</td>
 </tr>
 </tbody></table></div>
-<p>AC-03里重试属于新的读取前置，不替运行中撤权决定答案。Q-G06-01继续待确认；若要交付在途策略，先补决定再加场景。</p>
+<p>读取失败场景里重试属于新的读取前置，不替运行中撤权决定答案。运行中撤权的待定问题继续待确认；若要交付在途策略，先补决定再加场景。</p>
 <h2 id="part-6">评审结束，要留下什么结论</h2>
-<p><strong>REV-G09-01 案头评审</strong>只记录作者依据模拟行为作出的修订，不声称三位角色真人已签字。</p>
+<p><strong>案头评审记录案头评审</strong>只记录作者依据模拟行为作出的修订，不声称三位角色真人已签字。</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
@@ -190,39 +188,39 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 </thead>
 <tbody><tr>
-<td>RV01 60被读成核验不满足</td>
+<td>支持分误读问题 60被读成核验不满足</td>
 <td>阻断该草图进入真实试用；补齐待核核查线索</td>
-<td>V1、REQ-G09-01、AC-02；作者案头重走预期可解释，真实HR演练待业务负责人组织</td>
+<td>修订稿、待核线索要求、缺证场景；作者案头重走预期可解释，真实招聘专员演练待业务负责人组织</td>
 </tr>
 <tr>
-<td>RV02 历史被当自动最新</td>
+<td>历史版本误读问题历史被当自动最新</td>
 <td>阻断版本语义不明的重评流程；显式选择与提示</td>
-<td>V1、REQ-G09-02、AC-05；要求交付核对实现，当前只有走读预期</td>
+<td>修订稿、重评版本提示要求、明确重评场景；要求交付核对实现，当前只有走读预期</td>
 </tr>
 <tr>
-<td>RV03 建议增加排序便利</td>
+<td>排序建议建议增加排序便利</td>
 <td>建议，未纳入当前必需范围</td>
 <td>待确认排序是否帮助任务、会否掩盖待核；由业务负责人决定是否另调研</td>
 </tr>
 <tr>
-<td>RV04 在途撤权策略缺失</td>
+<td>在途撤权未决问题在途撤权策略缺失</td>
 <td>既有待决定事项；阻断受影响真实数据试用</td>
-<td>Q-G06-01；权限、业务、交付共同确认后补条款与场景，当前不盖已解决章</td>
+<td>运行中撤权的待定问题；权限、业务、交付共同确认后补条款与场景，当前不盖已解决章</td>
 </tr>
 </tbody></table></div>
-<p>RV01/RV02 的文本与草图修订已完成，但“真实业务适用”与“招聘系统实现”仍待验证。结论可以是有条件继续合成演练；不能把一个问题从清单里删掉就算已经消除现实风险。</p>
-<h2 id="part-7">选自己的一个任务，留下一条可回查修改</h2>
+<p>支持分误读问题/历史版本误读问题的文本与草图修订已完成，但“真实业务适用”与“招聘系统实现”仍待验证。结论可以是有条件继续合成演练；不能把一个问题从清单里删掉就算已经消除现实风险。</p>
+<h2 id="part-7">选做：选自己的一个任务，留下一条可回查修改</h2>
 <p>拿一条自己已写的要求，画一份只含关键结果的草图。写一个不给操作路径的任务；独学时先自己做案头走读，把动作、卡点、解释和局限分开记录，不假造他人同意。</p>
-<p>从一条具体困难改一项义务，再改一条正常或异常验收。留下“哪条观察→哪项修改→用什么重新检查”的三联记录。少提示变式：如果观察者要求加排序，先问这项建议究竟解决哪段任务，不直接加进必需范围。</p>
+<p>从一条具体困难改一项要求，再改一条正常或异常验收。留下“哪条观察→哪项修改→用什么重新检查”的三联记录。换个条件再想一步：如果观察者要求加排序，先问这项建议究竟解决哪段任务，不直接加进必需范围。</p>
 <details><summary>完成后再看：修改有没有真正闭合</summary>
 
 <p>一个可用链条是：读者把待核看成否定→补清待核状态与核查线索→用已读但描述不足的材料检查，不能出现无依据否定。只把卡片改成绿色没有解释任务，也不能证明错误已解决。</p>
-<p>另一种合理方案是固定条目清单，让HR选待问项；不一定生成问句。但状态、原文、缺口和人工决定仍要分开。参考检验的是义务，不是照抄版式。</p>
+<p>另一种合理方案是固定条目清单，让招聘专员选待问项；不一定生成问句。但状态、原文、缺口和人工决定仍要分开。参考检验的是要求，不是照抄版式。</p>
 <p>自查：原始观察能定位吗？修改的是哪条要求？预期是否足够明确让别人发现不符合？表达、适用与实现是否混称“评审通过”？未解决问题是否有影响范围、责任与再看条件？</p>
 </details>
 
-<h2 id="part-8">来源与版本关系</h2>
-<p>CV-201@r1/r2、F01–F06、BR01–04、S01–04 来自 <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">G06</a>；原始教学口径见其来源。D/OBS/REQ/AC/REV-G09为新增演练、候选细化和验收集。知识位置：<a href="https://github.com/Murphy456/requirement_better/blob/main/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K08_%E9%9C%80%E6%B1%82%E7%A1%AE%E8%AE%A4%E4%B8%8E%E9%AA%8C%E6%94%B6.md">K08</a>，对应 C08、L08.01–03。</p>
-<p>本篇已有可定位的 REQ 与 AC 对应，供后续追踪变更专题引用；它们是课程中真实存在的文档记录，业务内容仍为虚构教学与候选决定。</p>
-</article><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/main/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G09/source.md">源文档</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">全部专题</a><span>G09 · 2026-12-02</span></footer></div>
+<h2 id="part-8">来源与延伸阅读</h2>
+<p>本文的案例、演练数据和候选处理用于教学，不代表真实调研、业务批准或已测得的效果。材料与方法出处：<a href="https://github.com/Murphy456/requirement_better/blob/main/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K08_%E9%9C%80%E6%B1%82%E7%A1%AE%E8%AE%A4%E4%B8%8E%E9%AA%8C%E6%94%B6.md">需求确认与验收</a>。</p>
+<p>延伸阅读：<a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">把需求写到别人能独立使用</a>。</p>
+</article><aside class="reading-materials" aria-label="配套资料"><h2>配套资料与延伸阅读</h2><p><a href="/requirement_better/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/T07_%E8%AF%84%E5%AE%A1%E4%B8%8E%E9%AA%8C%E6%94%B6.md" download="T07_评审与验收.md">评审与验收（Markdown）</a></p><p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G09/images.html">查看本文配套图片</a></p><p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">把需求写到别人能独立使用</a></p><p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G10/article.html">只改一句话，会影响哪些地方</a></p></aside><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/main/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G09/source.md">源文档</a><a href="/requirement_better/">全部专题</a><span>更新于 2026-12-08</span></footer></div>
 </body></html>

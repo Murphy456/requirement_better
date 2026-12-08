@@ -12,10 +12,10 @@
 <text class="label" x="642" y="690" text-anchor="middle">交给</text>
 <rect x="45" y="65" width="280" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="185.0" y="108.6" text-anchor="middle" font-size="30">岗位标准</text>
-<text x="185.0" y="150.6" text-anchor="middle" font-size="30">JD v1</text>
+<text x="185.0" y="150.6" text-anchor="middle" font-size="30">岗位说明 初版</text>
 <rect x="395" y="65" width="280" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="535.0" y="108.6" text-anchor="middle" font-size="30">材料及版本</text>
-<text x="535.0" y="150.6" text-anchor="middle" font-size="30">CV-104（推演）</text>
+<text x="535.0" y="150.6" text-anchor="middle" font-size="30">简历丁（推演）</text>
 <rect x="220" y="300" width="280" height="135" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="360.0" y="356.1" text-anchor="middle" font-size="30">一次比对结果</text>
 <text x="360.0" y="398.1" text-anchor="middle" font-size="30">证据与缺口</text>
@@ -23,7 +23,7 @@
 <text x="360.0" y="598.6" text-anchor="middle" font-size="30">批次任务</text>
 <text x="360.0" y="640.6" text-anchor="middle" font-size="30">组织多份处理</text>
 <rect x="220" y="735" width="280" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="360.0" y="778.6" text-anchor="middle" font-size="30">HR 复核记录</text>
-<text x="360.0" y="820.6" text-anchor="middle" font-size="30">依据与决定</text>
+<text x="360.0" y="780.12" text-anchor="middle" font-size="26">招聘专员 复核记录</text>
+<text x="360.0" y="816.52" text-anchor="middle" font-size="26">依据与决定</text>
 <text class="label" x="360" y="40" text-anchor="middle">业务关系，不是数据库表设计</text>
 </svg>

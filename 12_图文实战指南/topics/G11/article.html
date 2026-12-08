@@ -4,8 +4,8 @@
 article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-height:1.5;margin:54px 0 20px;padding-top:16px;border-top:1px solid var(--line);font-family:"Noto Serif CJK SC",serif}article h3{font-size:21px;line-height:1.6;margin:30px 0 10px}p{margin:16px 0}strong{font-weight:750}blockquote{margin:24px 0;padding:4px 23px;border-left:3px solid var(--orange);background:#f6ebe2}ul,ol{padding-left:1.5em}li{margin:9px 0}code{background:#e9eeea;padding:2px 5px;border-radius:3px;font-size:.9em;overflow-wrap:anywhere}pre{overflow:auto;padding:20px;background:#e9eeea}figure{margin:32px 0;padding:16px 8px;background:#fffdfa;border:1px solid var(--line);border-radius:10px}figure svg{display:block;width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);line-height:1.7;padding:10px 14px 0}.table-wrap{overflow:auto;margin:28px 0;border:1px solid var(--line);border-radius:8px;background:#fffefa}table{width:100%;border-collapse:collapse;line-height:1.7;font-size:15px}th,td{vertical-align:top;text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);min-width:115px}th{background:var(--tint);font-weight:750}tr:last-child td{border-bottom:0}details{border:1px solid #b8cfc1;background:#fffefa;padding:20px;border-radius:9px;margin:28px 0}summary{font-weight:750;color:var(--accent);cursor:pointer}details[open] summary{margin-bottom:20px}.toc{background:#eeeee7;border-radius:8px;padding:16px 22px;margin:0 0 38px;font-size:14px}.toc summary{color:var(--muted)}.toc ol{margin:10px 0}.footer{padding:26px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer a{margin-right:16px}.topic-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.topic{padding:24px;background:#fffefa;border:1px solid var(--line);border-radius:9px;scroll-margin-top:20px}.topic h2{font-size:21px;line-height:1.6;margin:7px 0}.topic p{font-size:15px;color:var(--muted)}.status{font-size:12px;color:var(--accent)}.planned{color:#746c5b}.module-index{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;font-size:15px}.module-index>div{border-bottom:1px solid var(--line);padding:14px 0}.card-page{width:1080px;margin:0;background:var(--paper);font-size:31px;line-height:1.8}.card{width:1080px;padding:65px 72px 48px;background:var(--paper)}.card article{font-size:44px}.card h1{font-size:64px}.card h2{font-size:56px;margin:28px 0 26px;border-top:0;padding-top:0}.card h3{font-size:48px}.card p{margin:24px 0}.card .eyebrow{font-size:19px}.card .meta,.card .footer,.card figcaption{font-size:20px}.card table{font-size:40px}.card td,.card th{min-width:0;padding:16px 12px}.card .table-wrap{overflow:visible}.card details{display:block}.card details>summary{list-style:none}.card .summary-body{font-size:48px}.card .note{font-size:28px;color:var(--muted);margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.card .number{font-size:19px;color:var(--muted);float:right}.card-page .deck{font-size:30px}.card-page li{margin:18px 0}.card-page figure{padding:15px}
 @media(max-width:600px){body{font-size:17px;line-height:1.95}.frame{width:calc(100% - 36px)}.top{font-size:12px;padding:16px 0}header{padding-top:34px}.meta{font-size:11px}.subtitle{font-size:18px!important}.deck{padding:12px 15px;font-size:16px}.topic-list,.module-index{grid-template-columns:1fr}figure{padding:8px 0;margin:26px 0}figcaption{font-size:12px}table{font-size:14px}th,td{padding:11px 12px;min-width:120px}.toc{padding:15px 18px}article h2{margin-top:40px}details{padding:16px}}
 @media print{.top,.toc,.footer{display:none}body{background:white}header{padding-top:0}details{break-inside:avoid}figure,table{break-inside:avoid}}
-</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/categories/">领域分类</a><a href="/requirement_better/topics/G11/">专题介绍</a></nav><div class="frame"><nav class="top"><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">← 工作问题导航</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G11</div><h1>交付之后，怎样判断工作真的改善</h1><div class="subtitle">少点了几次，不一定少做了工作。</div><div class="meta"><span>G11 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">沿已写成的首版与测量口径比较四组模拟任务，保留失败、质量代价和替代解释，再交接可回查的决定。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">先把三层结果摆在一起</a></li><li><a href="#part-2">怎样组织一组可比较的记录</a></li><li><a href="#part-3">分母、失败和质量代价一起报告</a></li><li><a href="#part-4">差异告诉我们下一步查什么</a></li><li><a href="#part-5">交接一份别人能定位的依据</a></li><li><a href="#part-6">给自己的交付做一页结果报告</a></li><li><a href="#part-7">来源与知识位置</a></li></ol></details><article><p>“页面已经做完，HR也用过了”是一段进展，不是收益证明。如果助手少做了摘录，却让HR多花时间核错，或把工作转给经理，总用时下降也可能没有想象中好看。</p>
-<p>本篇沿 <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G05/article.html">G05 SCOPE-G05-01 与 H-G05-01–03</a>和 <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G07/article.html">G07 MEAS-G07-01</a>继续。两篇已提供实际存在的课程样件；以下台账完全为新增教学模拟，没有真实招聘产品上线或收益结果。</p>
+</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/#modules">全部文章</a><a href="/requirement_better/categories/M10/">效果评价与迁移</a></nav><div class="frame"><header><div class="eyebrow">需求工程实战指南</div><h1>交付之后，怎样判断工作真的改善</h1><div class="subtitle">少点了几次，不一定少做了工作。</div><div class="meta"><span>工作阶段：持续改进</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">沿已写成的首版与测量口径比较四组模拟任务，保留失败、质量代价和替代解释，再交接可回查的决定。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">先把三层结果摆在一起</a></li><li><a href="#part-2">怎样组织一组可比较的记录</a></li><li><a href="#part-3">分母、失败和质量代价一起报告</a></li><li><a href="#part-4">差异告诉我们下一步查什么</a></li><li><a href="#part-5">交接一份别人能定位的依据</a></li><li><a href="#part-6">选做：给自己的交付做一页结果报告</a></li><li><a href="#part-7">来源与延伸阅读</a></li></ol></details><article><p>“页面已经做完，招聘专员也用过了”是一段进展，不是收益证明。如果助手少做了摘录，却让招聘专员多花时间核错，或把工作转给经理，总用时下降也可能没有想象中好看。</p>
+<p>下面比较两种初筛做法：A在现有表格按岗位条目摘录，B由招聘专员手选材料、助手辅助比对。两种做法都交回支持片段、出处和待核问题，最后仍由人复核。所有台账均为教学模拟，目的在于说明怎样比较完整工作，而非证明某个招聘产品已经带来收益。</p>
 <h2 id="part-1">先把三层结果摆在一起</h2>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
@@ -22,7 +22,7 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 <tr>
 <td>使用</td>
-<td>符合试用条件且已开始的任务，是否走到HR核查完成</td>
+<td>符合试用条件且已开始的任务，是否走到招聘专员核查完成</td>
 <td>可构造计数方法；真实使用次数、完成率仍未知</td>
 </tr>
 <tr>
@@ -31,11 +31,11 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <td>下面用模拟台账演示；真实基线与效果仍未知</td>
 </tr>
 </tbody></table></div>
-<p>R-Q01 的94/100是系统全批结果及时可用的比例，不是 HR 任务完成率，也不是匹配准确率。本篇不把那100批与下面四组任务拼成一个样本。</p>
+<p>候选性能要求的94/100是系统全批结果及时可用的比例，不是招聘专员任务完成率，也不是匹配准确率。本篇不把那100批与下面四组任务拼成一个样本。</p>
 <h2 id="part-2">怎样组织一组可比较的记录</h2>
-<p>新增 <strong>D-G11-01</strong>：在一周演练窗口内，比较A条目化现有表格与B手选材料辅助比对。一个任务是一位模拟HR对一个固定JD版本、两份材料完成初筛核查记录；不作录用决定。四组材料固定如下，均取自G07教学片段：P1=301/302，P2=302/303，P3=301/303，P4=302/301，均@r1、JDv1。</p>
-<p>A作为候选基线，不是已经测得的真实现状。P1/P4先A后B，P2/P3先B后A，减少统一顺序带来的偏差，但同人重看同材料仍可能学习；四组也不足以代表全部岗位。</p>
-<p>采集安排也是模拟：作者充当记录者，按同一事件口径填写台账；真实项目由指定观察者或可核对日志记录动作、开始/结束、材料量、失败与版本，HR/业务复核角色核对内容。不要把自报“差不多十分钟”当连续计时。</p>
+<p>新增 <strong>四组任务的模拟台账</strong>：在一周演练窗口内，比较A条目化现有表格与B手选材料辅助比对。一个任务是一位模拟招聘专员对一个固定岗位说明版本、两份材料完成初筛核查记录；不作录用决定。四组任务均使用岗位说明初版及材料初版：任务一配质量样本甲、乙，任务二配乙、丙，任务三配甲、丙，任务四配乙、甲。每份材料检查 SQL 报表和数据核验两个条目。甲与丙都有两项支持；乙只写“维护基础报表”，两项都需核查。材料与评分参考的完整片段见<a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G07/article.html">《快、稳、理由正确，分别怎样检查》</a>，本篇按这些固定条件计算。</p>
+<p>A作为候选基线，不是已经测得的真实现状。任务一/任务四先A后B，任务二/任务三先B后A，减少统一顺序带来的偏差，但同人重看同材料仍可能学习；四组也不足以代表全部岗位。</p>
+<p>采集安排也是模拟：作者充当记录者，按同一事件口径填写台账；真实项目由指定观察者或可核对日志记录动作、开始/结束、材料量、失败与版本，招聘专员/业务复核角色核对内容。不要把自报“差不多十分钟”当连续计时。</p>
 <p>下表每格是 <strong>选入/定位摘录/人工复核/等待</strong> 的分钟数。前三项为互不重叠的单人主动阶段；等待是该人没有操作的时间，本例无并行工作。回查次数另列，只是阶段内动作，不能再加一次时长。真实多人并行时应分别记人时和历时，不直接相加。</p>
 <p><a id="observations-g11"></a></p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
@@ -48,39 +48,39 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 </thead>
 <tbody><tr>
-<td>P1，A→B</td>
+<td>任务一，A→B</td>
 <td>2/8/4/1；完成15</td>
 <td>2/2/6/3；完成13</td>
 <td>2/3</td>
 </tr>
 <tr>
-<td>P2，B→A</td>
+<td>任务二，B→A</td>
 <td>2/7/5/1；完成15</td>
 <td>2/3/5/2；完成12</td>
 <td>2/2</td>
 </tr>
 <tr>
-<td>P3，B→A</td>
+<td>任务三，B→A</td>
 <td>1/6/4/1；完成12</td>
 <td>1/2/6/2；完成11</td>
 <td>1/2</td>
 </tr>
 <tr>
-<td>P4，A→B</td>
+<td>任务四，A→B</td>
 <td>2/8/4/1；完成15</td>
 <td>2/1/1/2；第6分钟两份读取失败，任务未完成</td>
 <td>2/1，B仅记失败前动作</td>
 </tr>
 </tbody></table></div>
-<p>观察每次从开始选入计到HR留下完整核查结果；最长观察15分钟，未完成保留截止状态。本例B的P4在6分钟已失败，不能写成“6分钟完成”。若到15分钟仍等待，同样记截止未完成，不能等成功后倒改截止。</p>
+<p>观察每次从开始选入计到招聘专员留下完整核查结果；最长观察15分钟，未完成保留截止状态。本例B的任务四在6分钟已失败，不能写成“6分钟完成”。若到15分钟仍等待，同样记截止未完成，不能等成功后倒改截止。</p>
 <h2 id="part-3">分母、失败和质量代价一起报告</h2>
-<p>本次任务开始分母A=4、B=4；A完成4/4，B完成3/4、失败1/4。只有共同完成的P1–P3可以比较完成历时：A平均(15+15+12)/3=14分钟，B平均(13+12+11)/3=12分钟。它只是<strong>共同完成子集的描述</strong>，不能写成全部任务省2分钟，更不能删掉B的失败。</p>
+<p>本次任务开始分母A=4、B=4；A完成4/4，B完成3/4、失败1/4。只有共同完成的任务一至三可以比较完成历时：A平均(15+15+12)/3=14分钟，B平均(13+12+11)/3=12分钟。它只是<strong>共同完成子集的描述</strong>，不能写成全部任务省2分钟，更不能删掉B的失败。</p>
 <p>共同完成子集里，A平均主动操作13分钟，B约9.67分钟；B平均等待约2.33分钟，高于A的1分钟。回查总次数为A5次、B7次。少摘录与多复核可以同时发生：回查可能是必要确认，也可能是引用不准，要看回查对象和原因，不能单凭次数判好坏。</p>
-<p>再增加 <strong>D-G11-02 质量诊断</strong>：只对共同完成的P1–P3共6份×2条=12单元，沿G07给定参考比较，参考有支持8单元、待核4单元。计数单位是“任务×材料版本×JD条目”，同一原文在不同任务中分别计一次输出，只有3种独立原文，不能称为12个独立样本。A在P2的CV-303@r1/J2故意漏成待核；B在P1的CV-301@r1/J2错引SQL片段，在P1的CV-302@r1/J2无依据否定。其余按参考输出。这是人工构造的对照，未调用真实模型。</p>
+<p>再增加 <strong>共同完成任务的质量诊断</strong>：只对共同完成的任务一至三共6份×2条=12单元，沿《快、稳、理由正确，分别怎样检查》给定参考比较，参考有支持8单元、待核4单元。计数单位是“任务×材料版本×岗位说明条目”，同一原文在不同任务中分别计一次输出，只有3种独立原文，不能称为12个独立样本。A在任务二的质量样本丙（材料初版）/数据核验条目故意漏成待核；B在任务一的质量样本甲（材料初版）/数据核验条目错引SQL片段，在任务一的质量样本乙（材料初版）/数据核验条目无依据否定。其中甲的核验依据是“逐项核验汇总与订单明细，登记差异”，乙只有“维护基础报表”，丙有“每周抽样复核订单与日报差异”。甲的 SQL 片段不能替代核验片段，乙的信息不足也不能推出没有经历。其余按参考输出。这是人工构造的对照，未调用真实模型。</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
-<th>沿MEAS-G07-01的指标</th>
+<th>沿技术与内容测量卡的指标</th>
 <th>A模拟输出</th>
 <th>B模拟输出</th>
 </tr>
@@ -101,7 +101,7 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <td>1/4</td>
 </tr>
 </tbody></table></div>
-<p>P4的两份材料在B无可用输出，额外4个内容单元标“不可评价：读取失败”，不能塞进上述12单元当正确，也不能从整体任务报告消失。该指标有选择完成者的局限，要和4次开始/1次失败一起阅读。这里没有综合准确率、真实误淘汰率或大模型能力结论。</p>
+<p>任务四的两份材料在B无可用输出，额外4个内容单元标“不可评价：读取失败”，不能塞进上述12单元当正确，也不能从整体任务报告消失。该指标有选择完成者的局限，要和4次开始/1次失败一起阅读。这里没有综合准确率、真实误淘汰率或大模型能力结论。</p>
 <h2 id="part-4">差异告诉我们下一步查什么</h2>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 840" role="img" aria-label="三层证据不互相替代，共同支持有条件决定"><title>三层证据不互相替代，共同支持有条件决定</title>
 <style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
@@ -118,9 +118,9 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <text x="542.5" y="84.36000000000001" text-anchor="middle" font-size="28">使用证据</text>
 <text x="542.5" y="123.56" text-anchor="middle" font-size="28">开始、完成、失败</text>
 <rect x="200" y="315" width="320" height="120" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="360.0" y="344.76" text-anchor="middle" font-size="28">效果与内容证据</text>
-<text x="360.0" y="383.96" text-anchor="middle" font-size="28">主动工作、等待、质量</text>
-<text x="360.0" y="423.15999999999997" text-anchor="middle" font-size="28">可比性与替代解释</text>
+<text x="360.0" y="349.08" text-anchor="middle" font-size="24">效果与内容证据</text>
+<text x="360.0" y="382.67999999999995" text-anchor="middle" font-size="24">主动工作、等待、质量</text>
+<text x="360.0" y="416.28" text-anchor="middle" font-size="24">可比性与替代解释</text>
 <rect x="200" y="640" width="320" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="360.0" y="684.36" text-anchor="middle" font-size="28">继续、调整或暂停</text>
 <text x="360.0" y="723.5600000000001" text-anchor="middle" font-size="28">保留限制与再查条件</text>
@@ -129,7 +129,7 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <figcaption>分别报告交付、使用和效果，再作有条件决定 · <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G11/assets/outcome.svg">查看原图</a></figcaption></figure>
 <p>在模拟数据中，可以说B的三个共同完成任务历时更短、摘录更少，也必须说它有一次未完成，复核与等待负担不同，还出现无依据否定。不能说“上AI使效率提高了多少”：样本刻意构造、重复材料有学习、A/B可能熟练度不同、输入难度也未覆盖真实范围。</p>
 <p>真实观察还应记：谁更换岗位规则、是否换了材料格式、是否增加经理帮助、是否只挑容易任务、观察者是否频繁提示。若同时改了模板与工具，分别说明贡献难以区分；若任务质量标准变严，前后时长也不能简单比较。</p>
-<p>**DEC-G11-01 当前教学决定：调整后继续合成演练，暂不扩大真实试用。**修复错引与无依据否定，重放相同问题场景；补足读取失败诊断及授权/在途政策，再按确认条件安排可比任务。不是因平均更快就发布，也不是因一个失败就宣布所有方案无价值。</p>
+<p>**本轮演练结论：调整后继续合成演练，暂不扩大真实试用。**修复错引与无依据否定，重放相同问题场景；补足读取失败诊断及授权/在途政策，再按确认条件安排可比任务。不是因平均更快就发布，也不是因一个失败就宣布所有方案无价值。</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
@@ -145,8 +145,8 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 <tr>
 <td>操作减少但核错增加，或主要负担实际在选入</td>
-<td>调整输出/方案，重议G05假设</td>
-<td>HR和岗位负责人定位回查原因，交付改对应义务；接入方案仍需许可依据</td>
+<td>调整输出/方案，重议《比较方案，切出能验证的首版》假设</td>
+<td>招聘专员和岗位负责人定位回查原因，交付改对应要求；接入方案仍需许可依据</td>
 </tr>
 <tr>
 <td>越权、关键无依据结论、依赖或接手责任不明</td>
@@ -157,7 +157,7 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <p>真实观察窗口、目标与继续/暂停负责人须在试用前落实；这里不提供通用增长百分比或把小样本比例当上线门槛。</p>
 <h2 id="part-5">交接一份别人能定位的依据</h2>
 <p><a id="handoff-g11"></a></p>
-<p><strong>PACK-G11-01 教学交接索引</strong>按决定需要组织，不要求把材料合并成一本大文档。每项列用途与未决事项，接手人不必猜哪个文件是最终版。</p>
+<p><strong>教学交接索引</strong>按决定需要组织，不要求把材料合并成一本大文档。每项列用途与未决事项，接手人不必猜哪个文件是最终版。</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
@@ -168,39 +168,39 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </thead>
 <tbody><tr>
 <td>为什么改善这段工作</td>
-<td><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G01/article.html">G01问题简报</a>，<a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G03/article.html">G03权责与范围</a></td>
+<td><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G01/article.html">《从一句诉求找到值得解决的问题》问题简报</a>，<a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G03/article.html">《范围、责任与成功口径怎样谈清》权责与范围</a></td>
 <td>真实任务频率、主要负担、责任确认</td>
 </tr>
 <tr>
 <td>首版做什么，何时改判</td>
-<td><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G05/article.html">G05 SCOPE、M与H-G05-01–03</a></td>
+<td><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G05/article.html">《比较方案，切出能验证的首版》首版范围、结果去向与三项假设</a></td>
 <td>成本、可承担投入、真实授权与方案选择</td>
 </tr>
 <tr>
 <td>输出与保护承诺</td>
-<td><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">G06 F01–F06和BR01–04</a></td>
+<td><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">《把需求写到别人能独立使用》六项功能要求和四项共享规则</a></td>
 <td>真实业务证据强度、在途政策，未假称已实现</td>
 </tr>
 <tr>
 <td>技术和内容怎样量</td>
-<td><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G07/article.html">G07 R-Q01及MEAS-G07-01</a></td>
+<td><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G07/article.html">《快、稳、理由正确，分别怎样检查》候选性能要求及技术与内容测量卡</a></td>
 <td>测试环境、真实目标、业务确认参考</td>
 </tr>
 <tr>
 <td>当前效果依据与决定</td>
-<td><a href="#observations-g11">D-G11-01/02台账</a>、本篇DEC-G11-01</td>
+<td><a href="#observations-g11">任务台账与质量诊断台账</a>、本轮演练结论</td>
 <td>均为模拟，真实基线、质量与工作结果未知</td>
 </tr>
 <tr>
 <td>就绪、回退、恢复</td>
-<td><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G08/article.html">G08 DICT/TRANS与Q-G06-01</a></td>
+<td><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G08/article.html">《功能之外：数据、权限和上线准备》数据字典与过渡清单与运行中撤权的待定问题</a></td>
 <td>权限失效、在途处理、接手人和恢复凭据</td>
 </tr>
 </tbody></table></div>
 <p>本交接没有真实验收签字或效果报告。每次后续改变都应记录版本、决定人、日期、依据与重查范围，避免把提议在转述中变成承诺。</p>
-<h2 id="part-6">给自己的交付做一页结果报告</h2>
+<h2 id="part-6">选做：给自己的交付做一页结果报告</h2>
 <p>选一项已交付或准备交付的改动，分别写交付、使用、效果当前有什么证据。选一组可比任务，定开始分母、时窗、采集角色、失败与未完成去向，至少列一个替代解释。</p>
-<p>没有真实记录时先写测量计划，明确未知；不要为报告好看填数。少提示变式：如果新做法把时间转给另一个团队，怎样让结果报告仍保留那段工作？最后用不超过一页的索引，指向依据、限制、当前决定和下一步，而不是罗列全部附件。</p>
+<p>没有真实记录时先写测量计划，明确未知；不要为报告好看填数。换个条件再想一步：如果新做法把时间转给另一个团队，怎样让结果报告仍保留那段工作？最后用不超过一页的索引，指向依据、限制、当前决定和下一步，而不是罗列全部附件。</p>
 <details><summary>完成后再看：报告有没有只留下好看的部分</summary>
 
 <p>本案可用结论是：“共同完成的3组中B更短；全部4次开始中B有1次失败，内容仍有错引和无依据否定。当前只支持调整后合成复测，真实收益未知。”不能用B的失败前6分钟拉低平均完成时间。</p>
@@ -208,7 +208,7 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <p>自查：失败还在分母吗？计时阶段会不会重叠？共同完成子集是否被偷换成全体？新增他人工作是否漏算？引用与内容错误是否独立报告？接手人能否按索引找到支持当前决定的那一行？</p>
 </details>
 
-<h2 id="part-7">来源与知识位置</h2>
-<p>本篇引用的首版、假设与测量来自已完成的G05/G07，原始招聘教学材料见各篇来源。D-G11-01/02、DEC/PACK-G11-01均为新增教学演示，不是真实试用、因果识别或客户批准。知识位置：<a href="https://github.com/Murphy456/requirement_better/blob/main/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K10_%E6%95%88%E6%9E%9C%E8%AF%84%E4%BB%B7%E4%B8%8E%E8%BF%81%E7%A7%BB.md">K10 效果评价与迁移</a>，对应 L10.01、L10.03、C10。</p>
-</article><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/main/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G11/source.md">源文档</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">全部专题</a><span>G11 · 2026-12-02</span></footer></div>
+<h2 id="part-7">来源与延伸阅读</h2>
+<p>本文的案例、演练数据和候选处理用于教学，不代表真实调研、业务批准或已测得的效果。材料与方法出处：<a href="https://github.com/Murphy456/requirement_better/blob/main/01_%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB/K10_%E6%95%88%E6%9E%9C%E8%AF%84%E4%BB%B7%E4%B8%8E%E8%BF%81%E7%A7%BB.md">效果评价与迁移</a>。</p>
+</article><aside class="reading-materials" aria-label="配套资料"><h2>配套资料与延伸阅读</h2><p><a href="/requirement_better/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/T08_%E8%BF%BD%E8%B8%AA%E5%8F%98%E6%9B%B4%E4%B8%8E%E6%95%88%E6%9E%9C.md" download="T08_追踪变更与效果.md">追踪变更与效果（Markdown）</a></p><p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G11/images.html">查看本文配套图片</a></p><p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G05/article.html">比较方案，切出能验证的首版</a></p><p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G07/article.html">快、稳、理由正确，分别怎样检查</a></p><p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G12/article.html">换个场景，需求工作该做多细</a></p></aside><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/main/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G11/source.md">源文档</a><a href="/requirement_better/">全部专题</a><span>更新于 2026-12-08</span></footer></div>
 </body></html>

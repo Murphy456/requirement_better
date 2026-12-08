@@ -16,11 +16,11 @@
 <polygon points="365,345 359.0,359.0 371.0,359.0" fill="#53716a"/>
 <text class="label" x="510" y="735" text-anchor="middle">重核授权后重试</text>
 <rect x="190" y="35" width="340" height="100" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="360.0" y="74.36000000000001" text-anchor="middle" font-size="28">HR 手选材料与 JD</text>
-<text x="360.0" y="113.56" text-anchor="middle" font-size="28">核对当前授权</text>
+<text x="360.0" y="77.4" text-anchor="middle" font-size="20">招聘专员 手选材料与 岗位说明</text>
+<text x="360.0" y="105.4" text-anchor="middle" font-size="20">核对当前授权</text>
 <rect x="190" y="245" width="340" height="100" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="360.0" y="284.35999999999996" text-anchor="middle" font-size="28">读取与条目比对</text>
-<text x="360.0" y="323.55999999999995" text-anchor="middle" font-size="28">标明材料和 JD 版本</text>
+<text x="360.0" y="286.64000000000004" text-anchor="middle" font-size="22">读取与条目比对</text>
+<text x="360.0" y="317.44000000000005" text-anchor="middle" font-size="22">标明材料和 岗位说明 版本</text>
 <rect x="25" y="490" width="310" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="180.0" y="534.36" text-anchor="middle" font-size="28">已读取：支持或待核</text>
 <text x="180.0" y="573.5600000000001" text-anchor="middle" font-size="28">片段、出处、问题</text>
@@ -28,8 +28,8 @@
 <text x="542.5" y="534.36" text-anchor="middle" font-size="28">读取失败：另列原因</text>
 <text x="542.5" y="573.5600000000001" text-anchor="middle" font-size="28">不伪造评分、留去向</text>
 <rect x="25" y="780" width="310" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
-<text x="180.0" y="824.36" text-anchor="middle" font-size="28">HR 核查与业务判断</text>
-<text x="180.0" y="863.5600000000001" text-anchor="middle" font-size="28">留依据，必要时补证</text>
+<text x="180.0" y="826.64" text-anchor="middle" font-size="22">招聘专员 核查与业务判断</text>
+<text x="180.0" y="857.4399999999999" text-anchor="middle" font-size="22">留依据，必要时补证</text>
 <rect x="390" y="780" width="305" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"/>
 <text x="542.5" y="824.36" text-anchor="middle" font-size="28">权限条件不成立</text>
 <text x="542.5" y="863.5600000000001" text-anchor="middle" font-size="28">拒绝相关访问</text>

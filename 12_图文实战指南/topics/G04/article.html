@@ -4,12 +4,12 @@
 article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-height:1.5;margin:54px 0 20px;padding-top:16px;border-top:1px solid var(--line);font-family:"Noto Serif CJK SC",serif}article h3{font-size:21px;line-height:1.6;margin:30px 0 10px}p{margin:16px 0}strong{font-weight:750}blockquote{margin:24px 0;padding:4px 23px;border-left:3px solid var(--orange);background:#f6ebe2}ul,ol{padding-left:1.5em}li{margin:9px 0}code{background:#e9eeea;padding:2px 5px;border-radius:3px;font-size:.9em;overflow-wrap:anywhere}pre{overflow:auto;padding:20px;background:#e9eeea}figure{margin:32px 0;padding:16px 8px;background:#fffdfa;border:1px solid var(--line);border-radius:10px}figure svg{display:block;width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);line-height:1.7;padding:10px 14px 0}.table-wrap{overflow:auto;margin:28px 0;border:1px solid var(--line);border-radius:8px;background:#fffefa}table{width:100%;border-collapse:collapse;line-height:1.7;font-size:15px}th,td{vertical-align:top;text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);min-width:115px}th{background:var(--tint);font-weight:750}tr:last-child td{border-bottom:0}details{border:1px solid #b8cfc1;background:#fffefa;padding:20px;border-radius:9px;margin:28px 0}summary{font-weight:750;color:var(--accent);cursor:pointer}details[open] summary{margin-bottom:20px}.toc{background:#eeeee7;border-radius:8px;padding:16px 22px;margin:0 0 38px;font-size:14px}.toc summary{color:var(--muted)}.toc ol{margin:10px 0}.footer{padding:26px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer a{margin-right:16px}.topic-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.topic{padding:24px;background:#fffefa;border:1px solid var(--line);border-radius:9px;scroll-margin-top:20px}.topic h2{font-size:21px;line-height:1.6;margin:7px 0}.topic p{font-size:15px;color:var(--muted)}.status{font-size:12px;color:var(--accent)}.planned{color:#746c5b}.module-index{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;font-size:15px}.module-index>div{border-bottom:1px solid var(--line);padding:14px 0}.card-page{width:1080px;margin:0;background:var(--paper);font-size:31px;line-height:1.8}.card{width:1080px;padding:65px 72px 48px;background:var(--paper)}.card article{font-size:44px}.card h1{font-size:64px}.card h2{font-size:56px;margin:28px 0 26px;border-top:0;padding-top:0}.card h3{font-size:48px}.card p{margin:24px 0}.card .eyebrow{font-size:19px}.card .meta,.card .footer,.card figcaption{font-size:20px}.card table{font-size:40px}.card td,.card th{min-width:0;padding:16px 12px}.card .table-wrap{overflow:visible}.card details{display:block}.card details>summary{list-style:none}.card .summary-body{font-size:48px}.card .note{font-size:28px;color:var(--muted);margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.card .number{font-size:19px;color:var(--muted);float:right}.card-page .deck{font-size:30px}.card-page li{margin:18px 0}.card-page figure{padding:15px}
 @media(max-width:600px){body{font-size:17px;line-height:1.95}.frame{width:calc(100% - 36px)}.top{font-size:12px;padding:16px 0}header{padding-top:34px}.meta{font-size:11px}.subtitle{font-size:18px!important}.deck{padding:12px 15px;font-size:16px}.topic-list,.module-index{grid-template-columns:1fr}figure{padding:8px 0;margin:26px 0}figcaption{font-size:12px}table{font-size:14px}th,td{padding:11px 12px;min-width:120px}.toc{padding:15px 18px}article h2{margin-top:40px}details{padding:16px}}
 @media print{.top,.toc,.footer{display:none}body{background:white}header{padding-top:0}details{break-inside:avoid}figure,table{break-inside:avoid}}
-</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/categories/">领域分类</a><a href="/requirement_better/topics/G04/">专题介绍</a></nav><div class="frame"><nav class="top"><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">← 工作问题导航</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html#modules">体系索引</a></nav><header><div class="eyebrow">FIELD GUIDE / G04</div><h1>让流程、状态与数据讲同一件事</h1><div class="subtitle">图画完仍走不通，先别急着重画。</div><div class="meta"><span>G04 · v1.0</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">用一份简历把流程、对象、状态和字段串起来，找到模型真正打架的位置。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">一份“待复核”的简历，为什么不能直接放进失败清单</a></li><li><a href="#part-2">先画工作交接，再决定系统承担哪一段</a></li><li><a href="#part-3">一个状态字段装不下四件事</a></li><li><a href="#part-4">把对象关系画出来，版本才有地方落脚</a></li><li><a href="#part-5">用同一输入走三遍，找出真正的冲突</a></li><li><a href="#part-6">这套模型什么时候需要换一种写法</a></li><li><a href="#part-7">把你的模型拿来走一次</a></li><li><a href="#part-8">材料、约定与继续阅读</a></li></ol></details><article><p>有一种评审很熟悉：流程图很整齐，状态表也填满了。开发问“处理完成以后，还能不能改结论”，业务说“当然能，还得让 HR 核对”。两边都觉得自己已经写清楚了。</p>
+</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/#modules">全部文章</a><a href="/requirement_better/categories/M04/">业务建模与规则</a></nav><div class="frame"><header><div class="eyebrow">需求工程实战指南</div><h1>让流程、状态与数据讲同一件事</h1><div class="subtitle">图画完仍走不通，先别急着重画。</div><div class="meta"><span>工作阶段：调查分析</span><span>需求工程图文实战指南</span><span>案例为教学模拟</span></div></header><p class="deck">用一份简历把流程、对象、状态和字段串起来，找到模型真正打架的位置。</p><details class="toc"><summary>本篇导航</summary><ol><li><a href="#part-1">一份“待复核”的简历，为什么不能直接放进失败清单</a></li><li><a href="#part-2">先画工作交接，再决定系统承担哪一段</a></li><li><a href="#part-3">一个状态字段装不下四件事</a></li><li><a href="#part-4">把对象关系画出来，版本才有地方落脚</a></li><li><a href="#part-5">用同一输入走三遍，找出真正的冲突</a></li><li><a href="#part-6">这套模型什么时候需要换一种写法</a></li><li><a href="#part-7">选做：把你的模型拿来走一次</a></li><li><a href="#part-8">来源与延伸阅读</a></li></ol></details><article><p>有一种评审很熟悉：流程图很整齐，状态表也填满了。开发问“处理完成以后，还能不能改结论”，业务说“当然能，还得让招聘专员核对”。两边都觉得自己已经写清楚了。</p>
 <p>先把画图工具放一边。我们拿一份简历走一遍，看分歧到底发生在哪里。</p>
 <h2 id="part-1">一份“待复核”的简历，为什么不能直接放进失败清单</h2>
-<p>招聘助手案例中，HR 对照岗位说明（JD）初筛简历，希望得到评分、理由和证据出处。原始教学记录 R-E05 里，CV-104 的状态是“待复核”，数据核验证据栏为空。</p>
+<p>招聘助手案例中，招聘专员对照岗位说明初筛简历，希望得到评分、理由和证据出处。原始教学记录五行初筛记录里，简历丁的状态是“待复核”，数据核验证据栏为空。</p>
 <p>这两格只说明初筛记录的状态。它们没有说明助手是否读过原文、批次任务是否结束，更没有证明候选人缺少相关经历。若模型直接把它连到“处理失败”或“不符合”，后续流程已经替业务作了两个未经支持的决定。</p>
-<p>下面增加一组<strong>推演条件 D-G04-01</strong>：HR 有权查看该岗位；批次 B-G04-01 固定包含 CV-104 与 CV-103 两份材料，使用 JD v1。时点 T1，CV-104 已成功读取，但核验经历尚未找到，HR 还没有补证；CV-103 仍在处理。这是新增模拟任务，不把 R-E05 的业务记录当作运行日志，也不把这些条件回填成原始事实。</p>
+<p>下面增加一组<strong>两份简历的批次演练</strong>：招聘专员有权查看该岗位；本次批次固定包含简历丁与简历丙两份材料，使用岗位说明初版。第一次观察时，简历丁已成功读取，但核验经历尚未找到，招聘专员还没有补证；简历丙仍在处理。这是新增模拟任务，不把五行初筛记录的业务记录当作运行日志，也不把这些条件回填成原始事实。</p>
 <p>先看这份合理但有缺口的初稿：</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
@@ -27,18 +27,18 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <tr>
 <td>一条记录只有一个 status</td>
 <td>用一个字段省事</td>
-<td>批次是否运行、原文是否读到、HR 是否核对被挤进同一格</td>
+<td>批次是否运行、原文是否读到、招聘专员是否核对被挤进同一格</td>
 </tr>
 <tr>
-<td>JD 更新后覆盖旧分数</td>
+<td>岗位说明更新后覆盖旧分数</td>
 <td>让结果保持最新</td>
 <td>上次推荐依据消失，读者无法知道当时按哪版标准判断</td>
 </tr>
 </tbody></table></div>
 <p>问题不在箭头不够多。我们还没说清：这条箭头让<strong>哪个对象</strong>发生了什么变化。</p>
 <h2 id="part-2">先画工作交接，再决定系统承担哪一段</h2>
-<p>R-E02 的观察只覆盖一次任务：HR 打开 JD、查看简历、摘录文字，两份简历返回详情寻找项目描述。我们可以画到个人表格，不能把后面的沟通、面试或录用补成“已经观察过的流程”。</p>
-<p>候选流程让助手交回证据位置，HR 继续复核。它是否值得做，要另看实际负担；图先帮我们把交接说清。</p>
+<p>这份初筛观察只覆盖一次任务：招聘专员打开岗位说明、查看简历、摘录文字，两份简历返回详情寻找项目描述。我们可以画到个人表格，不能把后面的沟通、面试或录用补成“已经观察过的流程”。</p>
+<p>候选流程让助手交回证据位置，招聘专员继续复核。它是否值得做，要另看实际负担；图先帮我们把交接说清。</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-label="现状与候选流程"><title>现状与候选流程</title>
 <style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
 <polyline points="185.0,180 185.0,285" fill="none" stroke="#53716a" stroke-width="3"></polyline>
@@ -52,8 +52,8 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <polyline points="535.0,635 535.0,745" fill="none" stroke="#53716a" stroke-width="3"></polyline>
 <polygon points="535.0,745 541.0,731.0 529.0,731.0" fill="#53716a"></polygon>
 <rect x="45" y="70" width="280" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="185.0" y="113.6" text-anchor="middle" font-size="30">HR 看 JD</text>
-<text x="185.0" y="155.6" text-anchor="middle" font-size="30">查看简历</text>
+<text x="185.0" y="116.64" text-anchor="middle" font-size="22">招聘专员 看 岗位说明</text>
+<text x="185.0" y="147.44" text-anchor="middle" font-size="22">查看简历</text>
 <rect x="45" y="285" width="280" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="185.0" y="328.6" text-anchor="middle" font-size="30">返回详情</text>
 <text x="185.0" y="370.6" text-anchor="middle" font-size="30">找项目描述</text>
@@ -61,8 +61,8 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <text x="185.0" y="543.6" text-anchor="middle" font-size="30">摘录文字</text>
 <text x="185.0" y="585.6" text-anchor="middle" font-size="30">个人表格</text>
 <rect x="395" y="70" width="280" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="535.0" y="113.6" text-anchor="middle" font-size="30">手选授权资料</text>
-<text x="535.0" y="155.6" text-anchor="middle" font-size="30">指定 JD 版本</text>
+<text x="535.0" y="115.88" text-anchor="middle" font-size="24">手选授权资料</text>
+<text x="535.0" y="149.48" text-anchor="middle" font-size="24">指定 岗位说明 版本</text>
 <rect x="395" y="285" width="280" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="535.0" y="328.6" text-anchor="middle" font-size="30">助手处理</text>
 <text x="535.0" y="370.6" text-anchor="middle" font-size="30">按条目找依据</text>
@@ -70,9 +70,9 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <text x="535.0" y="557.24" text-anchor="middle" font-size="27">有原文：交证据</text>
 <text x="535.0" y="595.04" text-anchor="middle" font-size="27">无原文：报失败</text>
 <rect x="395" y="745" width="280" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="535.0" y="788.6" text-anchor="middle" font-size="30">HR 核查</text>
+<text x="535.0" y="788.6" text-anchor="middle" font-size="30">招聘专员 核查</text>
 <text x="535.0" y="830.6" text-anchor="middle" font-size="30">决定下一步</text>
-<text class="label" x="185" y="36" text-anchor="middle">R-E02 单次观察</text>
+<text class="label" x="185" y="36" text-anchor="middle">一次初筛观察记录 单次观察</text>
 <text class="label" x="535" y="36" text-anchor="middle">新增候选流程</text>
 <text class="label" x="185" y="690" text-anchor="middle">后续步骤待调查</text>
 <text class="label" x="535" y="690" text-anchor="middle">区分两类交接</text>
@@ -93,7 +93,7 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <tbody><tr>
 <td>批次任务：已受理、处理中、处理结束或失败</td>
 <td>任务开始、运行结束或无法继续</td>
-<td>不能表示每份经历都已被 HR 确认</td>
+<td>不能表示每份经历都已被招聘专员确认</td>
 </tr>
 <tr>
 <td>单份材料处理：处理中、已读取、读取失败</td>
@@ -106,43 +106,43 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <td>“未找到”本身不能跳到“不满足”</td>
 </tr>
 <tr>
-<td>HR 复核：待复核、已复核</td>
-<td>HR 根据约定完成核查并留依据</td>
+<td>招聘专员复核：待复核、已复核</td>
+<td>招聘专员根据约定完成核查并留依据</td>
 <td>不能表示候选人已经录用</td>
 </tr>
 </tbody></table></div>
-<p>“处理结束”在这里表示任务停止运行、各份有处理去向，可以包含个别失败。它<strong>不等于整批成功</strong>，也不能直接作为 G07 中“全部评分和理由可打开”的性能成功条件。</p>
-<p>把条件写成一份最小字段样件，会比继续解释“完成”更管用。以下 r1、记录号和结果号都只是 D-G04-01 的教学标识，不是已有系统中的真实字段或日志：</p>
+<p>“处理结束”在这里表示任务停止运行、各份有处理去向，可以包含个别失败。它<strong>不等于整批成功</strong>，也不能直接作为《快、稳、理由正确，分别怎样检查》中“全部评分和理由可打开”的性能成功条件。</p>
+<p>把条件写成一份最小字段样件，会比继续解释“完成”更管用。以下材料初版、记录号和结果号都只是两份简历的批次演练的教学标识，不是已有系统中的真实字段或日志：</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
-<th>T1 的对象</th>
+<th>第一次观察的对象</th>
 <th>可用于预测的字段值</th>
 <th>此时的去向</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>批次 B-G04-01</td>
-<td>JD=v1；指定材料=104、103；单份已有去向=1/2；批次=处理中</td>
-<td>等待 CV-103，不得提前整批结束</td>
+<td>本次批次</td>
+<td>岗位说明=初版；指定材料=简历丁、简历丙；单份已有去向=1/2；批次=处理中</td>
+<td>等待简历丙，不得提前整批结束</td>
 </tr>
 <tr>
-<td>单份处理 P104-1</td>
-<td>材料=CV-104@r1；读取=已读取；本次比对结果=O104-1</td>
+<td>单份处理简历丁的处理记录</td>
+<td>材料=简历丁（材料初版）；读取=已读取；本次比对结果=简历丁的结果</td>
 <td>单份交回结果，不再运行</td>
 </tr>
 <tr>
-<td>结果 O104-1</td>
-<td>引用材料=CV-104@r1；引用 JD=v1；核验证据=待核对；HR=待复核</td>
-<td>HR 核查经历，不自动淘汰</td>
+<td>结果简历丁的结果</td>
+<td>引用材料=简历丁（材料初版）；引用岗位说明=初版；核验证据=待核对；招聘专员=待复核</td>
+<td>招聘专员核查经历，不自动淘汰</td>
 </tr>
 <tr>
-<td>单份处理 P103-1</td>
-<td>材料=CV-103@r1；读取=处理中；本次比对结果=尚无</td>
+<td>单份处理简历丙的处理记录</td>
+<td>材料=简历丙（材料初版）；读取=处理中；本次比对结果=尚无</td>
 <td>继续处理，不借用历史业务记录填充结果</td>
 </tr>
 </tbody></table></div>
-<p><strong>反例：一份先结束，另一份还在运行</strong>。只看 P104-1 可以说“这一份处理结束”；看 B-G04-01 仍是 1/2，必须继续运行。再增加时点 T2：CV-103 最终读取失败，P103-1 留下失败原因，不伪造比对结果。这时两份都有去向，批次才可标“处理结束”，但它不是两份都成功。下面对象图中的“结果”指已产出的比对结果；失败去向留在单份处理记录里。</p>
+<p><strong>反例：一份先结束，另一份还在运行</strong>。只看简历丁的处理记录可以说“这一份处理结束”；看本次批次仍是 1/2，必须继续运行。再增加任务停止运行的时点：简历丙最终读取失败，简历丙的处理记录留下失败原因，不伪造比对结果。这时两份都有去向，批次才可标“处理结束”，但它不是两份都成功。下面对象图中的“结果”指已产出的比对结果；失败去向留在单份处理记录里。</p>
 <p>再写两条转换，差别就会显现：</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
@@ -154,14 +154,14 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 </thead>
 <tbody><tr>
-<td>CV-104 已读，核验经历待核</td>
-<td>CV-104 这一份处理结束；CV-103 仍在运行</td>
-<td>单份交回结果，批次继续运行；条目待核，HR 待复核</td>
+<td>简历丁已读，核验经历待核</td>
+<td>简历丁这一份处理结束；简历丙仍在运行</td>
+<td>单份交回结果，批次继续运行；条目待核，招聘专员待复核</td>
 <td>因一份结束就把整批结束，或改“不满足”</td>
 </tr>
 <tr>
 <td>同一条目待核</td>
-<td>HR 取得新的核查材料并说明依据</td>
+<td>招聘专员取得新的核查材料并说明依据</td>
 <td>按约定改为有支持或经复核不满足</td>
 <td>凭空白栏自动判定缺少经历</td>
 </tr>
@@ -172,9 +172,9 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <td>在原失败记录里伪装成一直成功</td>
 </tr>
 </tbody></table></div>
-<p>最后一行的重试记录方式是新增候选 D-G04-02，真实项目仍需确认。状态表的用途，是把这类选择摆出来，而不是替负责人悄悄选完。</p>
+<p>最后一行的重试记录方式是新增候选失败重试约定，真实项目仍需确认。状态表的用途，是把这类选择摆出来，而不是替负责人悄悄选完。</p>
 <h2 id="part-4">把对象关系画出来，版本才有地方落脚</h2>
-<p>一批任务里有多份简历；每次结果针对某份材料版本和某版 JD。只保留“当前 JD”与“当前分数”，无法回答旧结果当时依据什么。</p>
+<p>一批任务里有多份简历；每次结果针对某份材料版本和某版岗位说明。只保留“当前岗位说明”与“当前分数”，无法回答旧结果当时依据什么。</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 870" role="img" aria-label="每份结果引用材料版本与岗位标准"><title>每份结果引用材料版本与岗位标准</title>
 <style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203832} .label{font-size:24px;fill:#586b68}</style>
 <polyline points="185,175 185,245 300,245 300,300" fill="none" stroke="#53716a" stroke-width="3"></polyline>
@@ -189,10 +189,10 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <text class="label" x="642" y="690" text-anchor="middle">交给</text>
 <rect x="45" y="65" width="280" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="185.0" y="108.6" text-anchor="middle" font-size="30">岗位标准</text>
-<text x="185.0" y="150.6" text-anchor="middle" font-size="30">JD v1</text>
+<text x="185.0" y="150.6" text-anchor="middle" font-size="30">岗位说明 初版</text>
 <rect x="395" y="65" width="280" height="110" rx="12" fill="#fffdf8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="535.0" y="108.6" text-anchor="middle" font-size="30">材料及版本</text>
-<text x="535.0" y="150.6" text-anchor="middle" font-size="30">CV-104（推演）</text>
+<text x="535.0" y="150.6" text-anchor="middle" font-size="30">简历丁（推演）</text>
 <rect x="220" y="300" width="280" height="135" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
 <text x="360.0" y="356.1" text-anchor="middle" font-size="30">一次比对结果</text>
 <text x="360.0" y="398.1" text-anchor="middle" font-size="30">证据与缺口</text>
@@ -200,16 +200,16 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <text x="360.0" y="598.6" text-anchor="middle" font-size="30">批次任务</text>
 <text x="360.0" y="640.6" text-anchor="middle" font-size="30">组织多份处理</text>
 <rect x="220" y="735" width="280" height="110" rx="12" fill="#e7f1e8" stroke="#a9c3b5" stroke-width="2"></rect>
-<text x="360.0" y="778.6" text-anchor="middle" font-size="30">HR 复核记录</text>
-<text x="360.0" y="820.6" text-anchor="middle" font-size="30">依据与决定</text>
+<text x="360.0" y="780.12" text-anchor="middle" font-size="26">招聘专员 复核记录</text>
+<text x="360.0" y="816.52" text-anchor="middle" font-size="26">依据与决定</text>
 <text class="label" x="360" y="40" text-anchor="middle">业务关系，不是数据库表设计</text>
 </svg>
 <figcaption>任务、材料、岗位版本与结果的关系 · <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/assets/objects.svg">查看原图</a></figcaption></figure>
 <p>这张图只表达业务关系，不要求团队照此建立数据库表。批次和结果可以分开存，也可以由同一文档组织；关键是读者能定位：用哪版材料、哪版标准、得到了什么，以及后来怎样复核。</p>
-<p>R-E06 里，JD v2 把“核验业务数据”改成“定位并解释报表口径差异”。CV-101 原片段只说做过逐项核验。新要求更具体，旧片段能否支持它，需要重新判断。材料没有给 v2 的真实分数。</p>
-<p>本指南的候选处理 D-G04-03 是：<strong>旧结果保留 v1 依据；HR 明确发起 v2 比对时，新增一份标明 v2 的结果</strong>。旧结果的保留与现在能否访问是两件事；当前授权撤回后，再打开旧结果仍须按 R-E03 拒绝访问。</p>
+<p>岗位说明更新后的复核记录里，岗位说明修订版把“核验业务数据”改成“定位并解释报表口径差异”。简历甲原片段只说做过逐项核验。新要求更具体，旧片段能否支持它，需要重新判断。材料没有给修订版的真实分数。</p>
+<p>本指南的候选处理明确重评约定是：<strong>旧结果保留初版依据；招聘专员明确发起修订版比对时，新增一份标明修订版的结果</strong>。旧结果的保留与现在能否访问是两件事；当前授权撤回后，再打开旧结果仍须按授权与使用规则拒绝访问。</p>
 <h2 id="part-5">用同一输入走三遍，找出真正的冲突</h2>
-<p>现在拿 CV-104，同时走流程、状态和字段。每次只改变一个条件：</p>
+<p>现在拿简历丁，同时走流程、状态和字段。每次只改变一个条件：</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
@@ -219,24 +219,24 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 </thead>
 <tbody><tr>
-<td>D-G04-01 的 T1：CV-104 可读、经历待核，CV-103 仍运行</td>
-<td>104 交回结果，103 继续处理</td>
-<td>O104-1 待核、HR 待复核；B-G04-01 仍处理中；JD v1 与材料 r1 明确</td>
+<td>两份简历的批次演练的第一次观察：简历丁可读、经历待核，简历丙仍运行</td>
+<td>简历丁 交回结果，简历丙 继续处理</td>
+<td>简历丁的结果待核、招聘专员待复核；本次批次仍处理中；岗位说明初版与材料材料初版明确</td>
 </tr>
 <tr>
-<td>进入 T2：最后一份 CV-103 读取失败</td>
-<td>103 转到读取问题处理，整批不再运行</td>
-<td>P103-1 留失败原因且无比对结果；整批结束，不能标整批成功</td>
+<td>进入任务停止运行时：最后一份简历丙读取失败</td>
+<td>简历丙 转到读取问题处理，整批不再运行</td>
+<td>简历丙的处理记录留失败原因且无比对结果；整批结束，不能标整批成功</td>
 </tr>
 <tr>
-<td>在 T1 换成 CV-104 原文也读取失败</td>
-<td>104 转到读取问题处理，103 仍运行</td>
+<td>在第一次观察换成简历丁原文也读取失败</td>
+<td>简历丁 转到读取问题处理，简历丙 仍运行</td>
 <td>留失败原因；不给“未找到经历”的业务判断；保留本次材料版本；批次仍运行</td>
 </tr>
 <tr>
-<td>HR 明确要求按已生效 v2 重评</td>
-<td>新建比对，仍由 HR 复核</td>
-<td>新结果标 v2；旧结果仍标 v1；原片段不自动证明新要求</td>
+<td>招聘专员明确要求按已生效修订版重评</td>
+<td>新建比对，仍由招聘专员复核</td>
+<td>新结果标修订版；旧结果仍标初版；原片段不自动证明新要求</td>
 </tr>
 <tr>
 <td>旧结果打开前岗位权限已撤回</td>
@@ -244,13 +244,13 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <td>历史是否保留按另行约定；拒绝结果不得泄露受保护内容</td>
 </tr>
 </tbody></table></div>
-<p>假如流程写“请 HR 核对”，状态表却写“已确认不满足”，冲突发生在两处结果，而不是某个图形符号。先修这两行，再检查对接的人能否解释同一输入。</p>
-<p>工单版的 WO-106 提供了一个对照：它在 10 月末曾关闭，11 月重开后当前状态变为处理中。当前字段和历史事件分别回答“现在怎样”与“过去发生什么”。招聘结果也有类似区分，但不能因此照搬工单的关闭、结算或月份规则。</p>
+<p>假如流程写“请招聘专员核对”，状态表却写“已确认不满足”，冲突发生在两处结果，而不是某个图形符号。先修这两行，再检查对接的人能否解释同一输入。</p>
+<p>工单版的重开工单示例提供了一个对照：它在 10 月末曾关闭，11 月重开后当前状态变为处理中。当前字段和历史事件分别回答“现在怎样”与“过去发生什么”。招聘结果也有类似区分，但不能因此照搬工单的关闭、结算或月份规则。</p>
 <h2 id="part-6">这套模型什么时候需要换一种写法</h2>
-<p>并不是每个工具都需要拆出四组完整状态机。若只有一位 HR 手动核对一份材料，可以在一页记录中并列“处理情况”“证据结论”“复核依据”，把复杂的批次运行状态省掉。</p>
+<p>并不是每个工具都需要拆出四组完整状态机。若只有一位招聘专员手动核对一份材料，可以在一页记录中并列“处理情况”“证据结论”“复核依据”，把复杂的批次运行状态省掉。</p>
 <p>若存在异步批量处理、多人交接、重试或版本变化，合并一个 status 会不断产生例外，拆分才有价值。判断标准是：这些信息是否会独立变化，是否会让某个人采取不同动作。</p>
-<p>另一个有条件成立的方案，是在每次读取旧结果时询问是否按最新 JD 重评。它也能使用，但应同时保留历史依据、说明生效规则，并避免把“看历史”变成未经提示的改判。代价是交互和版本解释更复杂。不能只因为某方案叫“实时”就判定它更先进。</p>
-<h2 id="part-7">把你的模型拿来走一次</h2>
+<p>另一个有条件成立的方案，是在每次读取旧结果时询问是否按最新岗位说明重评。它也能使用，但应同时保留历史依据、说明生效规则，并避免把“看历史”变成未经提示的改判。代价是交互和版本解释更复杂。不能只因为某方案叫“实时”就判定它更先进。</p>
+<h2 id="part-7">选做：把你的模型拿来走一次</h2>
 <p>选自己项目中一个会变化的对象，找一条正常路径和一个异常输入。写出：谁接手、对象变成什么状态、哪些字段变化、依据保留在哪里。再请自己扮演一个没参加过讨论的接手人，只按图和表推结果。</p>
 <p>自查时只盯四个问题：</p>
 <ul>
@@ -265,8 +265,8 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <p>若你只写“处理失败转人工”，补上失败属于哪个对象，人工拿到什么、能决定什么；若写“总是展示最新分数”，先说明历史依据和重评生效条件。改完以后重走原来的反例，确认修订确实解决了冲突。</p>
 </details>
 
-<h2 id="part-8">材料、约定与继续阅读</h2>
-<p>以上人物、简历、记录与处理方式均为教学模拟或明确标注的候选推演。R-E02、R-E03、R-E05、R-E06 来自<a href="https://github.com/Murphy456/requirement_better/blob/1371a0713796d332c6034f2d788145dcc6b70f17/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">招聘助手模拟材料</a>。工单对照来自<a href="https://github.com/Murphy456/requirement_better/blob/1371a0713796d332c6034f2d788145dcc6b70f17/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.md">A04 参考样件</a>。D-G04-01 至 03 为本篇新增教学条件或候选处理，未作为真实客户规则获得批准。</p>
-<p>方法背景可对照 <a href="https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf">IREB Foundation 3.3.0 的模型与工作产物部分</a>。可以继续阅读 <a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">G06：把需求写到别人能独立使用</a>，把这里的对象、条件和结果写成别人能独立走读的要求。</p>
-</article><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/main/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/source.md">源文档</a><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html">全部专题</a><span>G04 · 2026-12-02</span></footer></div>
+<h2 id="part-8">来源与延伸阅读</h2>
+<p>本文的案例、演练数据和候选处理用于教学，不代表真实调研、业务批准或已测得的效果。材料与方法出处：<a href="https://github.com/Murphy456/requirement_better/blob/1371a0713796d332c6034f2d788145dcc6b70f17/11_%E6%96%87%E7%A8%BF%E4%BC%98%E5%8C%96%E5%80%99%E9%80%89%E7%89%88_v1.1/%E8%AF%BE%E7%A8%8B%E7%9F%A5%E8%AF%86%E5%BA%93/03_%E8%B4%AF%E7%A9%BF%E6%A1%88%E4%BE%8B/%E6%8B%9B%E8%81%98%E5%8A%A9%E6%89%8B/01_%E6%A8%A1%E6%8B%9F%E6%9D%90%E6%96%99.md">招聘助手模拟材料</a>；<a href="https://github.com/Murphy456/requirement_better/blob/1371a0713796d332c6034f2d788145dcc6b70f17/04_%E7%BB%83%E4%B9%A0%E4%B8%8E%E8%AF%84%E4%BB%B7/A04_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B_%E5%8F%82%E8%80%83%E6%A0%B7%E4%BB%B6.md">业务模型参考样件</a>；<a href="https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf">IREB Foundation 3.3.0 的模型与工作产物部分</a>。</p>
+<p>延伸阅读：<a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">把需求写到别人能独立使用</a>。</p>
+</article><aside class="reading-materials" aria-label="配套资料"><h2>配套资料与延伸阅读</h2><p><a href="/requirement_better/05_%E5%B7%A5%E4%BD%9C%E6%A8%A1%E6%9D%BF/T03_%E4%B8%9A%E5%8A%A1%E6%A8%A1%E5%9E%8B%E4%B8%8E%E8%A7%84%E5%88%99.md" download="T03_业务模型与规则.md">业务模型与规则（Markdown）</a></p><p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/images.html">查看本文配套图片</a></p><p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G06/article.html">把需求写到别人能独立使用</a></p><p><a href="/requirement_better/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G08/article.html">功能之外：数据、权限和上线准备</a></p></aside><footer class="footer"><a href="https://github.com/Murphy456/requirement_better/blob/main/12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/topics/G04/source.md">源文档</a><a href="/requirement_better/">全部专题</a><span>更新于 2026-12-08</span></footer></div>
 </body></html>

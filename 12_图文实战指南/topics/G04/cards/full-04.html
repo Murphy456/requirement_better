@@ -4,7 +4,7 @@
 article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-height:1.5;margin:54px 0 20px;padding-top:16px;border-top:1px solid var(--line);font-family:"Noto Serif CJK SC",serif}article h3{font-size:21px;line-height:1.6;margin:30px 0 10px}p{margin:16px 0}strong{font-weight:750}blockquote{margin:24px 0;padding:4px 23px;border-left:3px solid var(--orange);background:#f6ebe2}ul,ol{padding-left:1.5em}li{margin:9px 0}code{background:#e9eeea;padding:2px 5px;border-radius:3px;font-size:.9em;overflow-wrap:anywhere}pre{overflow:auto;padding:20px;background:#e9eeea}figure{margin:32px 0;padding:16px 8px;background:#fffdfa;border:1px solid var(--line);border-radius:10px}figure svg{display:block;width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);line-height:1.7;padding:10px 14px 0}.table-wrap{overflow:auto;margin:28px 0;border:1px solid var(--line);border-radius:8px;background:#fffefa}table{width:100%;border-collapse:collapse;line-height:1.7;font-size:15px}th,td{vertical-align:top;text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);min-width:115px}th{background:var(--tint);font-weight:750}tr:last-child td{border-bottom:0}details{border:1px solid #b8cfc1;background:#fffefa;padding:20px;border-radius:9px;margin:28px 0}summary{font-weight:750;color:var(--accent);cursor:pointer}details[open] summary{margin-bottom:20px}.toc{background:#eeeee7;border-radius:8px;padding:16px 22px;margin:0 0 38px;font-size:14px}.toc summary{color:var(--muted)}.toc ol{margin:10px 0}.footer{padding:26px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer a{margin-right:16px}.topic-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.topic{padding:24px;background:#fffefa;border:1px solid var(--line);border-radius:9px;scroll-margin-top:20px}.topic h2{font-size:21px;line-height:1.6;margin:7px 0}.topic p{font-size:15px;color:var(--muted)}.status{font-size:12px;color:var(--accent)}.planned{color:#746c5b}.module-index{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;font-size:15px}.module-index>div{border-bottom:1px solid var(--line);padding:14px 0}.card-page{width:1080px;margin:0;background:var(--paper);font-size:31px;line-height:1.8}.card{width:1080px;padding:65px 72px 48px;background:var(--paper)}.card article{font-size:44px}.card h1{font-size:64px}.card h2{font-size:56px;margin:28px 0 26px;border-top:0;padding-top:0}.card h3{font-size:48px}.card p{margin:24px 0}.card .eyebrow{font-size:19px}.card .meta,.card .footer,.card figcaption{font-size:20px}.card table{font-size:40px}.card td,.card th{min-width:0;padding:16px 12px}.card .table-wrap{overflow:visible}.card details{display:block}.card details>summary{list-style:none}.card .summary-body{font-size:48px}.card .note{font-size:28px;color:var(--muted);margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.card .number{font-size:19px;color:var(--muted);float:right}.card-page .deck{font-size:30px}.card-page li{margin:18px 0}.card-page figure{padding:15px}
 @media(max-width:600px){body{font-size:17px;line-height:1.95}.frame{width:calc(100% - 36px)}.top{font-size:12px;padding:16px 0}header{padding-top:34px}.meta{font-size:11px}.subtitle{font-size:18px!important}.deck{padding:12px 15px;font-size:16px}.topic-list,.module-index{grid-template-columns:1fr}figure{padding:8px 0;margin:26px 0}figcaption{font-size:12px}table{font-size:14px}th,td{padding:11px 12px;min-width:120px}.toc{padding:15px 18px}article h2{margin-top:40px}details{padding:16px}}
 @media print{.top,.toc,.footer{display:none}body{background:white}header{padding-top:0}details{break-inside:avoid}figure,table{break-inside:avoid}}
-</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body class="card-page"><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/categories/">领域分类</a></nav><main class="card"><div class="eyebrow">完整图文 · G04 / 04—09</div><article><h2 id="part-3">一个状态字段装不下四件事</h2>
+</style><link rel="stylesheet" href="/requirement_better/reader.css"></head><body class="card-page"><nav class="reading-site-nav" aria-label="阅读站导航"><a href="/requirement_better/">阅读首页</a><a href="/requirement_better/#modules">全部文章</a></nav><main class="card"><div class="eyebrow">完整图文 · 调查分析 / 04—09</div><article><h2 id="part-3">一个状态字段装不下四件事</h2>
 <p>本次采用的教学模型把状态放回各自对象：</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
@@ -17,7 +17,7 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <tbody><tr>
 <td>批次任务：已受理、处理中、处理结束或失败</td>
 <td>任务开始、运行结束或无法继续</td>
-<td>不能表示每份经历都已被 HR 确认</td>
+<td>不能表示每份经历都已被招聘专员确认</td>
 </tr>
 <tr>
 <td>单份材料处理：处理中、已读取、读取失败</td>
@@ -30,43 +30,43 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <td>“未找到”本身不能跳到“不满足”</td>
 </tr>
 <tr>
-<td>HR 复核：待复核、已复核</td>
-<td>HR 根据约定完成核查并留依据</td>
+<td>招聘专员复核：待复核、已复核</td>
+<td>招聘专员根据约定完成核查并留依据</td>
 <td>不能表示候选人已经录用</td>
 </tr>
 </tbody></table></div>
-<p>“处理结束”在这里表示任务停止运行、各份有处理去向，可以包含个别失败。它<strong>不等于整批成功</strong>，也不能直接作为 G07 中“全部评分和理由可打开”的性能成功条件。</p>
-<p>把条件写成一份最小字段样件，会比继续解释“完成”更管用。以下 r1、记录号和结果号都只是 D-G04-01 的教学标识，不是已有系统中的真实字段或日志：</p>
+<p>“处理结束”在这里表示任务停止运行、各份有处理去向，可以包含个别失败。它<strong>不等于整批成功</strong>，也不能直接作为《快、稳、理由正确，分别怎样检查》中“全部评分和理由可打开”的性能成功条件。</p>
+<p>把条件写成一份最小字段样件，会比继续解释“完成”更管用。以下材料初版、记录号和结果号都只是两份简历的批次演练的教学标识，不是已有系统中的真实字段或日志：</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
 <tr>
-<th>T1 的对象</th>
+<th>第一次观察的对象</th>
 <th>可用于预测的字段值</th>
 <th>此时的去向</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>批次 B-G04-01</td>
-<td>JD=v1；指定材料=104、103；单份已有去向=1/2；批次=处理中</td>
-<td>等待 CV-103，不得提前整批结束</td>
+<td>本次批次</td>
+<td>岗位说明=初版；指定材料=简历丁、简历丙；单份已有去向=1/2；批次=处理中</td>
+<td>等待简历丙，不得提前整批结束</td>
 </tr>
 <tr>
-<td>单份处理 P104-1</td>
-<td>材料=CV-104@r1；读取=已读取；本次比对结果=O104-1</td>
+<td>单份处理简历丁的处理记录</td>
+<td>材料=简历丁（材料初版）；读取=已读取；本次比对结果=简历丁的结果</td>
 <td>单份交回结果，不再运行</td>
 </tr>
 <tr>
-<td>结果 O104-1</td>
-<td>引用材料=CV-104@r1；引用 JD=v1；核验证据=待核对；HR=待复核</td>
-<td>HR 核查经历，不自动淘汰</td>
+<td>结果简历丁的结果</td>
+<td>引用材料=简历丁（材料初版）；引用岗位说明=初版；核验证据=待核对；招聘专员=待复核</td>
+<td>招聘专员核查经历，不自动淘汰</td>
 </tr>
 <tr>
-<td>单份处理 P103-1</td>
-<td>材料=CV-103@r1；读取=处理中；本次比对结果=尚无</td>
+<td>单份处理简历丙的处理记录</td>
+<td>材料=简历丙（材料初版）；读取=处理中；本次比对结果=尚无</td>
 <td>继续处理，不借用历史业务记录填充结果</td>
 </tr>
 </tbody></table></div>
-<p><strong>反例：一份先结束，另一份还在运行</strong>。只看 P104-1 可以说“这一份处理结束”；看 B-G04-01 仍是 1/2，必须继续运行。再增加时点 T2：CV-103 最终读取失败，P103-1 留下失败原因，不伪造比对结果。这时两份都有去向，批次才可标“处理结束”，但它不是两份都成功。下面对象图中的“结果”指已产出的比对结果；失败去向留在单份处理记录里。</p>
+<p><strong>反例：一份先结束，另一份还在运行</strong>。只看简历丁的处理记录可以说“这一份处理结束”；看本次批次仍是 1/2，必须继续运行。再增加任务停止运行的时点：简历丙最终读取失败，简历丙的处理记录留下失败原因，不伪造比对结果。这时两份都有去向，批次才可标“处理结束”，但它不是两份都成功。下面对象图中的“结果”指已产出的比对结果；失败去向留在单份处理记录里。</p>
 <p>再写两条转换，差别就会显现：</p>
 <div class="table-wrap" tabindex="0" aria-label="对照表，可横向阅读"><table>
 <thead>
@@ -78,14 +78,14 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 </tr>
 </thead>
 <tbody><tr>
-<td>CV-104 已读，核验经历待核</td>
-<td>CV-104 这一份处理结束；CV-103 仍在运行</td>
-<td>单份交回结果，批次继续运行；条目待核，HR 待复核</td>
+<td>简历丁已读，核验经历待核</td>
+<td>简历丁这一份处理结束；简历丙仍在运行</td>
+<td>单份交回结果，批次继续运行；条目待核，招聘专员待复核</td>
 <td>因一份结束就把整批结束，或改“不满足”</td>
 </tr>
 <tr>
 <td>同一条目待核</td>
-<td>HR 取得新的核查材料并说明依据</td>
+<td>招聘专员取得新的核查材料并说明依据</td>
 <td>按约定改为有支持或经复核不满足</td>
 <td>凭空白栏自动判定缺少经历</td>
 </tr>
@@ -96,6 +96,6 @@ article{padding-bottom:50px}article h2{font-size:clamp(24px,3.3vw,31px);line-hei
 <td>在原失败记录里伪装成一直成功</td>
 </tr>
 </tbody></table></div>
-<p>最后一行的重试记录方式是新增候选 D-G04-02，真实项目仍需确认。状态表的用途，是把这类选择摆出来，而不是替负责人悄悄选完。</p>
-</article><p class="note">教学模拟与候选推演 · G04 v1.0 · 第 4/9 页</p></main>
+<p>最后一行的重试记录方式是新增候选失败重试约定，真实项目仍需确认。状态表的用途，是把这类选择摆出来，而不是替负责人悄悄选完。</p>
+</article><p class="note">教学模拟与候选推演 · 版本 1.1 · 第 4/9 页</p></main>
 </body></html>
