@@ -1,129 +1,80 @@
 {
   "id": "G08",
-  "engine": "CUA cloud Chromium",
-  "route": "managed preview; responsive iframe",
+  "engine": "Playwright Chromium",
+  "route": "isolated generated files (file URL)",
   "real_device": false,
   "published": false,
   "reader_validated": false,
-  "article_sha256": "67a4ec3517519e50eb102d7e5738ad703e4ad7e8b1e8c37241d4e0fc215af1a0",
+  "article_sha256": "73afb2ae526e3139ee1ec15614b5373e0038f4cd8892d8006d1c92fc2732a7e8",
+  "viewports": [
+    {
+      "client_width": 390,
+      "scroll_width": 390,
+      "overflow": false,
+      "answer_toggle": true,
+      "toc": "#part-1",
+      "width": 390
+    },
+    {
+      "client_width": 1280,
+      "scroll_width": 1280,
+      "overflow": false,
+      "answer_toggle": true,
+      "toc": "#part-1",
+      "width": 1280
+    }
+  ],
   "cards": [
     {
       "file": "cards/summary-01.png",
       "html": "cards/summary-01.html",
-      "html_sha256": "25a92401ced190557d27e2c2e61c2ceabc57a93502932dbaa72b65bfeaea0d84",
-      "png_sha256": "f33eda67b3c81a2a17db0d6374aab05230eae474328f1b66a6d394927e597bc6"
+      "png_sha256": "4d4682f62400ff001aba7c09ce9a3aebad2013068996a4ad3ade81a24f550ed0",
+      "html_sha256": "52eb2f43bab29a7de0b66b9ab0dfdea8fcd5c2affc48edfcbe013e1d843b870b"
     },
     {
       "file": "cards/summary-02.png",
       "html": "cards/summary-02.html",
-      "html_sha256": "bf0272d635b372ce5015d1b48f446e26b7b7b8cc11df71ca7ce95ed13369c297",
-      "png_sha256": "cf5da81f978c0a9ffbdd9282805afd7a23854f825aadacbfa8e738fe3ee59d37"
+      "png_sha256": "a477659b6fae1241d94f32dcb23c76a7a3bf51773b70d1c14f30ebf018f4ad68",
+      "html_sha256": "41186b73479e74176847876d73942788f3ac89b6aff849249fe6b0b10a582265"
     },
     {
       "file": "cards/summary-03.png",
       "html": "cards/summary-03.html",
-      "html_sha256": "5a589eecd54781c02716278f52187f1d8ad107e0303116c82d462bb057b0fefd",
-      "png_sha256": "56f81f5815583380b91b44d0e6f32ffdf60417264f7ae59f38fb5cf7e654c980"
+      "png_sha256": "5e7bc778f3aee8acbb31900b8e275c581c8a5d226dc0a767e9ecd6995a977855",
+      "html_sha256": "96b647c1db06fa59752005de42ef4501031838572b8e25308b700e8e3606e7f0"
     }
   ],
-  "viewports": [
-    {
-      "body_font": "17px",
-      "client_width": 375,
-      "diagram_width": 337,
-      "height": 720,
-      "overflow": false,
-      "scroll_width": 375,
-      "tables": [
-        {
-          "client": 337,
-          "scroll": 480
-        },
-        {
-          "client": 337,
-          "scroll": 360
-        },
-        {
-          "client": 337,
-          "scroll": 360
-        },
-        {
-          "client": 337,
-          "scroll": 480
-        }
-      ],
-      "width": 390,
-      "toc": "#part-6",
-      "answer_toggle": true
-    },
-    {
-      "body_font": "18px",
-      "client_width": 1265,
-      "diagram_width": 822,
-      "height": 720,
-      "overflow": false,
-      "scroll_width": 1265,
-      "tables": [
-        {
-          "client": 838,
-          "scroll": 838
-        },
-        {
-          "client": 838,
-          "scroll": 838
-        },
-        {
-          "client": 838,
-          "scroll": 838
-        },
-        {
-          "client": 838,
-          "scroll": 838
-        }
-      ],
-      "width": 1280,
-      "toc": "#part-6",
-      "answer_toggle": true
-    }
-  ],
-  "table_scroll": {
-    "client": 337,
-    "left": 54,
-    "scroll": 480
+  "screenshots": {
+    "checks/chromium-390-top.jpg": "9ad16a0ad939bca24d3a42f034455b53a4655c441c1e52458688c3f61e963304",
+    "checks/chromium-390-diagram.jpg": "0158b22ef09e85d3464fd4dd4e2315d4a1b52ed4d2db9b3837f7c44223afbe11",
+    "checks/chromium-1280-top.jpg": "807d8154f047e8ce8bb7d46ad71b8088ecdd375f9ee4f900a48bb54f3f75c579",
+    "checks/chromium-1280-diagram.jpg": "2268c812fa00a4ef057fcf50b56d0aec1de0f133ee3528bcd1546512171729cb",
+    "checks/chromium-summary-01.jpg": "ba244145b277c3d2af1ac8ff4478d074c35eed7e5cc3e4de7370b21a081c2a78",
+    "checks/chromium-summary-02.jpg": "c287de1d8279c5f047593952a1575896ea95269e675d906f59d89348df5fb405",
+    "checks/chromium-summary-03.jpg": "d0f68247cc7f8063e8dc6df5c604588cdb5bf374cf8baae112f514c063dbc59d"
   },
-  "module_navigation": true,
-  "work_problem_navigation": true,
   "gallery": {
     "images": [
       {
+        "src": "cards/summary-01.png",
         "loaded": true,
-        "natural_height": 1145,
-        "natural_width": 1080,
-        "src": "cards/summary-01.png"
+        "natural_width": 1080
       },
       {
+        "src": "cards/summary-02.png",
         "loaded": true,
-        "natural_height": 1044,
-        "natural_width": 1080,
-        "src": "cards/summary-02.png"
+        "natural_width": 1080
       },
       {
+        "src": "cards/summary-03.png",
         "loaded": true,
-        "natural_height": 1044,
-        "natural_width": 1080,
-        "src": "cards/summary-03.png"
+        "natural_width": 1080
       }
     ]
   },
   "notes": [
-    "390/1280 CSS px 的实际 Chromium 内容视口检查，不是手机实机。",
-    "局部宽表可横向阅读；正文无横向溢出，SVG随正文纵向阅读。",
-    "目录、自查展开收起、两种入口与摘要图库均已实际操作。",
-    "未在社交平台发布，没有真实读者或真实产品效果数据。"
-  ],
-  "screenshots": {
-    "checks/cloud-390-top.jpg": "a795c23e91e5680fb5ca657da5cf4a5ae49ac8c72f8b9051ea026f1f2de2cfe1",
-    "checks/cloud-1280-top.jpg": "82e1f27a56d738e93b2976ac9120cd5893e3df4047c7e1e3c48897610a9f5911",
-    "checks/cloud-390-diagram.jpg": "ca3fcabe5c5aff56223c0d0d5dc52ce6c29482684548bbad641c70f7ad5c951c"
-  }
+    "实际无头 Chromium 执行；390/1280 CSS px，非手机实机。",
+    "正文、目录键盘操作、参考自查开合、图片加载及图卡 HTML 均受检。",
+    "教学 PNG 仍由原排版工具导出；本记录不代表真实读者效果或社交平台发布。"
+  ]
 }

@@ -1,0 +1,138 @@
+{
+  "engine": "Playwright Chromium",
+  "real_device": false,
+  "reader_validated": false,
+  "source_commit": "b6c617d9ccd0e30e6c3819f96605fce2b6cc35a7",
+  "build_info": {
+    "sourceCommit": "b6c617d9ccd0e30e6c3819f96605fce2b6cc35a7",
+    "topicIds": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+    ]
+  },
+  "viewports": [
+    {
+      "width": 390,
+      "direct_articles": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "category_routes": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "old_topic_redirects": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "downloads": [
+        "T01_问题定义与角色.md",
+        "T02_访谈与证据.md",
+        "T03_业务模型与规则.md",
+        "T04_方案与范围.md",
+        "T05_需求条目.md",
+        "T06_质量与依赖.md",
+        "T07_评审与验收.md",
+        "T08_追踪变更与效果.md"
+      ],
+      "full_gallery_images_loaded": 12
+    },
+    {
+      "width": 1280,
+      "direct_articles": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "category_routes": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "old_topic_redirects": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "downloads": [
+        "T01_问题定义与角色.md",
+        "T02_访谈与证据.md",
+        "T03_业务模型与规则.md",
+        "T04_方案与范围.md",
+        "T05_需求条目.md",
+        "T06_质量与依赖.md",
+        "T07_评审与验收.md",
+        "T08_追踪变更与效果.md"
+      ],
+      "full_gallery_images_loaded": 12
+    }
+  ],
+  "screenshots": {
+    "home-390.jpg": "18ba56f034da2da65723521773aea926ab607bc110c29ab46100459ff7a779ad",
+    "home-1280.jpg": "fbb4283d4983dac77d65964ad0b8852c44eabb093fddb284881a90a5235d05fd"
+  },
+  "accepted": true
+}
