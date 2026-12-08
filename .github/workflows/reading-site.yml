@@ -83,37 +83,6 @@ jobs:
           include-hidden-files: true
           retention-days: 14
 
-  record-implementation-evidence:
-    needs: build
-    if: github.event_name == 'push' && github.ref == 'refs/heads/codex/readability-20261208'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          ref: codex/readability-20261208
-      - uses: actions/download-artifact@v4
-        with:
-          name: reading-browser-evidence
-          path: checked
-      - name: Record checked derived files on the implementation branch
-        run: |
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          cp -R checked/. .
-          rm -rf checked
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add 12_图文实战指南/topics/*/cards/*.png 12_图文实战指南/topics/*/image-check.json
-          git add 12_图文实战指南/topics/*/browser-check.json 12_图文实战指南/topics/*/checks/chromium-*.jpg
-          git add 12_图文实战指南/integration-check.json 12_图文实战指南/checks/chromium-*.jpg
-          git add 12_图文实战指南/tools/preview-versions.json
-          git add 08_项目维护/课程改版/公开内容可读性优化/实施记录/浏览器验收
-          if ! git diff --cached --quiet; then
-            git commit -m "Record generated images and Chromium evidence for $GITHUB_SHA"
-            git push origin HEAD:codex/readability-20261208
-          fi
-
   publish:
     needs: build
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
