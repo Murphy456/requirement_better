@@ -98,34 +98,6 @@ jobs:
           include-hidden-files: true
           retention-days: 14
 
-  record-history-evidence:
-    needs: build
-    if: github.event_name == 'push' && github.ref == 'refs/heads/codex/history-readability-20261208'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          ref: codex/history-readability-20261208
-      - uses: actions/download-artifact@v4
-        with:
-          name: reading-browser-evidence
-          path: checked
-      - name: Archive actual history browser records on the unchanged implementation branch
-        run: |
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          cp -R checked/08_项目维护/课程改版/历史课程可读性优化/浏览器验收 08_项目维护/课程改版/历史课程可读性优化/
-          cp checked/12_图文实战指南/integration-check.json 12_图文实战指南/
-          cp checked/12_图文实战指南/checks/chromium-*.jpg 12_图文实战指南/checks/
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add 08_项目维护/课程改版/历史课程可读性优化/浏览器验收 12_图文实战指南/integration-check.json 12_图文实战指南/checks/chromium-*.jpg
-          if ! git diff --cached --quiet; then
-            git commit -m "Archive history Chromium evidence for $GITHUB_SHA"
-            git push origin HEAD:codex/history-readability-20261208
-          fi
-
   publish:
     needs: build
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
