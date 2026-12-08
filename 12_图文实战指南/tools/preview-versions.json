@@ -69,7 +69,7 @@
     ]
   },
   "G04": {
-    "article_sha256": "4730f2577cb9b64c7f99812666e9eac416b86fea428e83066289472e0b2c9ca8",
+    "article_sha256": "d8c015e09dfef5a57fdeeebd6ca115b88aaffd158b39826625533efffbdb3826",
     "cards": [
       {
         "file": "cards/summary-01.png",
@@ -104,7 +104,7 @@
       {
         "file": "cards/full-03.png",
         "html": "cards/full-03.html",
-        "html_sha256": "4fa154f78d1860ef4bbad9d1a0d72b5bc148df74ba0887cb7a95f6e3db08645a",
+        "html_sha256": "fa8ca52760fc8d1659c79fc20769b378fd9a5b6565510ec92bd70a869895ec60",
         "png_sha256": "a5ad8c1d4d6cc1c0bef4aa3a5679cf5cec4ed51169ed1a9aa96e7ebc802d64e8"
       },
       {

@@ -59,6 +59,14 @@ def article_controls(page, title, stage):
     expect(answer).to_have_attribute('open', '')
     answer.locator('summary').press('Enter')
     expect(answer).not_to_have_attribute('open', '')
+    focus = answer.locator('summary').evaluate('e => ({active:document.activeElement===e, outline:getComputedStyle(e).outlineStyle, outline_width:parseFloat(getComputedStyle(e).outlineWidth)})')
+    assert focus['active'] and focus['outline'] != 'none' and focus['outline_width'] > 0, focus
+    tables = []
+    for table in page.locator('.table-wrap').all():
+        scroll = table.evaluate('e => {e.scrollLeft=32;return {client:e.clientWidth,scroll:e.scrollWidth,left:e.scrollLeft}}')
+        if scroll['scroll'] > scroll['client'] + 1:
+            assert scroll['left'] > 0, scroll
+        tables.append(scroll)
     toc = page.locator('details.toc')
     if toc.get_attribute('open') is None:
         toc.locator('summary').press('Enter')
@@ -67,7 +75,7 @@ def article_controls(page, title, stage):
     link.press('Enter')
     page.wait_for_url(lambda url: url.endswith(target))
     expect(page.locator(target)).to_have_count(1)
-    result.update(answer_toggle=True, toc=target)
+    result.update(answer_toggle=True, toc=target, keyboard_focus=focus, table_scroll=tables)
     return result
 
 
@@ -87,6 +95,9 @@ def raw_topics(browser, plans):
             observation = article_controls(page, plan['title'], plan['stage'])
             observation['width'] = width
             record['viewports'].append(observation)
+            shot = folder / 'checks' / f'chromium-{width}-keyboard.jpg'
+            capture(page, shot)
+            record['screenshots'][str(shot.relative_to(folder))] = digest(shot)
             for figure in page.locator('article figure').all():
                 figure.scroll_into_view_if_needed()
                 dimensions(page)
@@ -199,6 +210,9 @@ def portal(browser):
         for width in WIDTHS:
             page = browser.new_page(viewport={'width': width, 'height': 844}, accept_downloads=True)
             row = dict(width=width, direct_articles=[], category_routes=[], old_topic_redirects=[], downloads=[])
+            go(page, origin + catalog['baseUrl'] + '12_%E5%9B%BE%E6%96%87%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97/index.html')
+            expect(page).to_have_url(base)
+            row['old_guide_index_redirect'] = True
             go(page, base)
             expect(page.locator('.topic-card')).to_have_count(12)
             expect(page.locator('.article-group')).to_have_count(10)
